@@ -24,16 +24,12 @@ DATA = ROOT / "data"
 OUT = DATA / "hospitals.json"
 CACHE = DATA / "score_cache.json"
 
-# 구마다 덮는 사각형 (경계 근처 이웃 구 병원도 일부 들어옴 — 내 위치 기준 추천이라 오히려 좋음)
-AREAS = [
-    {"name": "용산구", "low": (37.508, 126.940), "high": (37.558, 127.020)},
-    {"name": "마포구", "low": (37.535, 126.855), "high": (37.590, 126.965)},
-    {"name": "서대문구", "low": (37.555, 126.900), "high": (37.605, 126.970)},
-    {"name": "종로구", "low": (37.565, 126.950), "high": (37.635, 127.025)},
-]
-GRID = 3  # 구마다 3x3 칸으로 나눠 검색 (검색 한 번에 최대 60곳이라)
-QUERIES = ["동물병원", "동물의료센터"]
-MAX_REQUESTS = 300  # 한 번 돌 때 구글 요청 상한 (무료 사용량 보호, 주 1회면 월 1,000건 안)
+# 서울 전체를 덮는 사각형을 칸으로 나눠 검색. 검색 한 번은 최대 60곳까지라, 60곳이 꽉 찬 칸은 4칸으로 쪼개 다시 찾는다.
+SEOUL = {"name": "서울", "low": (37.413, 126.764), "high": (37.715, 127.184)}
+GRID = 6  # 처음 6x6 칸
+MAX_SPLIT = 3  # 칸 쪼개기 최대 깊이
+QUERY = "동물병원"
+MAX_REQUESTS = 300  # 한 번 돌 때 구글 요청 상한 (무료 사용량 보호. 2026-11 기준 서울 전체 76건, 주 1회면 월 300건대)
 
 FIELDS = ",".join(
     "places." + f
@@ -61,7 +57,8 @@ class Budget:
         return True
 
 
-def search(key: str, query: str, low, high, budget: Budget) -> list[dict]:
+def search(key: str, query: str, low, high, budget: Budget, fields: str = FIELDS) -> tuple[list[dict], bool]:
+    """(찾은 곳, 60곳이 꽉 차서 더 있을 수 있는지)"""
     places, token = [], None
     for _ in range(3):  # 페이지는 최대 3장(60곳)
         if not budget.take():
@@ -69,6 +66,7 @@ def search(key: str, query: str, low, high, budget: Budget) -> list[dict]:
             break
         body = {
             "textQuery": query, "languageCode": "ko", "regionCode": "KR", "pageSize": 20,
+            "includedType": "veterinary_care", "strictTypeFiltering": True,
             "locationRestriction": {"rectangle": {
                 "low": {"latitude": low[0], "longitude": low[1]},
                 "high": {"latitude": high[0], "longitude": high[1]},
@@ -79,25 +77,37 @@ def search(key: str, query: str, low, high, budget: Budget) -> list[dict]:
         req = urllib.request.Request(
             "https://places.googleapis.com/v1/places:searchText",
             data=json.dumps(body).encode("utf-8"),
-            headers={"Content-Type": "application/json", "X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELDS},
+            headers={"Content-Type": "application/json", "X-Goog-Api-Key": key, "X-Goog-FieldMask": fields},
         )
         with urllib.request.urlopen(req, timeout=30) as r:
             d = json.load(r)
         places += d.get("places", [])
         token = d.get("nextPageToken")
         if not token:
-            break
+            return places, False
         time.sleep(1)
+    return places, bool(token) or len(places) >= 60
+
+
+def split(low, high, n: int):
+    (la0, lo0), (la1, lo1) = low, high
+    dla, dlo = (la1 - la0) / n, (lo1 - lo0) / n
+    for i in range(n):
+        for j in range(n):
+            yield (la0 + i * dla, lo0 + j * dlo), (la0 + (i + 1) * dla, lo0 + (j + 1) * dlo)
+
+
+def search_area(key: str, low, high, budget: Budget, fields: str = FIELDS, depth: int = 0) -> list[dict]:
+    places, full = search(key, QUERY, low, high, budget, fields)
+    if full and depth < MAX_SPLIT:
+        for lo, hi in split(low, high, 2):
+            places += search_area(key, lo, hi, budget, fields, depth + 1)
     return places
 
 
-def cells():
-    for area in AREAS:
-        (la0, lo0), (la1, lo1) = area["low"], area["high"]
-        dla, dlo = (la1 - la0) / GRID, (lo1 - lo0) / GRID
-        for i in range(GRID):
-            for j in range(GRID):
-                yield (la0 + i * dla, lo0 + j * dlo), (la0 + (i + 1) * dla, lo0 + (j + 1) * dlo)
+def in_seoul(p: dict) -> bool:
+    a = p.get("formattedAddress", "")
+    return "서울" in a or "Seoul" in a
 
 
 VET_WORDS = re.compile(r"병원|의료|메디컬|클리닉|센터|hospital|vet|clinic|animal", re.I)
@@ -116,11 +126,10 @@ def is_vet(p: dict) -> bool:
 
 def collect(key: str) -> list[dict]:
     budget, seen = Budget(MAX_REQUESTS), {}
-    for q in QUERIES:
-        for low, high in cells():
-            for p in search(key, q, low, high, budget):
-                if p.get("businessStatus", "OPERATIONAL") == "OPERATIONAL" and is_vet(p):
-                    seen[p["id"]] = p
+    for low, high in split(SEOUL["low"], SEOUL["high"], GRID):
+        for p in search_area(key, low, high, budget):
+            if p.get("businessStatus", "OPERATIONAL") == "OPERATIONAL" and in_seoul(p) and is_vet(p):
+                seen[p["id"]] = p
     print(f"구글 요청 {budget.used}건, 병원 {len(seen)}곳", file=sys.stderr)
     return list(seen.values())
 
@@ -297,11 +306,22 @@ def build(places: list[dict], cache: dict, use_claude: bool) -> list[dict]:
     return out
 
 
+def count_only(key: str) -> None:
+    """요금이 안 드는 ID만 검색으로 요청 수·병원 수를 미리 세 본다: python collect.py --count"""
+    budget, ids = Budget(MAX_REQUESTS), set()
+    for low, high in split(SEOUL["low"], SEOUL["high"], GRID):
+        ids |= {p["id"] for p in search_area(key, low, high, budget, "places.id,nextPageToken")}
+    print(f"요청 {budget.used}건, 병원(서울 밖·펫숍 거르기 전) {len(ids)}곳")
+
+
 def main() -> int:
     key = os.environ.get("GOOGLE_PLACES_KEY", "")
     if not key:
         print("GOOGLE_PLACES_KEY가 없습니다", file=sys.stderr)
         return 1
+    if "--count" in sys.argv:
+        count_only(key)
+        return 0
     use_claude = bool(os.environ.get("ANTHROPIC_API_KEY"))
     if not use_claude:
         print("ANTHROPIC_API_KEY가 없어 후기 분석 없이 별점으로만 점수를 매깁니다", file=sys.stderr)
@@ -317,7 +337,7 @@ def main() -> int:
     cache = {k: v for k, v in cache.items() if k in live}
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     OUT.write_text(json.dumps({
-        "area": "·".join(a["name"].removesuffix("구") for a in AREAS),
+        "area": SEOUL["name"],
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "hospitals": hospitals,
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
