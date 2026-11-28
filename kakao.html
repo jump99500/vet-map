@@ -348,7 +348,7 @@ fetch("data/hospitals.json", { cache: "no-cache" }).then(r => r.json()).then(d =
     `즐겨찾기는 이 폰에만 저장돼요. 별점·후기: Google`;
   render();
   locate();
-}).catch(() => { $("status").textContent = "데이터를 못 불러왔어요"; });
+}).catch(e => { console.error(e); $("status").textContent = "데이터를 못 불러왔어요 (" + e.message + ")"; });
 }
 if (window.kakao && kakao.maps) {
   kakao.maps.load(() => { initMap(); start(); });
