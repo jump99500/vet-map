@@ -1,0 +1,2603 @@
+{
+ "area": "용산구",
+ "updated": "2026-11-28T15:44Z",
+ "hospitals": [
+  {
+   "id": "ChIJrcmItR-ifDURc4JqLF16YhQ",
+   "name": "BADA Animal Hospital",
+   "address": "서울특별시 용산구 용산동5가 번지 상가 지층 24-1 파크타워 비21호",
+   "lat": 37.5239562,
+   "lng": 126.9719637,
+   "rating": 5,
+   "reviews": 84,
+   "phone": "02-792-2561",
+   "google": "https://maps.google.com/?cid=1468870969071927923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://www.seoulvet.com/",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 6:30",
+    "화요일: 오전 9:00 ~ 오후 6:30",
+    "수요일: 오전 10:00 ~ 오후 5:00",
+    "목요일: 오전 9:00 ~ 오후 6:30",
+    "금요일: 오전 10:00 ~ 오후 6:30",
+    "토요일: 오전 9:00 ~ 오후 5:00",
+    "일요일: 오전 10:00 ~ 오후 4:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 77,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 77,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ79bibU-ifDUR2TL7xlroM0I",
+   "name": "한사랑동물병원",
+   "address": "서울특별시 용산구 신흥로 36-1 1층",
+   "lat": 37.5416691,
+   "lng": 126.9873793,
+   "rating": 4.9,
+   "reviews": 27,
+   "phone": "02-749-8275",
+   "google": "https://maps.google.com/?cid=4770411906898539225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 11:00 ~ 오후 8:00",
+    "화요일: 오전 11:00 ~ 오후 8:00",
+    "수요일: 휴무일",
+    "목요일: 오전 11:00 ~ 오후 8:00",
+    "금요일: 오전 11:00 ~ 오후 8:00",
+    "토요일: 오전 11:00 ~ 오후 6:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 68,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 68,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJTeZscJCZfDURKiNzWQ14Xes",
+   "name": "마포아이뷰안과동물병원",
+   "address": "서울특별시 마포구 토정로31길 12 아이뷰안과동물병원 2층",
+   "lat": 37.5414692,
+   "lng": 126.94247259999999,
+   "rating": 5,
+   "reviews": 10,
+   "phone": "02-6952-7526",
+   "google": "https://maps.google.com/?cid=16959843770477781802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://m.place.naver.com/pet/2028303011/home?entry=pll&bk_query=%EB%A7%88%ED%8F%AC%EC%95%84%EC%9D%B4%EB%B7%B0%EC%95%88%EA%B3%BC",
+   "hours": [
+    "월요일: 오전 9:30 ~ 오후 6:30",
+    "화요일: 오전 9:30 ~ 오후 6:30",
+    "수요일: 오전 9:30 ~ 오후 6:30",
+    "목요일: 휴무일",
+    "금요일: 오전 9:30 ~ 오후 6:30",
+    "토요일: 오전 9:30 ~ 오후 6:30",
+    "일요일: 오전 9:30 ~ 오후 6:30"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 64,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 64,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ-RmZ8LWZfDURBDHd2Hhngvc",
+   "name": "링크동물의료센터",
+   "address": "서울특별시 서대문구 신촌로 209 링크동물의료센터",
+   "lat": 37.5571583,
+   "lng": 126.9492609,
+   "rating": 4.9,
+   "reviews": 14,
+   "phone": "02-393-7577",
+   "google": "https://maps.google.com/?cid=17834931243072696580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://linkamc.kr/",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 9:00",
+    "화요일: 오전 9:00 ~ 오후 9:00",
+    "수요일: 오전 9:00 ~ 오후 9:00",
+    "목요일: 오전 9:00 ~ 오후 9:00",
+    "금요일: 오전 9:00 ~ 오후 9:00",
+    "토요일: 오전 9:00 ~ 오후 9:00",
+    "일요일: 오전 9:00 ~ 오후 6:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 64,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 64,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJVW4Hlk-ifDUR-6S9KgvrkaI",
+   "name": "퍼스동물병원",
+   "address": "서울특별시 용산구 신흥로 54",
+   "lat": 37.543073,
+   "lng": 126.98780499999998,
+   "rating": 4.7,
+   "reviews": 67,
+   "phone": "02-790-7508",
+   "google": "https://maps.google.com/?cid=11714402538961609979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://www.facebook.com/perthamc/",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 7:00",
+    "화요일: 오전 10:00 ~ 오후 7:00",
+    "수요일: 오전 10:00 ~ 오후 7:00",
+    "목요일: 오전 10:00 ~ 오후 7:00",
+    "금요일: 오전 10:00 ~ 오후 7:00",
+    "토요일: 오전 10:00 ~ 오후 7:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 64,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 64,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJmf4ghLCjfDURrAtAuRuc_zs",
+   "name": "달래동물의료센터",
+   "address": "서울특별시 용산구 한남동 프라자 76 2층 달래동물의료센터",
+   "lat": 37.5355035,
+   "lng": 127.00653909999998,
+   "rating": 4.7,
+   "reviews": 29,
+   "phone": "02-794-1255",
+   "google": "https://maps.google.com/?cid=4323345810184997804&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 9:00",
+    "화요일: 오전 10:00 ~ 오후 9:00",
+    "수요일: 오전 10:00 ~ 오후 9:00",
+    "목요일: 오전 10:00 ~ 오후 9:00",
+    "금요일: 오전 10:00 ~ 오후 9:00",
+    "토요일: 오전 10:00 ~ 오후 9:00",
+    "일요일: 오후 1:00~6:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 61,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 61,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJsXPkkcujfDURlh0FJJG9A_g",
+   "name": "보광동물병원",
+   "address": "서울특별시 용산구 보광동 80-11",
+   "lat": 37.5264568,
+   "lng": 127.0007184,
+   "rating": 5,
+   "reviews": 7,
+   "phone": "02-790-9808",
+   "google": "https://maps.google.com/?cid=17871336177408482710&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 61,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 61,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJB0NPILejfDURlagNFwc8twI",
+   "name": "한남동물병원",
+   "address": "서울특별시 용산구 한남동",
+   "lat": 37.5323764,
+   "lng": 127.0052674,
+   "rating": 5,
+   "reviews": 6,
+   "phone": "02-793-9230",
+   "google": "https://maps.google.com/?cid=195691109963114645&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 11:00 ~ 오후 5:30",
+    "화요일: 오전 11:00 ~ 오후 5:30",
+    "수요일: 오전 11:00 ~ 오후 5:30",
+    "목요일: 오전 11:00 ~ 오후 5:30",
+    "금요일: 오전 11:00 ~ 오후 5:30",
+    "토요일: 오전 11:00 ~ 오후 5:30",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 60,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 60,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJWyQpiQ6ifDURVbN88jp7qIU",
+   "name": "효창동물병원",
+   "address": "서울특별시 용산구 효창동 70-11",
+   "lat": 37.5392601,
+   "lng": 126.9618608,
+   "rating": 4.7,
+   "reviews": 18,
+   "phone": "02-711-4527",
+   "google": "https://maps.google.com/?cid=9631083296238383957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 59,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 59,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJq6qqqnmifDURXq3s6yvUNRs",
+   "name": "마음을나누는동물병원",
+   "address": "서울특별시 서대문구 신촌로35길 10",
+   "lat": 37.557797799999996,
+   "lng": 126.9554328,
+   "rating": 4.6,
+   "reviews": 31,
+   "phone": "02-365-7582",
+   "google": "https://maps.google.com/?cid=1960706497896557918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://m.cafe.naver.com/ca-fe/manadong",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 6:00",
+    "화요일: 오전 10:00 ~ 오후 6:00",
+    "수요일: 오전 10:00 ~ 오후 6:00",
+    "목요일: 휴무일",
+    "금요일: 오전 10:00 ~ 오후 6:00",
+    "토요일: 오전 10:00 ~ 오후 5:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 58,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 58,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJATYDYVGjfDURTwNtE-7hItc",
+   "name": "원스동물병원",
+   "address": "서울특별시 용산구 청파로47길 16",
+   "lat": 37.5449499,
+   "lng": 126.96948239999999,
+   "rating": 4.7,
+   "reviews": 13,
+   "phone": "02-719-8275",
+   "google": "https://maps.google.com/?cid=15502201280007045967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 8:00",
+    "화요일: 오전 10:00 ~ 오후 8:00",
+    "수요일: 오전 10:00 ~ 오후 8:00",
+    "목요일: 오전 10:00 ~ 오후 8:00",
+    "금요일: 오전 10:00 ~ 오후 8:00",
+    "토요일: 오전 10:00 ~ 오후 8:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 58,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 58,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ3aOaLwOjfDURP0mFsLzJObU",
+   "name": "한남심장내과동물병원(Hannam Cardiology & Internal Medicine Animal Hospital)",
+   "address": "서울특별시 용산구 독서당로 46 111,112호",
+   "lat": 37.5321777,
+   "lng": 127.00727449999998,
+   "rating": 5,
+   "reviews": 4,
+   "phone": "02-6085-4777",
+   "google": "https://maps.google.com/?cid=13058690406790023487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://hannamheart.com/",
+   "hours": [
+    "월요일: 오전 9:30 ~ 오후 7:00",
+    "화요일: 오전 9:30 ~ 오후 7:00",
+    "수요일: 오전 9:30 ~ 오후 7:00",
+    "목요일: 오전 9:30 ~ 오후 7:00",
+    "금요일: 오전 9:30 ~ 오후 7:00",
+    "토요일: 오전 9:30 ~ 오후 7:00",
+    "일요일: 오전 9:30 ~ 오후 7:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 57,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 57,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ1bnFUQCjfDURzh83zuoCdjk",
+   "name": "클레어동물병원(CLAIRE animal clinic)",
+   "address": "서울특별시 서초구 잠원로8길 25 212호 신반포스퀘어",
+   "lat": 37.5141449,
+   "lng": 127.01170939999999,
+   "rating": 5,
+   "reviews": 3,
+   "phone": "02-6952-7505",
+   "google": "https://maps.google.com/?cid=4140500114919071694&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://blog.naver.com/claire_ac",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 8:00",
+    "화요일: 오전 10:00 ~ 오후 8:00",
+    "수요일: 오전 10:00 ~ 오후 8:00",
+    "목요일: 오전 10:00 ~ 오후 8:00",
+    "금요일: 오전 10:00 ~ 오후 8:00",
+    "토요일: 오전 10:00 ~ 오후 5:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJe2q_b8GjfDURkXmnDP5Ekag",
+   "name": "리즈동물병원",
+   "address": "서울특별시 서초구 잠원동 49-8",
+   "lat": 37.521223,
+   "lng": 127.0151286,
+   "rating": 4.8,
+   "reviews": 5,
+   "phone": "02-535-7579",
+   "google": "https://maps.google.com/?cid=12146565527919622545&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJh1ayE0iifDURQnAmU2X6vjU",
+   "name": "이태원동물병원 Itaewon Animal Hospital",
+   "address": "서울특별시 용산구 녹사평대로 210",
+   "lat": 37.5364077,
+   "lng": 126.98723919999998,
+   "rating": 4.5,
+   "reviews": 54,
+   "phone": "02-797-6677",
+   "google": "https://maps.google.com/?cid=3872808042678874178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://www.vetmedic.co.kr/",
+   "hours": [
+    "월요일: 휴무일",
+    "화요일: 오전 9:00 ~ 오후 6:00",
+    "수요일: 오전 9:00 ~ 오후 6:00",
+    "목요일: 오전 9:00 ~ 오후 6:00",
+    "금요일: 오전 9:00 ~ 오후 6:00",
+    "토요일: 오전 9:00 ~ 오후 6:00",
+    "일요일: 오전 9:00 ~ 오후 6:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJd0fh3kyZfDURirg4HTxbzEo",
+   "name": "마포온 동물메디컬센터",
+   "address": "서울특별시 마포구 마포대로 173-14 센텀슬로우스퀘어 3층",
+   "lat": 37.5507476,
+   "lng": 126.9534367,
+   "rating": 5,
+   "reviews": 3,
+   "phone": "02-2039-3535",
+   "google": "https://maps.google.com/?cid=5389783167802062986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 9:30 ~ 오후 10:00",
+    "화요일: 오전 9:30 ~ 오후 10:00",
+    "수요일: 오전 9:30 ~ 오후 10:00",
+    "목요일: 오전 9:30 ~ 오후 10:00",
+    "금요일: 오전 9:30 ~ 오후 10:00",
+    "토요일: 오전 9:30 ~ 오후 10:00",
+    "일요일: 오전 9:30 ~ 오후 10:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJazmpiqSYfDURqWwOdg4bxSI",
+   "name": "굿모닝동물병원#반려동물내과,외과#변려동물안과#마포구동물병원",
+   "address": "서울특별시 마포구 독막로 295 삼부골든타워",
+   "lat": 37.5445091,
+   "lng": 126.94594550000001,
+   "rating": 4.8,
+   "reviews": 5,
+   "phone": "02-711-3375",
+   "google": "https://maps.google.com/?cid=2505438516625697961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 8:00",
+    "화요일: 오전 10:00 ~ 오후 8:00",
+    "수요일: 오전 10:00 ~ 오후 8:00",
+    "목요일: 오전 10:00 ~ 오후 8:00",
+    "금요일: 오전 10:00 ~ 오후 8:00",
+    "토요일: 오전 10:00 ~ 오후 4:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ0eMeBKCjfDURPBESnZFycsU",
+   "name": "옥수수동물병원",
+   "address": "서울특별시 성동구 독서당로40길 39 어울림 더리버 상가 213호",
+   "lat": 37.541650499999996,
+   "lng": 127.01806769999999,
+   "rating": 5,
+   "reviews": 3,
+   "phone": "02-2291-7582",
+   "google": "https://maps.google.com/?cid=14227560142547849532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://www.vethonors.com/",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 7:00",
+    "화요일: 오전 10:00 ~ 오후 7:00",
+    "수요일: 오전 10:00 ~ 오후 7:00",
+    "목요일: 오전 10:00 ~ 오후 7:00",
+    "금요일: 오전 10:00 ~ 오후 7:00",
+    "토요일: 오전 10:00 ~ 오후 5:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJpfnhZAqjfDURdKmh2B_EiVU",
+   "name": "오석헌동물병원",
+   "address": "서울특별시 성동구 독서당로 223 래미안옥수리버젠 상가동 1층",
+   "lat": 37.544233399999996,
+   "lng": 127.0153652,
+   "rating": 4.5,
+   "reviews": 42,
+   "phone": "02-6402-0301",
+   "google": "https://maps.google.com/?cid=6163673206090738036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 8:00",
+    "화요일: 오전 10:00 ~ 오후 8:00",
+    "수요일: 오전 10:00 ~ 오후 8:00",
+    "목요일: 오전 10:00 ~ 오후 8:00",
+    "금요일: 오전 10:00 ~ 오후 8:00",
+    "토요일: 오전 10:00 ~ 오후 6:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ7RymYA-jfDURo0vlbonuqMw",
+   "name": "애니컴메디컬센터",
+   "address": "서울특별시 중구 다산로 83-1",
+   "lat": 37.5520315,
+   "lng": 127.00802789999997,
+   "rating": 4.5,
+   "reviews": 37,
+   "phone": "02-2232-9702",
+   "google": "https://maps.google.com/?cid=14747299253863140259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://www.anicomvet.com/",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 8:30",
+    "화요일: 오전 9:00 ~ 오후 8:30",
+    "수요일: 오전 9:00 ~ 오후 8:30",
+    "목요일: 오전 9:00 ~ 오후 7:00",
+    "금요일: 오전 9:00 ~ 오후 7:00",
+    "토요일: 오전 9:00 ~ 오후 7:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ25PXytyjfDURGYtx3VS_eRE",
+   "name": "이상록동물병원",
+   "address": "서울특별시 서초구 잠원동 50-5",
+   "lat": 37.516081,
+   "lng": 127.0145084,
+   "rating": 5,
+   "reviews": 2,
+   "phone": "02-533-5505",
+   "google": "https://maps.google.com/?cid=1259247942040128281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJT836uw-ifDURtoOixwGjv1E",
+   "name": "원효종합동물병원",
+   "address": "서울특별시 용산구 원효로2가 30-4",
+   "lat": 37.5364057,
+   "lng": 126.96314029999998,
+   "rating": 5,
+   "reviews": 2,
+   "phone": "02-719-7070",
+   "google": "https://maps.google.com/?cid=5890606065663509430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJFfqvZUqjKaARYre_U0_TcQo",
+   "name": "아떼꼬떼 동물병원",
+   "address": "서울특별시 마포구 대흥로 183 제상가 2동 제201호, 202호",
+   "lat": 37.5551075,
+   "lng": 126.94552850000001,
+   "rating": 5,
+   "reviews": 2,
+   "phone": "02-2088-5055",
+   "google": "https://maps.google.com/?cid=752614950408533858&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://atescotes.co.kr/",
+   "hours": [
+    "월요일: 오후 2:00~5:00, 오후 6:00~9:00",
+    "화요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~7:00",
+    "수요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~7:00",
+    "목요일: 휴무일",
+    "금요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~7:00",
+    "토요일: 오전 9:00 ~ 오후 4:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ-1Qq0quYfDURpoHi7gh7Qr0",
+   "name": "차오름동물병원",
+   "address": "서울특별시 마포구 마포대로 208 효성인텔리안 106호",
+   "lat": 37.5525084,
+   "lng": 126.9565554,
+   "rating": 4.5,
+   "reviews": 17,
+   "phone": "02-706-7975",
+   "google": "https://maps.google.com/?cid=13637597899929059750&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 7:00",
+    "화요일: 오전 10:00 ~ 오후 7:00",
+    "수요일: 오전 10:00 ~ 오후 7:00",
+    "목요일: 휴무일",
+    "금요일: 오전 10:00 ~ 오후 7:00",
+    "토요일: 오전 10:00 ~ 오후 4:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJc7v0YqOYfDUR4UwidHDOO-s",
+   "name": "아이웰동물의료센터",
+   "address": "서울특별시 마포구 염리동 156-1번지 1층",
+   "lat": 37.546118799999995,
+   "lng": 126.9452243,
+   "rating": 4.5,
+   "reviews": 19,
+   "phone": "",
+   "google": "https://maps.google.com/?cid=16950368604919057633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJRTiQyXSifDUR4P2IzwFyU5E",
+   "name": "CT종합동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.546614999999996,
+   "lng": 126.95747250000001,
+   "rating": 5,
+   "reviews": 2,
+   "phone": "02-6375-0075",
+   "google": "https://maps.google.com/?cid=10471838910668930528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJwy0ZzQ-jfDURpIY17TTJgfM",
+   "name": "미래지동물의료센터",
+   "address": "서울특별시 중구 신당2동 다산로 107",
+   "lat": 37.5536414,
+   "lng": 127.0096041,
+   "rating": 4.5,
+   "reviews": 13,
+   "phone": "02-2233-7574",
+   "google": "https://maps.google.com/?cid=17546526852367353508&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 24시간 영업",
+    "화요일: 24시간 영업",
+    "수요일: 24시간 영업",
+    "목요일: 24시간 영업",
+    "금요일: 24시간 영업",
+    "토요일: 24시간 영업",
+    "일요일: 24시간 영업"
+   ],
+   "tags": [
+    "24시",
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJwWTtPzWifDURyewqMmXDeTI",
+   "name": "청화동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.5284255,
+   "lng": 126.9923853,
+   "rating": 4.4,
+   "reviews": 52,
+   "phone": "02-792-7602",
+   "google": "https://maps.google.com/?cid=3637153013479173321&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 7:00",
+    "화요일: 오전 9:00 ~ 오후 7:00",
+    "수요일: 오전 9:00 ~ 오후 7:00",
+    "목요일: 오전 9:00 ~ 오후 7:00",
+    "금요일: 오전 9:00 ~ 오후 7:00",
+    "토요일: 오전 9:00 ~ 오후 7:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 51,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 51,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ3R538bqjfDURrdMKIwW7VMo",
+   "name": "더힐동물의료센터",
+   "address": "서울특별시 용산구 한남동 29-6",
+   "lat": 37.5346037,
+   "lng": 127.00955259999998,
+   "rating": 4.4,
+   "reviews": 34,
+   "phone": "02-792-8275",
+   "google": "https://maps.google.com/?cid=14579483524442280877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://blog.naver.com/thehillvet",
+   "hours": [
+    "월요일: 24시간 영업",
+    "화요일: 24시간 영업",
+    "수요일: 24시간 영업",
+    "목요일: 24시간 영업",
+    "금요일: 24시간 영업",
+    "토요일: 24시간 영업",
+    "일요일: 24시간 영업"
+   ],
+   "tags": [
+    "24시",
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 51,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 51,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ2ZfR6eehfDURgEJcZvQ0egg",
+   "name": "흑석24시동물병원",
+   "address": "서울특별시 동작구 흑석동",
+   "lat": 37.508021299999996,
+   "lng": 126.96398769999999,
+   "rating": 4.4,
+   "reviews": 17,
+   "phone": "02-822-0275",
+   "google": "https://maps.google.com/?cid=610858923756110464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 24시간 영업",
+    "화요일: 24시간 영업",
+    "수요일: 24시간 영업",
+    "목요일: 24시간 영업",
+    "금요일: 24시간 영업",
+    "토요일: 24시간 영업",
+    "일요일: 24시간 영업"
+   ],
+   "tags": [
+    "24시",
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJe281L_WhfDURRBJwVQQIA_M",
+   "name": "베이동물병원",
+   "address": "Hangang Mansion 11, 102, 248 이촌로 이촌제1동 용산구 서울특별시",
+   "lat": 37.517848099999995,
+   "lng": 126.97296150000001,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-749-7588",
+   "google": "https://maps.google.com/?cid=17510848590852919876&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~8:00",
+    "화요일: 휴무일",
+    "수요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~8:00",
+    "목요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~8:00",
+    "금요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~8:00",
+    "토요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~8:00",
+    "일요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~8:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJC8g_y32hfDUR4SYROsWdpIc",
+   "name": "유림종합동물병원",
+   "address": "서울특별시 서초구 잠원동 72-2",
+   "lat": 37.508747199999995,
+   "lng": 127.0035315,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-593-1042",
+   "google": "https://maps.google.com/?cid=9774110561709139681&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJYcAxUgCjfDUR758aNqDlLvc",
+   "name": "용산마음동물병원",
+   "address": "서울특별시 용산구 백범로 340 2 층",
+   "lat": 37.5376711,
+   "lng": 126.96660809999999,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "",
+   "google": "https://maps.google.com/?cid=17811426052562132975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJG3P-UOGjfDUR6RiF3NeLPz8",
+   "name": "더베이스 동물피부과병원",
+   "address": "서울특별시 용산구 한강대로 95 래미안용산 더 센트럴 B동 지하 2층 263호",
+   "lat": 37.5296477,
+   "lng": 126.9672785,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-6954-0175",
+   "google": "https://maps.google.com/?cid=4557515107156170985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://thebasevd.co.kr/",
+   "hours": [
+    "월요일: 오전 2:30 ~ 오후 6:30",
+    "화요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
+    "수요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
+    "목요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
+    "금요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
+    "토요일: 오전 9:30 ~ 오후 2:30",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJAejd1BOifDURLdCAAPMRFrI",
+   "name": "엉클장동물병원",
+   "address": "리첸시아 용산구 A 동 106호 KR 서울특별시 용산구 백범로 341",
+   "lat": 37.538275299999995,
+   "lng": 126.9673632,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-713-0053",
+   "google": "https://maps.google.com/?cid=12832463923621974061&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 12:00, 오후 1:00~7:00",
+    "화요일: 오전 10:00 ~ 오후 12:00, 오후 1:00~7:00",
+    "수요일: 오전 10:00 ~ 오후 12:00, 오후 1:00~7:00",
+    "목요일: 오전 11:00 ~ 오후 5:00",
+    "금요일: 오전 10:00 ~ 오후 12:00, 오후 1:00~7:00",
+    "토요일: 오전 10:00 ~ 오후 3:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJg4TtwnGjfDUReX-7ouOK9bk",
+   "name": "워너비동물병원 용산점",
+   "address": "서울특별시 용산구 서빙고로 67",
+   "lat": 37.5246855,
+   "lng": 126.96854619999999,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "",
+   "google": "https://maps.google.com/?cid=13399768976603185017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJDyPL942jfDURuEZSRUFh1ag",
+   "name": "한남키동물의료센터",
+   "address": "서울특별시 용산구 독서당로 116 1층",
+   "lat": 37.5363411,
+   "lng": 127.01225900000001,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-2038-8365",
+   "google": "https://maps.google.com/?cid=12165736901375051448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://hnkeyvet.com/landing.php",
+   "hours": [
+    "월요일: 24시간 영업",
+    "화요일: 24시간 영업",
+    "수요일: 24시간 영업",
+    "목요일: 24시간 영업",
+    "금요일: 24시간 영업",
+    "토요일: 24시간 영업",
+    "일요일: 24시간 영업"
+   ],
+   "tags": [
+    "24시",
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJQ-3Yqj-ZfDUR2muhFw_qkAc",
+   "name": "힐링동물병원 & 건강검진센터",
+   "address": "서울특별시 마포구 백범로31길 7 101동 104호",
+   "lat": 37.545170899999995,
+   "lng": 126.9487968,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-713-8275",
+   "google": "https://maps.google.com/?cid=545192905453693914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://healingah.com/",
+   "hours": [
+    "월요일: 오전 9:30 ~ 오후 8:00",
+    "화요일: 오전 9:30 ~ 오후 8:00",
+    "수요일: 오전 9:30 ~ 오후 8:00",
+    "목요일: 오전 9:30 ~ 오후 8:00",
+    "금요일: 오전 9:30 ~ 오후 8:00",
+    "토요일: 오전 9:30 ~ 오후 6:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ55cBLACZfDURBhhScjyfaqo",
+   "name": "KKAEBIE VET CLINIC",
+   "address": "서울특별시 마포구 마포대로 53 203 호",
+   "lat": 37.54144,
+   "lng": 126.94722329999999,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-711-7582",
+   "google": "https://maps.google.com/?cid=12279802415943915526&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://kkaebievet.com/",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 9:00",
+    "화요일: 휴무일",
+    "수요일: 오전 10:00 ~ 오후 9:00",
+    "목요일: 오전 10:00 ~ 오후 9:00",
+    "금요일: 오전 10:00 ~ 오후 9:00",
+    "토요일: 오전 10:00 ~ 오후 9:00",
+    "일요일: 오전 10:00 ~ 오후 9:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJR87y2WyjfDURfTl8qPtaOvY",
+   "name": "한빛동물병원",
+   "address": "서울특별시 성동구 금호동2가 485-1",
+   "lat": 37.553343,
+   "lng": 127.01955079999999,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-2233-1848",
+   "google": "https://maps.google.com/?cid=17742593718889494909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 7:00",
+    "화요일: 오전 10:00 ~ 오후 7:00",
+    "수요일: 오전 10:00 ~ 오후 7:00",
+    "목요일: 오전 10:00 ~ 오후 7:00",
+    "금요일: 오전 10:00 ~ 오후 7:00",
+    "토요일: 오전 10:00 ~ 오후 5:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJaQCxVKOYfDURkPSouyEJL8Y",
+   "name": "마포동물병원",
+   "address": "서울특별시 마포구 대흥동 201-1",
+   "lat": 37.5470231,
+   "lng": 126.94341139999999,
+   "rating": 4.5,
+   "reviews": 2,
+   "phone": "02-711-3475",
+   "google": "https://maps.google.com/?cid=14280642983902114960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 49,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 49,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJwZo9r-ehfDURcWfi-JnEh_A",
+   "name": "이수의과동물병원",
+   "address": "서울특별시 동작구 흑석동 109-1",
+   "lat": 37.509236,
+   "lng": 126.96258379999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-815-8815",
+   "google": "https://maps.google.com/?cid=17332037856543270769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ2ZfR6eehfDURhK_1eCkY644",
+   "name": "흑석종합동물센터",
+   "address": "서울특별시 동작구 흑석동 6-5번지",
+   "lat": 37.508021299999996,
+   "lng": 126.96398769999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-822-0275",
+   "google": "https://maps.google.com/?cid=10298351539314864004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJK1aIF_WhfDURs1oHxJtLqEg",
+   "name": "구림동물병원",
+   "address": "서울특별시 용산구 이촌동 301-151",
+   "lat": 37.5199571,
+   "lng": 126.97413789999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-795-8608",
+   "google": "https://maps.google.com/?cid=5235517699199031987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJDX0EHYqhfDURPcCK-n2Myhs",
+   "name": "칼리S동물병원",
+   "address": "서울특별시 용산구 이촌동 301-160",
+   "lat": 37.5185268,
+   "lng": 126.98067959999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-790-2344",
+   "google": "https://maps.google.com/?cid=2002567457021804605&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJX7p6tiejfDUR1pWh6_iFMPw",
+   "name": "동물병원 그린숲",
+   "address": "서울특별시 서초구 잠원동 강남대로 589 27-2",
+   "lat": 37.514387299999996,
+   "lng": 127.01915000000001,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-544-7582",
+   "google": "https://maps.google.com/?cid=18172171800591570390&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://greensoop.co.kr/",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 7:00",
+    "화요일: 오전 10:00 ~ 오후 7:00",
+    "수요일: 휴무일",
+    "목요일: 오전 10:00 ~ 오후 7:00",
+    "금요일: 오전 10:00 ~ 오후 7:00",
+    "토요일: 오전 10:00 ~ 오후 1:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJpx_h1OmjfDUR6ALwZgZ3eKg",
+   "name": "유림종합동물병원",
+   "address": "서울특별시 서초구 잠원동 12-25",
+   "lat": 37.5170694,
+   "lng": 127.0187447,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-514-0040",
+   "google": "https://maps.google.com/?cid=12139583664957686504&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJY8rIR-ejfDUR4QBj97j9ppo",
+   "name": "STAR동물종합병원",
+   "address": "서울특별시 서초구 반포1동 705-2",
+   "lat": 37.510308099999996,
+   "lng": 127.01982129999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-3447-1357",
+   "google": "https://maps.google.com/?cid=11143873298841141473&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJQXSzRdmjfDURIzUUcifR0wE",
+   "name": "유림동물병원분원",
+   "address": "서울특별시 서초구 잠원동 60-3",
+   "lat": 37.5115117,
+   "lng": 127.0123435,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-3478-1045",
+   "google": "https://maps.google.com/?cid=131678781471733027&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJxdBBy32hfDURIta0ml82L40",
+   "name": "파파동물병원",
+   "address": "서울특별시 서초구 잠원로4길 33-2 스타빌딩 106호",
+   "lat": 37.5127866,
+   "lng": 127.01049649999997,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-2039-9780",
+   "google": "https://maps.google.com/?cid=10173409867498575394&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJVTkE09ijfDURvUm_XpC8jtY",
+   "name": "해뜨는동물병원해질녘책방",
+   "address": "대한민국 서울특별시",
+   "lat": 37.509419099999995,
+   "lng": 127.01304979999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-536-6469",
+   "google": "https://maps.google.com/?cid=15460501899060398525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJBVx7WgOifDURpcuiktKizq4",
+   "name": "쿨펫동물병원",
+   "address": "서울특별시 용산구 한강로3가 40-999",
+   "lat": 37.5288539,
+   "lng": 126.96404469999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-2012-3875",
+   "google": "https://maps.google.com/?cid=12596184233088830373&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJBVx7WgOifDURDbKBLIb39VM",
+   "name": "더펫컴퍼니용산점",
+   "address": "서울특별시 용산구 한강로3가 40-999",
+   "lat": 37.5288539,
+   "lng": 126.96404469999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-2012-1256",
+   "google": "https://maps.google.com/?cid=6050013830086504973&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJF07glg6ifDUREU0rlvTj7eE",
+   "name": "펫동물병원",
+   "address": "서울특별시 효창동 79-1번지 1층 용산구 서울특별시 KR",
+   "lat": 37.5395573,
+   "lng": 126.96106669999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-3275-0079",
+   "google": "https://maps.google.com/?cid=16279918867645156625&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJM9Wvd1ijfDURS_5QNYG1z2g",
+   "name": "장수멍멍",
+   "address": "서울특별시 용산구 서빙고로 17",
+   "lat": 37.5266412,
+   "lng": 126.96662579999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "010-5701-8947",
+   "google": "https://maps.google.com/?cid=7552454666673520203&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJtzrMMqGjfDURn5NULO0-BoA",
+   "name": "에스동물병원",
+   "address": "서울특별시 용산구 서빙고로 17 용산센트럴파크 몰 1층 146호",
+   "lat": 37.5250773,
+   "lng": 126.967788,
+   "rating": 4.3,
+   "reviews": 11,
+   "phone": "02-797-7975",
+   "google": "https://maps.google.com/?cid=9225130075086951327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://blog.naver.com/sanimalclinic",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 8:00",
+    "화요일: 오전 10:00 ~ 오후 8:00",
+    "수요일: 오전 10:00 ~ 오후 8:00",
+    "목요일: 오전 10:00 ~ 오후 8:00",
+    "금요일: 오전 10:00 ~ 오후 8:00",
+    "토요일: 오전 10:00 ~ 오후 3:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJafUsJbCjfDURIIyvmmYToCw",
+   "name": "(주)쿨캣츠클럽",
+   "address": "서울특별시 용산구 한남동 713-2번지 1층",
+   "lat": 37.5372352,
+   "lng": 127.0059508,
+   "rating": null,
+   "reviews": 0,
+   "phone": "",
+   "google": "https://maps.google.com/?cid=3215591465345322016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJnVuRkJ-YfDUR5HTs1oD_pik",
+   "name": "FLYING PET",
+   "address": "Mapodaero11-gil, 35, Mapo-gu, 서울특별시",
+   "lat": 37.548915,
+   "lng": 126.95215300000001,
+   "rating": 4.3,
+   "reviews": 53,
+   "phone": "02-2135-2225",
+   "google": "https://maps.google.com/?cid=3001367130515731684&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://blog.naver.com/flyingpet82",
+   "hours": [
+    "월요일: 오전 9:30 ~ 오후 7:30",
+    "화요일: 오전 9:30 ~ 오후 7:30",
+    "수요일: 오전 9:30 ~ 오후 7:30",
+    "목요일: 오전 9:30 ~ 오후 7:30",
+    "금요일: 오전 9:30 ~ 오후 7:30",
+    "토요일: 오전 9:30 ~ 오후 7:30",
+    "일요일: 오전 10:30 ~ 오후 5:30"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJt096WgCZfDURsqiws2zBaW8",
+   "name": "오복동물치과병원",
+   "address": "서울특별시 마포구 독막로 257-1",
+   "lat": 37.546295,
+   "lng": 126.94230289999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "050-71487-6118",
+   "google": "https://maps.google.com/?cid=8028160483379947698&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://blog.naver.com/snap1727",
+   "hours": [
+    "월요일: 오전 9:30 ~ 오후 6:00",
+    "화요일: 오전 9:30 ~ 오후 6:00",
+    "수요일: 오전 9:30 ~ 오후 6:00",
+    "목요일: 휴무일",
+    "금요일: 오전 9:30 ~ 오후 7:30",
+    "토요일: 오전 9:30 ~ 오후 6:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJr8Rdc3aifDURBCCIvO3kVjk",
+   "name": "아현종합동물병원",
+   "address": "서울특별시 마포구 아현동 614-7",
+   "lat": 37.5518418,
+   "lng": 126.9555277,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-364-7582",
+   "google": "https://maps.google.com/?cid=4131741417880428548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJtRdcgXWifDURZ9RtY80JJsk",
+   "name": "파크동물병원",
+   "address": "서울특별시 공덕동 463번지 마포현대하이엘 110호 마포구 서울특별시 KR",
+   "lat": 37.5498579,
+   "lng": 126.95441869999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-6353-2633",
+   "google": "https://maps.google.com/?cid=14494283228479607911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJc7v0YqOYfDURxTkFAa5tGDY",
+   "name": "공덕종합동물병원",
+   "address": "서울특별시 마포구 염리동",
+   "lat": 37.546118799999995,
+   "lng": 126.9452243,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-717-3333",
+   "google": "https://maps.google.com/?cid=3897986071598021061&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJCUNRPnqifDURSOu9-xOOW6Q",
+   "name": "예스동물병원",
+   "address": "서울특별시 아현동 774번지 214호 마포래미안푸르지오아파트 상가 마포구 서울특별시 KR",
+   "lat": 37.5555704,
+   "lng": 126.9606316,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-363-7975",
+   "google": "https://maps.google.com/?cid=11843215861579901768&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJYQBTBniifDURVWPPtaZKzMA",
+   "name": "소망동물병원",
+   "address": "서울특별시 아현동 331-2번지 1호 2층 마포구 서울특별시 KR",
+   "lat": 37.5570605,
+   "lng": 126.95428520000002,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-719-7052",
+   "google": "https://maps.google.com/?cid=13892561030406431573&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJp6qGLWKifDURFXB8lsWGZcE",
+   "name": "쿨펫동물병원",
+   "address": "서울특별시 중구 봉래동2가 122",
+   "lat": 37.5574069,
+   "lng": 126.9694999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-393-7588",
+   "google": "https://maps.google.com/?cid=13935692805159284757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJUWRF6gijfDURgi7_U5FFSBE",
+   "name": "남산동물병원",
+   "address": "서울특별시 신당동 844번지 남산타운 5호 상가2동 217 중구 서울특별시 KR",
+   "lat": 37.549138899999996,
+   "lng": 127.0093824,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-2256-1100",
+   "google": "https://maps.google.com/?cid=1245321787449749122&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJIwi2SBCjfDURkoZSDwY4-Qc",
+   "name": "올렛동물병원약품",
+   "address": "서울특별시 신당동 422-1번지 지하동 1층 청화빌딩 중구 서울특별시 KR",
+   "lat": 37.5562426,
+   "lng": 127.0099177,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-742-6021",
+   "google": "https://maps.google.com/?cid=574552026144474770&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJDX0EHYqhfDURnHA8ZxugbnQ",
+   "name": "금강동물병원",
+   "address": "서울특별시 용산구 이촌로 300 렉스상가",
+   "lat": 37.517478499999996,
+   "lng": 126.98054010000001,
+   "rating": 4.2,
+   "reviews": 5,
+   "phone": "02-798-7512",
+   "google": "https://maps.google.com/?cid=8389819195394388124&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://petplus0501.cafe24.com/index.php?mid=sub3_2&document_srl=8259",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 46,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 46,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ5y_N22yjfDURNH0zsEHZCwU",
+   "name": "Hanvit Animal Hospital",
+   "address": "63-1, 금호산길 성동구 서울특별시",
+   "lat": 37.5540016,
+   "lng": 127.01940289999999,
+   "rating": 4,
+   "reviews": 1,
+   "phone": "02-2286-6146",
+   "google": "https://maps.google.com/?cid=363623071085722932&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 46,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 46,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJo72n2BGjfDURjZpZAT1SSGc",
+   "name": "웰펫동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.5542127,
+   "lng": 127.01143729999998,
+   "rating": 4.2,
+   "reviews": 9,
+   "phone": "02-2256-7582",
+   "google": "https://maps.google.com/?cid=7442288806198876813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 45,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 45,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJz_jbJV2ifDURK1l9ORAH79Q",
+   "name": "아프리카동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.548667099999996,
+   "lng": 126.9779279,
+   "rating": 4.2,
+   "reviews": 20,
+   "phone": "02-773-1119",
+   "google": "https://maps.google.com/?cid=15343490221739956523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 8:00",
+    "화요일: 오전 9:00 ~ 오후 8:00",
+    "수요일: 오전 9:00 ~ 오후 8:00",
+    "목요일: 오전 9:00 ~ 오후 8:00",
+    "금요일: 오전 9:00 ~ 오후 8:00",
+    "토요일: 오전 9:00 ~ 오후 6:30",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 44,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 44,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJB4baHvWhfDURVQC-CcEyT1c",
+   "name": "이상윤동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.5194202,
+   "lng": 126.97482730000002,
+   "rating": 4,
+   "reviews": 4,
+   "phone": "02-792-5455",
+   "google": "https://maps.google.com/?cid=6291303009133396053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 7:00",
+    "화요일: 오전 10:00 ~ 오후 7:00",
+    "수요일: 오전 10:00 ~ 오후 7:00",
+    "목요일: 오전 10:00 ~ 오후 7:00",
+    "금요일: 오전 10:00 ~ 오후 7:00",
+    "토요일: 오전 10:00 ~ 오후 7:00",
+    "일요일: 오전 10:00 ~ 오후 7:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 43,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 43,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJC3SzfQ-ifDURQZlXMtkz0vs",
+   "name": "열린동물종합병원",
+   "address": "서울특별시 용산구 원효로2가 84-10",
+   "lat": 37.535593899999995,
+   "lng": 126.96174979999999,
+   "rating": 4.1,
+   "reviews": 10,
+   "phone": "02-3273-0075",
+   "google": "https://maps.google.com/?cid=18145622856574671169&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 43,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 43,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJwxwc1HWifDURNMi7F0o5Cro",
+   "name": "24시 산들산들 동물병원",
+   "address": "서울특별시 마포구 공덕동 마포대로16길 7",
+   "lat": 37.550953,
+   "lng": 126.956476,
+   "rating": 4.2,
+   "reviews": 81,
+   "phone": "02-393-3588",
+   "google": "https://maps.google.com/?cid=13405590231210248244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://24sdsdah.modoo.at/",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 11:30",
+    "화요일: 오전 10:00 ~ 오후 11:30",
+    "수요일: 오전 10:00 ~ 오후 11:30",
+    "목요일: 오전 10:00 ~ 오후 11:30",
+    "금요일: 오전 10:00 ~ 오후 11:30",
+    "토요일: 오전 10:00 ~ 오후 11:30",
+    "일요일: 오전 10:00 ~ 오후 11:30"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 43,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 43,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJFVnXKF2ifDURHr4WIji-0Gg",
+   "name": "남산동물병원",
+   "address": "서울특별시 용산구 후암동 244-60",
+   "lat": 37.5483938,
+   "lng": 126.97799950000001,
+   "rating": 4,
+   "reviews": 4,
+   "phone": "02-778-7582",
+   "google": "https://maps.google.com/?cid=7552745723399683614&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 43,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 43,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ6_NfCuehfDURZIC46ahujAA",
+   "name": "중앙동물병원",
+   "address": "서울특별시 동작구 흑석동 162-3",
+   "lat": 37.5089305,
+   "lng": 126.96202830000001,
+   "rating": 3,
+   "reviews": 1,
+   "phone": "02-813-9952",
+   "google": "https://maps.google.com/?cid=39528168494235748&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 42,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 42,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJj9lvpmKhfDURHWC_YtI_2so",
+   "name": "쿨펫동물병원",
+   "address": "서울특별시 서초구 잠원동",
+   "lat": 37.5088837,
+   "lng": 127.00861280000001,
+   "rating": 3,
+   "reviews": 1,
+   "phone": "02-6254-7582",
+   "google": "https://maps.google.com/?cid=14617065713416757277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 42,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 42,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJcbF76K6YfDURLeWesApzxY0",
+   "name": "도화동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.5377692,
+   "lng": 126.94731990000001,
+   "rating": 4,
+   "reviews": 7,
+   "phone": "02-712-8875",
+   "google": "https://maps.google.com/?cid=10215697819509908781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 42,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 42,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJsQNKbXiifDURnetZYjWRnDI",
+   "name": "북아현동물병원",
+   "address": "서울특별시 서대문구 북아현동 신촌로 289-1",
+   "lat": 37.5574769,
+   "lng": 126.95827589999999,
+   "rating": 4.1,
+   "reviews": 24,
+   "phone": "02-393-0075",
+   "google": "https://maps.google.com/?cid=3646949456732613533&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 8:00",
+    "화요일: 오전 10:00 ~ 오후 8:00",
+    "수요일: 오전 10:00 ~ 오후 8:00",
+    "목요일: 오전 10:00 ~ 오후 8:00",
+    "금요일: 오전 10:00 ~ 오후 8:00",
+    "토요일: 오전 10:00 ~ 오후 8:00",
+    "일요일: 오전 10:00 ~ 오후 6:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 41,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 41,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJbYzElGSifDUREJAT46WU2_o",
+   "name": "백슬동물병원",
+   "address": "105호, 서울역센트럴자이 상가, 175 만리재로 중구 서울특별시",
+   "lat": 37.5536805,
+   "lng": 126.9646707,
+   "rating": 3.8,
+   "reviews": 4,
+   "phone": "",
+   "google": "https://maps.google.com/?cid=18076204969581842448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://ssah.co.kr/",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 7:00",
+    "화요일: 오전 10:00 ~ 오후 7:00",
+    "수요일: 오전 10:00 ~ 오후 7:00",
+    "목요일: 오전 10:00 ~ 오후 7:00",
+    "금요일: 오전 10:00 ~ 오후 7:00",
+    "토요일: 오전 10:00 ~ 오후 7:00",
+    "일요일: 오전 10:00 ~ 오후 7:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 41,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 41,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJCUpBfeWjfDURA6w5xCYbpJI",
+   "name": "힐스타운동물병원",
+   "address": "서울특별시 중구 다산로 32 남산타운아파트 스포츠상가 106-2호",
+   "lat": 37.5478672,
+   "lng": 127.00845170000001,
+   "rating": 3.7,
+   "reviews": 3,
+   "phone": "02-2237-7582",
+   "google": "https://maps.google.com/?cid=10566600479032847363&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://blog.naver.com/hillstown7582",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 8:00",
+    "화요일: 오전 9:00 ~ 오후 8:00",
+    "수요일: 오전 9:00 ~ 오후 8:00",
+    "목요일: 오전 9:00 ~ 오후 8:00",
+    "금요일: 오전 9:00 ~ 오후 8:00",
+    "토요일: 오전 9:00 ~ 오후 8:00",
+    "일요일: 오전 9:00 ~ 오후 6:00"
+   ],
+   "tags": [
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 41,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 41,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ7TEC4kuffDURQzva_o-F1qY",
+   "name": "시유동물메디컬센터",
+   "address": "서울특별시 용산구 이촌동 이촌로64길 24",
+   "lat": 37.5199656,
+   "lng": 126.96985889999999,
+   "rating": 4.1,
+   "reviews": 42,
+   "phone": "02-793-0075",
+   "google": "https://maps.google.com/?cid=12021943108814650179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 24시간 영업",
+    "화요일: 24시간 영업",
+    "수요일: 24시간 영업",
+    "목요일: 24시간 영업",
+    "금요일: 24시간 영업",
+    "토요일: 24시간 영업",
+    "일요일: 24시간 영업"
+   ],
+   "tags": [
+    "24시",
+    "일요일 진료"
+   ],
+   "summary": "",
+   "dog": {
+    "score": 40,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 40,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJ9bK78fShfDURjRoD29FPhwc",
+   "name": "이촌종합동물병원",
+   "address": "서울특별시 용산구 이촌동 300-83",
+   "lat": 37.5188461,
+   "lng": 126.9734713,
+   "rating": 3,
+   "reviews": 2,
+   "phone": "02-797-1231",
+   "google": "https://maps.google.com/?cid=542490042862606989&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 37,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 37,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJOTMWBcujfDURu6bd_AnsabQ",
+   "name": "21세기동물병원",
+   "address": "서울특별시 보광동 259-1번지 용산구 서울특별시 KR",
+   "lat": 37.5282487,
+   "lng": 126.99918450000001,
+   "rating": 3,
+   "reviews": 2,
+   "phone": "02-749-6750",
+   "google": "https://maps.google.com/?cid=13000181327022892731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 7:00",
+    "화요일: 오전 9:00 ~ 오후 7:00",
+    "수요일: 오전 9:00 ~ 오후 7:00",
+    "목요일: 오전 9:00 ~ 오후 7:00",
+    "금요일: 오전 9:00 ~ 오후 7:00",
+    "토요일: 오전 9:00 ~ 오후 7:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 37,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 37,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJX3b76GKZfDURjrEA78yUbOg",
+   "name": "콩닥동물병원",
+   "address": "서울특별시 마포구 마포대로 127",
+   "lat": 37.5461523,
+   "lng": 126.95212000000001,
+   "rating": 3.5,
+   "reviews": 4,
+   "phone": "02-6383-0303",
+   "google": "https://maps.google.com/?cid=16747924722188071310&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 9:00",
+    "화요일: 오전 10:00 ~ 오후 9:00",
+    "수요일: 오전 10:00 ~ 오후 9:00",
+    "목요일: 오전 10:00 ~ 오후 9:00",
+    "금요일: 오전 10:00 ~ 오후 9:00",
+    "토요일: 오전 10:00 ~ 오후 7:30",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 37,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 37,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJVZdPrZCYfDURBzoAENmOqzU",
+   "name": "디엔씨동물병원",
+   "address": "서울특별시 마포구 노고산동 1-1",
+   "lat": 37.556263,
+   "lng": 126.94274419999999,
+   "rating": 3,
+   "reviews": 2,
+   "phone": "02-717-7571",
+   "google": "https://maps.google.com/?cid=3867341767955200519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://www.kaap.or.kr/bbs/view.php?id=free&page=68&sn1=&divpage=1&sn=off&ss=on&sc=on&select_arrange=hit&desc=asc&no=721&PHPSESSID=1250df1384f9d06009ad4dfca1994bf0",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 37,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 37,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJA3xilauYfDURCYBGeKH1vc0",
+   "name": "민트동물병원",
+   "address": "서울특별시 용산구 원효로 51 민트동물병원 1층",
+   "lat": 37.5340275,
+   "lng": 126.95040870000001,
+   "rating": 3.9,
+   "reviews": 34,
+   "phone": "02-707-2235",
+   "google": "https://maps.google.com/?cid=14825275622229966857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://www.mintpet.co.kr/",
+   "hours": [
+    "월요일: 오전 10:30 ~ 오후 8:00",
+    "화요일: 오전 10:30 ~ 오후 8:00",
+    "수요일: 오전 10:30 ~ 오후 8:00",
+    "목요일: 오전 10:30 ~ 오후 8:00",
+    "금요일: 오전 10:30 ~ 오후 8:00",
+    "토요일: 오전 10:30 ~ 오후 6:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 33,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 33,
+    "fit": "보통",
+    "reason": ""
+   }
+  },
+  {
+   "id": "ChIJWctlXKaYfDURZeFEM7rTvOM",
+   "name": "박창석종합동물병원",
+   "address": "서울특별시 마포구 도화동 182-6",
+   "lat": 37.5414708,
+   "lng": 126.95033090000001,
+   "rating": 3.3,
+   "reviews": 9,
+   "phone": "02-6405-7582",
+   "google": "https://maps.google.com/?cid=16410223938908774757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "",
+   "dog": {
+    "score": 25,
+    "fit": "보통",
+    "reason": ""
+   },
+   "cat": {
+    "score": 25,
+    "fit": "보통",
+    "reason": ""
+   }
+  }
+ ]
+}

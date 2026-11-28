@@ -1,0 +1,292 @@
+"""용산구 근처 동물병원을 구글 지도에서 모아 강아지·고양이 점수를 매겨 data/hospitals.json으로 쓴다.
+
+판단(후기를 읽고 동물별로 잘 보는지)은 Claude, 숫자(점수 계산)는 코드.
+구글 후기 원문은 저장소에 올리지 않는다 (공개 저장소, 구글 약관). 점수·근거 한 줄만 남긴다.
+
+환경 변수: GOOGLE_PLACES_KEY (필수), ANTHROPIC_API_KEY (없으면 후기 분석 없이 별점만으로 점수)
+실행: python collect.py
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import sys
+import time
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+OUT = DATA / "hospitals.json"
+CACHE = DATA / "score_cache.json"
+
+# 용산구를 덮는 사각형 (경계 근처 이웃 구 병원도 일부 들어옴 — 내 위치 기준 추천이라 오히려 좋음)
+AREA = {"name": "용산구", "low": (37.508, 126.940), "high": (37.558, 127.020)}
+GRID = 3  # 3x3 칸으로 나눠 검색 (검색 한 번에 최대 60곳이라)
+QUERIES = ["동물병원", "동물의료센터"]
+MAX_REQUESTS = 200  # 한 번 돌 때 구글 요청 상한 (무료 사용량 보호)
+
+FIELDS = ",".join(
+    "places." + f
+    for f in [
+        "id", "displayName", "formattedAddress", "location", "rating", "userRatingCount",
+        "businessStatus", "primaryType", "types", "nationalPhoneNumber", "googleMapsUri",
+        "websiteUri", "regularOpeningHours.weekdayDescriptions", "reviews",
+    ]
+) + ",nextPageToken"
+
+ANIMALS = ("dog", "cat")
+FIT_BONUS = {"전문": 30, "좋음": 20, "보통": 10, "주의": 0}
+MODEL = "claude-opus-5-5"
+BATCH = 10
+
+
+class Budget:
+    def __init__(self, limit: int):
+        self.limit, self.used = limit, 0
+
+    def take(self) -> bool:
+        if self.used >= self.limit:
+            return False
+        self.used += 1
+        return True
+
+
+def search(key: str, query: str, low, high, budget: Budget) -> list[dict]:
+    places, token = [], None
+    for _ in range(3):  # 페이지는 최대 3장(60곳)
+        if not budget.take():
+            print(f"구글 요청 상한 {budget.limit}건 도달, 검색 중단", file=sys.stderr)
+            break
+        body = {
+            "textQuery": query, "languageCode": "ko", "regionCode": "KR", "pageSize": 20,
+            "locationRestriction": {"rectangle": {
+                "low": {"latitude": low[0], "longitude": low[1]},
+                "high": {"latitude": high[0], "longitude": high[1]},
+            }},
+        }
+        if token:
+            body["pageToken"] = token
+        req = urllib.request.Request(
+            "https://places.googleapis.com/v1/places:searchText",
+            data=json.dumps(body).encode("utf-8"),
+            headers={"Content-Type": "application/json", "X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELDS},
+        )
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.load(r)
+        places += d.get("places", [])
+        token = d.get("nextPageToken")
+        if not token:
+            break
+        time.sleep(1)
+    return places
+
+
+def cells():
+    (la0, lo0), (la1, lo1) = AREA["low"], AREA["high"]
+    dla, dlo = (la1 - la0) / GRID, (lo1 - lo0) / GRID
+    for i in range(GRID):
+        for j in range(GRID):
+            yield (la0 + i * dla, lo0 + j * dlo), (la0 + (i + 1) * dla, lo0 + (j + 1) * dlo)
+
+
+def is_vet(p: dict) -> bool:
+    name = p.get("displayName", {}).get("text", "")
+    return p.get("primaryType") == "veterinary_care" or "veterinary_care" in p.get("types", []) or "동물" in name
+
+
+def collect(key: str) -> list[dict]:
+    budget, seen = Budget(MAX_REQUESTS), {}
+    for q in QUERIES:
+        for low, high in cells():
+            for p in search(key, q, low, high, budget):
+                if p.get("businessStatus", "OPERATIONAL") == "OPERATIONAL" and is_vet(p):
+                    seen[p["id"]] = p
+    print(f"구글 요청 {budget.used}건, 병원 {len(seen)}곳", file=sys.stderr)
+    return list(seen.values())
+
+
+def review_texts(p: dict) -> list[str]:
+    out = []
+    for r in p.get("reviews", []):
+        t = (r.get("originalText") or r.get("text") or {}).get("text", "").strip()
+        if t:
+            out.append(f"[{r.get('rating', '?')}점, {r.get('relativePublishTimeDescription', '')}] {t[:600]}")
+    return out
+
+
+def fingerprint(p: dict) -> str:
+    src = p.get("displayName", {}).get("text", "") + "\n".join(review_texts(p))
+    return hashlib.sha256(src.encode("utf-8")).hexdigest()[:16]
+
+
+SCORE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "hospitals": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {"type": "string"},
+                    "dog": {"$ref": "#/$defs/fit"},
+                    "cat": {"$ref": "#/$defs/fit"},
+                    "tags": {"type": "array", "items": {"type": "string"}},
+                    "summary": {"type": "string"},
+                },
+                "required": ["id", "dog", "cat", "tags", "summary"],
+                "additionalProperties": False,
+            },
+        }
+    },
+    "required": ["hospitals"],
+    "additionalProperties": False,
+    "$defs": {
+        "fit": {
+            "type": "object",
+            "properties": {
+                "fit": {"type": "string", "enum": list(FIT_BONUS)},
+                "reason": {"type": "string"},
+            },
+            "required": ["fit", "reason"],
+            "additionalProperties": False,
+        }
+    },
+}
+
+PROMPT = """반려인이 동물병원을 고를 때 참고할 수 있게, 아래 병원들을 강아지와 고양이 각각에 대해 판단해 줘.
+근거는 병원 이름과 구글 후기뿐이다. 후기에 없는 내용은 지어내지 마.
+
+fit 기준:
+- 전문: 그 동물 전문 병원이거나(예: 고양이 전문, 캣 클리닉) 후기 여러 개가 그 동물 진료를 특히 칭찬
+- 좋음: 그 동물 보호자 후기가 있고 대체로 좋음
+- 보통: 그 동물 얘기가 없거나 판단할 근거가 부족 (대부분 이것)
+- 주의: 그 동물 진료에 대한 불만(오진, 거친 처치, 과잉진료 등)이 눈에 띔. 고양이 전문 병원이 강아지를 안 보면 강아지는 주의.
+
+reason: 한국어 한 문장, 25자 안팎. 근거가 없으면 "후기에 언급 없음".
+tags: 후기에서 확인되는 특징만 0~3개, 짧게 (예: 친절, 설명 꼼꼼, 야간 진료, 대형 장비, 가격 부담, 대기 김).
+summary: 병원을 한 문장(40자 안팎)으로. 후기가 없으면 "후기 없음".
+id는 입력 그대로 돌려줘.
+"""
+
+
+def score_with_claude(batch: list[dict]) -> dict[str, dict]:
+    import anthropic
+
+    client = anthropic.Anthropic()
+    lines = []
+    for p in batch:
+        lines.append(f"### id: {p['id']}\n이름: {p['displayName']['text']}\n주소: {p.get('formattedAddress', '')}")
+        lines += review_texts(p) or ["(후기 없음)"]
+    resp = client.beta.messages.create(
+        model=MODEL,
+        max_tokens=16000,
+        betas=["server-side-fallback-2026-07-01"],
+        extra_body={"fallbacks": "default"},
+        output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCORE_SCHEMA}},
+        messages=[{"role": "user", "content": PROMPT + "\n\n" + "\n".join(lines)}],
+    )
+    if resp.stop_reason != "end_turn":
+        print(f"Claude 응답 중단: {resp.stop_reason}", file=sys.stderr)
+        return {}
+    text = "".join(b.text for b in resp.content if b.type == "text")
+    return {h["id"]: h for h in json.loads(text)["hospitals"]}
+
+
+def bayes_rating(rating: float | None, count: int | None, prior: float = 4.3, weight: int = 10) -> float:
+    """후기 수가 적은 병원의 별점을 평균 쪽으로 당긴다 (후기 3개짜리 5.0점이 무조건 1등이 되지 않게)."""
+    n = count or 0
+    return (prior * weight + (rating or prior) * n) / (weight + n)
+
+
+def animal_score(rating, count, fit: str) -> int:
+    base = min(max((bayes_rating(rating, count) - 3.5) / 1.5, 0), 1) * 70
+    return round(base + FIT_BONUS.get(fit, 10))
+
+
+def hours_tags(p: dict) -> list[str]:
+    days = p.get("regularOpeningHours", {}).get("weekdayDescriptions", [])
+    tags = []
+    if days and all("24시간" in d for d in days):
+        tags.append("24시")
+    sun = next((d for d in days if d.startswith("일요일")), "")
+    if sun and "휴무" not in sun:
+        tags.append("일요일 진료")
+    return tags
+
+
+def build(places: list[dict], cache: dict, use_claude: bool) -> list[dict]:
+    todo = [p for p in places if cache.get(p["id"], {}).get("fp") != fingerprint(p)]
+    if use_claude and todo:
+        print(f"Claude로 새로 분석할 병원 {len(todo)}곳", file=sys.stderr)
+        for i in range(0, len(todo), BATCH):
+            chunk = todo[i : i + BATCH]
+            try:
+                got = score_with_claude(chunk)
+            except Exception as e:  # 분석 실패해도 별점 점수로 계속
+                print(f"Claude 분석 실패: {e}", file=sys.stderr)
+                got = {}
+            for p in chunk:
+                if p["id"] in got:
+                    cache[p["id"]] = {"fp": fingerprint(p), **{k: got[p["id"]][k] for k in ("dog", "cat", "tags", "summary")}}
+
+    out = []
+    for p in places:
+        c = cache.get(p["id"], {})
+        rating, count = p.get("rating"), p.get("userRatingCount", 0)
+        item = {
+            "id": p["id"],
+            "name": p["displayName"]["text"],
+            "address": p.get("formattedAddress", ""),
+            "lat": p["location"]["latitude"],
+            "lng": p["location"]["longitude"],
+            "rating": rating,
+            "reviews": count,
+            "phone": p.get("nationalPhoneNumber", ""),
+            "google": p.get("googleMapsUri", ""),
+            "website": p.get("websiteUri", ""),
+            "hours": p.get("regularOpeningHours", {}).get("weekdayDescriptions", []),
+            "tags": hours_tags(p) + c.get("tags", []),
+            "summary": c.get("summary", ""),
+        }
+        for a in ANIMALS:
+            fit = c.get(a, {}).get("fit", "보통")
+            item[a] = {"score": animal_score(rating, count, fit), "fit": fit, "reason": c.get(a, {}).get("reason", "")}
+        out.append(item)
+    out.sort(key=lambda x: -max(x["dog"]["score"], x["cat"]["score"]))
+    return out
+
+
+def main() -> int:
+    key = os.environ.get("GOOGLE_PLACES_KEY", "")
+    if not key:
+        print("GOOGLE_PLACES_KEY가 없습니다", file=sys.stderr)
+        return 1
+    use_claude = bool(os.environ.get("ANTHROPIC_API_KEY"))
+    if not use_claude:
+        print("ANTHROPIC_API_KEY가 없어 후기 분석 없이 별점으로만 점수를 매깁니다", file=sys.stderr)
+
+    DATA.mkdir(exist_ok=True)
+    cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    places = collect(key)
+    if not places:
+        print("병원을 하나도 못 찾았습니다 (기존 데이터 유지)", file=sys.stderr)
+        return 1
+    hospitals = build(places, cache, use_claude)
+    live = {p["id"] for p in places}
+    cache = {k: v for k, v in cache.items() if k in live}
+    CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    OUT.write_text(json.dumps({
+        "area": AREA["name"],
+        "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "hospitals": hospitals,
+    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{OUT.relative_to(ROOT)}: {len(hospitals)}곳", file=sys.stderr)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

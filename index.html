@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>우리동네 동물병원</title>
+<meta name="description" content="내 위치 근처 동물병원을 강아지·고양이별 점수로 추천">
+<meta name="theme-color" content="#2f7d6d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="동물병원">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{
+  --bg:#f6f7f5; --card:#fff; --text:#1d2421; --muted:#66706b; --line:#e3e7e4;
+  --accent:#2f7d6d; --accent-soft:#e3f1ed; --warn:#b4533a; --good:#2f7d6d; --mid:#c08a1e;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121614; --card:#1b201e; --text:#e8ece9; --muted:#9aa49f; --line:#2b322f;
+    --accent:#5cc3ab; --accent-soft:#1f3530; --warn:#e08a72; --good:#5cc3ab; --mid:#e0b552;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121614; --card:#1b201e; --text:#e8ece9; --muted:#9aa49f; --line:#2b322f;
+  --accent:#5cc3ab; --accent-soft:#1f3530; --warn:#e08a72; --good:#5cc3ab; --mid:#e0b552;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%}
+header{position:sticky;top:0;z-index:1000;background:var(--bg);padding:calc(env(safe-area-inset-top) + 10px) 16px 10px;border-bottom:1px solid var(--line)}
+h1{font-size:18px;margin:0 0 8px}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:none;color:var(--text);padding:8px 10px;font-size:15px}
+.seg button.on{background:var(--accent);color:#fff}
+select,.btn{font-size:14px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+#map{height:42vh;min-height:240px}
+main{padding:12px 16px 40px;max-width:720px;margin:0 auto}
+.status{color:var(--muted);font-size:13px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.card.sel{outline:2px solid var(--accent)}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.name{font-weight:700;font-size:16px;word-break:keep-all}
+.meta{color:var(--muted);font-size:13px;margin-top:3px}
+.score{min-width:52px;text-align:center;border-radius:12px;padding:4px 6px;background:var(--accent-soft)}
+.score b{display:block;font-size:22px;line-height:1.1}
+.score span{font-size:11px;color:var(--muted)}
+.fit{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;margin-right:6px;border:1px solid currentColor}
+.fit.전문,.fit.좋음{color:var(--good)} .fit.보통{color:var(--muted)} .fit.주의{color:var(--warn)}
+.reason{font-size:14px;margin-top:8px}
+.tags{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.links{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.links a{font-size:13px;text-decoration:none;color:var(--accent);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+details{margin-top:8px;font-size:13px;color:var(--muted)}
+footer{color:var(--muted);font-size:12px;line-height:1.6;margin-top:16px}
+.leaflet-container{background:var(--bg)}
+</style>
+</head>
+<body>
+<header>
+  <h1>우리동네 동물병원</h1>
+  <div class="row">
+    <div class="seg" id="animal">
+      <button data-a="dog">🐶 강아지</button><button data-a="cat">🐱 고양이</button>
+    </div>
+    <select id="sort" aria-label="정렬">
+      <option value="rec">추천순</option>
+      <option value="dist">가까운순</option>
+      <option value="score">점수순</option>
+    </select>
+    <button class="btn" id="locate" aria-label="내 위치">📍</button>
+  </div>
+</header>
+<div id="map"></div>
+<main>
+  <p class="status" id="status">불러오는 중…</p>
+  <div id="list"></div>
+  <footer id="foot"></footer>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const DEFAULT_CENTER = [37.532, 126.98]; // 용산구 가운데쯤
+const store = {
+  get(k){ try { return localStorage.getItem(k); } catch { return null; } },
+  set(k,v){ try { localStorage.setItem(k,v); } catch {} },
+};
+let animal = store.get("animal") === "cat" ? "cat" : "dog";
+let me = null, data = [], markers = {}, selected = null;
+
+const map = L.map("map", { zoomControl: false }).setView(DEFAULT_CENTER, 14);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19, attribution: "&copy; OpenStreetMap",
+}).addTo(map);
+let meMarker = null;
+
+function km(a, b){
+  const R = 6371, r = x => x * Math.PI / 180;
+  const dLat = r(b[0]-a[0]), dLng = r(b[1]-a[1]);
+  const h = Math.sin(dLat/2)**2 + Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(dLng/2)**2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+// 추천 = 점수 - 거리 1km당 6점 (3km 넘으면 더 깎지 않음)
+const rec = h => h[animal].score - (h.dist == null ? 0 : Math.min(h.dist, 3) * 6);
+const color = s => s >= 70 ? "var(--good)" : s >= 55 ? "var(--mid)" : "var(--muted)";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtDist = d => d == null ? "" : d < 1 ? `${Math.round(d*1000)}m` : `${d.toFixed(1)}km`;
+
+function render(){
+  document.querySelectorAll("#animal button").forEach(b => b.classList.toggle("on", b.dataset.a === animal));
+  data.forEach(h => h.dist = me ? km(me, [h.lat, h.lng]) : null);
+  const sort = document.getElementById("sort").value;
+  const list = [...data].filter(h => h[animal].fit !== "주의" || sort !== "rec");
+  list.sort(sort === "dist" && me ? (a,b) => a.dist - b.dist
+          : sort === "score" ? (a,b) => b[animal].score - a[animal].score
+          : (a,b) => rec(b) - rec(a));
+
+  for (const h of data){
+    const s = h[animal].score;
+    const m = markers[h.id] || (markers[h.id] = L.circleMarker([h.lat, h.lng]).addTo(map).on("click", () => select(h.id, true)));
+    const c = getComputedStyle(document.documentElement).getPropertyValue(color(s).slice(4, -1)).trim();
+    m.setStyle({ radius: 7 + Math.max(0, s - 50) / 6, color: "#fff", weight: 1.5, fillColor: c, fillOpacity: .9 });
+    m.bindTooltip(`${h.name} · ${s}점`);
+  }
+
+  const shown = list.slice(0, 40);
+  document.getElementById("list").innerHTML = shown.map((h, i) => {
+    const a = h[animal], q = encodeURIComponent(h.name);
+    return `<div class="card${h.id === selected ? " sel" : ""}" id="c-${h.id}" data-id="${h.id}">
+      <div class="top">
+        <div>
+          <div class="name">${i+1}. ${esc(h.name)}</div>
+          <div class="meta">${[fmtDist(h.dist), h.rating ? `★ ${h.rating} (${h.reviews})` : "별점 없음", esc(h.address.replace(/^대한민국 /, "").replace(/^서울특별시 /, ""))].filter(Boolean).join(" · ")}</div>
+        </div>
+        <div class="score" style="color:${color(a.score)}"><b>${a.score}</b><span>점</span></div>
+      </div>
+      <div class="reason"><span class="fit ${a.fit}">${a.fit}</span>${esc(a.reason || "후기 분석 전")}</div>
+      ${h.tags.length ? `<div class="tags">${h.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
+      ${h.summary ? `<div class="meta" style="margin-top:6px">${esc(h.summary)}</div>` : ""}
+      <div class="links">
+        ${h.phone ? `<a href="tel:${esc(h.phone)}">📞 전화</a>` : ""}
+        <a href="https://map.naver.com/p/search/${q}" target="_blank" rel="noopener">네이버지도</a>
+        <a href="https://map.kakao.com/link/search/${q}" target="_blank" rel="noopener">카카오맵</a>
+        ${h.google ? `<a href="${esc(h.google)}" target="_blank" rel="noopener">구글 후기</a>` : ""}
+      </div>
+      ${h.hours.length ? `<details><summary>진료 시간</summary>${h.hours.map(esc).join("<br>")}</details>` : ""}
+    </div>`;
+  }).join("");
+  document.querySelectorAll(".card").forEach(c => c.addEventListener("click", e => {
+    if (e.target.closest("a,summary")) return;
+    select(c.dataset.id, false);
+  }));
+  const label = animal === "dog" ? "강아지" : "고양이";
+  document.getElementById("status").textContent = me
+    ? `내 위치 기준 ${label} 추천 ${shown.length}곳`
+    : `${label} 점수순 (📍 내 위치를 누르면 가까운 곳 위주로 추천)`;
+}
+
+function select(id, fromMap){
+  selected = id;
+  const h = data.find(x => x.id === id);
+  if (!fromMap){ map.setView([h.lat, h.lng], 16); window.scrollTo({ top: 0, behavior: "smooth" }); }
+  render();
+  if (fromMap) document.getElementById("c-" + id)?.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+// 내 위치와 추천 상위 5곳이 한 화면에 들어오게
+function fitTop(){
+  const top = [...data].sort((a,b) => rec(b) - rec(a)).slice(0, 5).map(h => [h.lat, h.lng]);
+  map.fitBounds(L.latLngBounds([me, ...top]), { padding: [30, 30], maxZoom: 16 });
+}
+
+function locate(){
+  if (!navigator.geolocation){ document.getElementById("status").textContent = "이 브라우저는 위치를 지원하지 않아요"; return; }
+  document.getElementById("status").textContent = "위치 확인 중…";
+  navigator.geolocation.getCurrentPosition(p => {
+    me = [p.coords.latitude, p.coords.longitude];
+    if (meMarker) meMarker.remove();
+    meMarker = L.circleMarker(me, { radius: 8, color: "#fff", weight: 3, fillColor: "#3b82f6", fillOpacity: 1 }).addTo(map).bindTooltip("내 위치");
+    render();
+    fitTop();
+  }, () => { document.getElementById("status").textContent = "위치를 못 가져왔어요 (설정 → 사파리 → 위치 허용)"; render(); },
+  { enableHighAccuracy: true, timeout: 10000 });
+}
+
+document.querySelectorAll("#animal button").forEach(b => b.addEventListener("click", () => {
+  animal = b.dataset.a; store.set("animal", animal); render();
+}));
+document.getElementById("sort").addEventListener("change", render);
+document.getElementById("locate").addEventListener("click", locate);
+
+fetch("data/hospitals.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
+  data = d.hospitals;
+  const t = new Date(d.updated.replace("Z", ":00Z"));
+  document.getElementById("foot").innerHTML =
+    `${data.length}곳 · ${t.toLocaleDateString("ko-KR")} 업데이트<br>` +
+    `점수 = 구글 별점(후기 수가 적으면 평균 쪽으로 보정) 70점 + 강아지·고양이별 후기 판단 30점 (전문 30 · 좋음 20 · 보통 10 · 주의 0). ` +
+    `추천순은 가까울수록 올라가고, '주의' 병원은 빠져요.<br>별점·후기: Google`;
+  render();
+  locate();
+}).catch(() => { document.getElementById("status").textContent = "데이터를 못 불러왔어요"; });
+</script>
+</body>
+</html>
