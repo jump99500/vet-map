@@ -12,3 +12,4 @@
 - 범위: 서울 전체 사각형을 12x12 칸으로, 60곳 꽉 찬 칸은 4칸으로 쪼개 다시 검색. `python collect.py --count`로 요금 없이 요청 수를 미리 셈 (2026-11: 175건)
 - 지도: 카카오맵 JavaScript SDK (키는 index.html에, 카카오 개발자 콘솔에서 jump99500.github.io 도메인만 허용). 무료 할당량 안.
 - `data/verified.json`: Claude가 채팅에서 웹 검색으로 직접 확인한 메모 (병원 id → note, checked). 자동 갱신 안 됨, 카드에 🔎로 표시.
+- 고양이 친화 인증(ISFM): 병원 홈페이지 문구(월 1회 확인, `badge_cache.json`) + 직접 확인한 목록(`ISFM_MANUAL`). 고양이 점수 골드 +8, 실버 +5. `python collect.py --badges`는 구글 조회 없이 표시만 다시 붙임.

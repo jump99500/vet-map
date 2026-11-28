@@ -309,6 +309,69 @@ def build(places: list[dict], cache: dict, use_claude: bool) -> list[dict]:
     return out
 
 
+# 고양이 친화 병원(ISFM Cat Friendly Clinic) 표시. 공식 목록 사이트는 자동 조회가 막혀 있어서
+# ① 병원 홈페이지에서 인증 문구를 찾고 ② 홈페이지·기사로 확인한 곳은 이름으로 직접 넣는다 (2026-11-29).
+BADGES = DATA / "badge_cache.json"
+ISFM_MANUAL = {
+    "VIP동물의료센터 청담점": "gold", "VIP동물의료센터 노원점": "gold", "VIP동물의료센터 동대문점": "gold",
+    "VIP동물의료센터 서초점": "gold", "VIP동물의료센터 성북점": "gold",  # 'VIP 전 지점 골드' (vipah.co.kr)
+    "서울탑동물병원": "gold", "24시 연 동물의료센터": "gold", "동물의료센터24인치": "gold",
+    "24시 월드펫동물메디컬센터": "gold",
+}
+ISFM_BONUS = {"gold": 8, "silver": 5, "bronze": 3}  # 고양이 점수에만 더함 (최대 100)
+ISFM_LABEL = {"gold": "ISFM 골드", "silver": "ISFM 실버", "bronze": "ISFM 브론즈", "claim": "고양이 친화 표방"}
+SKIP_SITE = re.compile(r"blog\.naver|instagram|facebook|kakao|youtube|naver\.me|band\.us|modoo\.at|linktr", re.I)
+ISFM_TEXT = re.compile(r"ISFM|Cat\s*Friendly\s*Clinic|고양이\s*친화\s*(병원|인증|클리닉)|캣\s*프렌들리", re.I)
+ISFM_LEVEL = re.compile(r"골드|gold|실버|silver|브론즈|bronze", re.I)
+LEVEL_KO = {"골드": "gold", "실버": "silver", "브론즈": "bronze"}
+
+
+def isfm_from_text(text: str) -> str:
+    """홈페이지 글에서 인증 등급. 문구 근처에 등급이 없으면 'claim'(표방만), 문구가 없으면 ''."""
+    m = ISFM_TEXT.search(text)
+    if not m:
+        return ""
+    lv = ISFM_LEVEL.search(text[max(0, m.start() - 300): m.end() + 300])
+    if not lv:
+        return "claim"
+    w = lv.group(0).lower()
+    return LEVEL_KO.get(w, w)
+
+
+def fetch_site(url: str) -> str | None:
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            return r.read(800_000).decode("utf-8", "ignore")
+    except Exception:
+        return None
+
+
+def apply_badges(hospitals: list[dict]) -> None:
+    """홈페이지 확인은 한 달에 한 번만 (badge_cache.json). 고양이 점수에 가산점, 태그 추가."""
+    import concurrent.futures as cf
+
+    cache = json.loads(BADGES.read_text(encoding="utf-8")) if BADGES.exists() else {}
+    month = datetime.now(timezone.utc).strftime("%Y-%m")
+    todo = [h for h in hospitals if h.get("website") and not SKIP_SITE.search(h["website"])
+            and cache.get(h["id"], {}).get("checked") != month]
+    with cf.ThreadPoolExecutor(16) as ex:
+        for h, text in zip(todo, ex.map(lambda h: fetch_site(h["website"]), todo)):
+            if text is not None:
+                cache[h["id"]] = {"level": isfm_from_text(text), "checked": month}
+    for h in hospitals:
+        level = ISFM_MANUAL.get(h["name"]) or cache.get(h["id"], {}).get("level", "")
+        h["isfm"] = level
+        h["tags"] = [t for t in h["tags"] if t not in ISFM_LABEL.values()]
+        if level:
+            h["tags"].insert(0, ISFM_LABEL[level])
+        c = h["cat"]
+        c["score"] = min(100, animal_score(h["rating"], h["reviews"], c["fit"]) + ISFM_BONUS.get(level, 0))
+    live = {h["id"] for h in hospitals}
+    BADGES.write_text(json.dumps({k: v for k, v in cache.items() if k in live}, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"ISFM 표시: {sum(1 for h in hospitals if h['isfm'] in ISFM_BONUS)}곳 인증, {sum(1 for h in hospitals if h['isfm'] == 'claim')}곳 표방", file=sys.stderr)
+
+
 def count_only(key: str) -> None:
     """요금이 안 드는 ID만 검색으로 요청 수·병원 수를 미리 세 본다: python collect.py --count"""
     budget, ids = Budget(MAX_REQUESTS), set()
@@ -326,6 +389,11 @@ def main() -> int:
     if "--count" in sys.argv:
         count_only(key)
         return 0
+    if "--badges" in sys.argv:  # 구글 조회 없이 기존 데이터에 고양이 친화 표시만 다시 붙임
+        d = json.loads(OUT.read_text(encoding="utf-8"))
+        apply_badges(d["hospitals"])
+        OUT.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        return 0
     use_claude = bool(os.environ.get("ANTHROPIC_API_KEY"))
     if not use_claude:
         print("ANTHROPIC_API_KEY가 없어 후기 분석 없이 별점으로만 점수를 매깁니다", file=sys.stderr)
@@ -337,6 +405,7 @@ def main() -> int:
         print("병원을 하나도 못 찾았습니다 (기존 데이터 유지)", file=sys.stderr)
         return 1
     hospitals = build(places, cache, use_claude)
+    apply_badges(hospitals)
     live = {p["id"] for p in places}
     cache = {k: v for k, v in cache.items() if k in live}
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")

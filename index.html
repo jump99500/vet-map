@@ -71,6 +71,7 @@ main{padding:10px 16px 40px;max-width:720px;margin:0 auto}
 .verified{font-size:13px;margin-top:8px;padding:8px 10px;border-radius:10px;background:var(--bg);border:1px dashed var(--line);line-height:1.45}
 .tags{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
 .tag{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.tag.isfm{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
 .links{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
 .links a{font-size:13px;text-decoration:none;color:var(--accent);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
 details{margin-top:8px;font-size:13px;color:var(--muted)}
@@ -196,7 +197,9 @@ const todayHours = h => (h.hours.find(x => x.startsWith(DAYS[kstNow().day])) || 
 
 // 60점 밑인데 24시간·일요일 진료도 안 하는 곳은 안 보여 줌 (사용자 결정). 즐겨찾기와 이름 검색은 예외.
 const MIN_SCORE = 60;
-const keep = h => h[animal].score >= MIN_SCORE || favs.has(h.id) || h.tags.some(t => t === "24시" || t === "일요일 진료");
+const ISFM = { gold: 1, silver: 1, bronze: 1 };
+const keep = h => h[animal].score >= MIN_SCORE || favs.has(h.id) || h.tags.some(t => t === "24시" || t === "일요일 진료")
+  || (animal === "cat" && ISFM[h.isfm]);
 
 function passes(h){
   if (!keep(h) && !query) return false;
@@ -278,7 +281,7 @@ function card(h, i){
     ${openLine ? `<div class="open">${openLine}</div>` : ""}
     ${a.reason ? `<div class="reason"><span class="fit ${a.fit}">${a.fit}</span>${esc(a.reason)}</div>` : ""}
     ${verified[h.id] ? `<div class="verified">🔎 웹 후기 확인 (${esc(verified[h.id].checked.slice(5).replace("-", "/"))}): ${esc(verified[h.id].note)}</div>` : ""}
-    ${h.tags.length ? `<div class="tags">${h.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
+    ${h.tags.length ? `<div class="tags">${h.tags.map(t => `<span class="tag${t.startsWith("ISFM") ? " isfm" : ""}">${t.startsWith("ISFM") ? "🐱 " : ""}${esc(t)}</span>`).join("")}</div>` : ""}
     ${h.summary && h.summary !== "후기 없음" ? `<div class="meta" style="margin-top:6px">${esc(h.summary)}</div>` : ""}
     <div class="links">
       ${h.phone ? `<a href="tel:${esc(h.phone)}">📞 전화</a>` : ""}
@@ -366,7 +369,8 @@ fetch("data/hospitals.json", { cache: "no-cache" }).then(r => r.json()).then(d =
   $("foot").innerHTML =
     `${esc(d.area)} ${data.length}곳 · ${t.toLocaleDateString("ko-KR")} 업데이트<br>` +
     `점수 = 구글 별점(후기 수가 적으면 평균 쪽으로 보정) 70점 + 고양이·강아지별 후기 판단 30점 (전문 30 · 좋음 20 · 보통 10 · 주의 0). ` +
-    `60점 밑인데 24시간·일요일 진료도 안 하는 곳은 빼고 보여 줘요 (이름으로 검색하면 나와요). ` +
+    `고양이 점수에는 국제고양이의학회(ISFM) 고양이 친화 병원 인증 가산점(골드 +8 · 실버 +5)이 붙어요 (병원 홈페이지·기사 기준). ` +
+    `60점 밑인데 24시간·일요일 진료도 안 하는 곳은 빼고 보여 줘요 (고양이 친화 인증 병원과 이름 검색은 예외). ` +
     `추천순은 가까울수록 올라가고, '주의' 병원은 빠져요. 진료 시간은 구글 정보라 공휴일·임시 휴진은 전화로 확인하세요.<br>` +
     `즐겨찾기는 이 폰에만 저장돼요. 별점·후기: Google`;
   render();

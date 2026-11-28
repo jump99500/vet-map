@@ -55,6 +55,12 @@ class ScoreTest(unittest.TestCase):
         self.assertEqual(collect.gu("서울특별시 마포구 독막로 295"), "마포구")
         self.assertEqual(collect.gu("Mapodaero11-gil, 35, Mapo-gu, 서울특별시"), "")
 
+    def test_isfm_text(self):
+        self.assertEqual(collect.isfm_from_text("ISFM 고양이 친화병원 골드레벨 인증"), "gold")
+        self.assertEqual(collect.isfm_from_text("Cat Friendly Clinic Silver"), "silver")
+        self.assertEqual(collect.isfm_from_text("고양이 친화 병원을 지향합니다"), "claim")
+        self.assertEqual(collect.isfm_from_text("강아지 미용"), "")
+
 
 if __name__ == "__main__":
     unittest.main()
