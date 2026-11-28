@@ -68,6 +68,7 @@ main{padding:10px 16px 40px;max-width:720px;margin:0 auto}
 .fit{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;margin-right:6px;border:1px solid currentColor}
 .fit.전문,.fit.좋음{color:var(--good)} .fit.보통{color:var(--muted)} .fit.주의{color:var(--warn)}
 .reason{font-size:14px;margin-top:8px}
+.verified{font-size:13px;margin-top:8px;padding:8px 10px;border-radius:10px;background:var(--bg);border:1px dashed var(--line);line-height:1.45}
 .tags{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
 .tag{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
 .links{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
@@ -125,6 +126,7 @@ const store = {
 let animal = store.get("animal") === "dog" ? "dog" : "cat";
 let favs = new Set((() => { try { return JSON.parse(store.get("favs") || "[]"); } catch { return []; } })());
 let filters = new Set(), query = "", limit = PAGE, refit = false, qTimer = null;
+let verified = {};
 let me = null, data = [], markers = {}, selected = null, meMarker = null, nameTag = null, map = null;
 
 // 지도: 카카오맵 (도메인 등록된 jump99500.github.io에서만 뜸). 못 불러와도 목록은 그대로 동작.
@@ -275,6 +277,7 @@ function card(h, i){
     </div>
     ${openLine ? `<div class="open">${openLine}</div>` : ""}
     ${a.reason ? `<div class="reason"><span class="fit ${a.fit}">${a.fit}</span>${esc(a.reason)}</div>` : ""}
+    ${verified[h.id] ? `<div class="verified">🔎 웹 후기 확인 (${esc(verified[h.id].checked.slice(5).replace("-", "/"))}): ${esc(verified[h.id].note)}</div>` : ""}
     ${h.tags.length ? `<div class="tags">${h.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
     ${h.summary && h.summary !== "후기 없음" ? `<div class="meta" style="margin-top:6px">${esc(h.summary)}</div>` : ""}
     <div class="links">
@@ -356,6 +359,7 @@ $("list").addEventListener("click", e => {
 });
 
 function start(){
+fetch("data/verified.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).then(v => { verified = v; if (data.length) render(); }).catch(() => {});
 fetch("data/hospitals.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   data = d.hospitals;
   const t = new Date(d.updated.replace("Z", ":00Z"));
