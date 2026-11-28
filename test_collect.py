@@ -43,6 +43,18 @@ class ScoreTest(unittest.TestCase):
         self.assertTrue(collect.is_vet(named_with_reviews))
         self.assertFalse(collect.is_vet({"displayName": {"text": "(주)쿨캣츠클럽"}, "primaryType": "veterinary_care", "userRatingCount": 5}))
 
+    def test_periods_and_night(self):
+        p = {"regularOpeningHours": {"periods": [
+            {"open": {"day": 1, "hour": 10, "minute": 0}, "close": {"day": 1, "hour": 22, "minute": 0}}]}}
+        self.assertEqual(collect.periods(p), [[1, 600, 1, 1320]])
+        self.assertIn("야간 진료", collect.hours_tags(p))
+        always = {"regularOpeningHours": {"periods": [{"open": {"day": 0, "hour": 0, "minute": 0}}]}}
+        self.assertEqual(collect.hours_tags(always)[0], "24시")
+
+    def test_gu(self):
+        self.assertEqual(collect.gu("서울특별시 마포구 독막로 295"), "마포구")
+        self.assertEqual(collect.gu("Mapodaero11-gil, 35, Mapo-gu, 서울특별시"), "")
+
 
 if __name__ == "__main__":
     unittest.main()

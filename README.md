@@ -1,6 +1,6 @@
 # vet-map
 
-내 위치 근처 동물병원을 강아지·고양이별 점수로 추천하는 웹앱 (용산구).
+내 위치 근처 동물병원을 강아지·고양이별 점수로 추천하는 웹앱 (용산·마포·서대문·종로).
 
 - 앱: https://jump99500.github.io/vet-map — 아이폰 사파리에서 열고 공유 → 홈 화면에 추가
 - 데이터: 매주 월요일 새벽 GitHub Actions가 `collect.py`로 갱신 (Actions → 병원 데이터 갱신 → Run workflow로 바로 돌릴 수도 있음)
@@ -8,3 +8,5 @@
 - 시크릿: `GOOGLE_PLACES_KEY` (Places API (New)만 허용), `ANTHROPIC_API_KEY` (없으면 별점만으로 점수)
 - 구글 후기 원문은 저장소에 올리지 않는다. 점수·근거 한 줄만.
 - 테스트: `python -m unittest test_collect.py` (외부 호출 없음)
+- 화면: 지금 진료 중(구글 진료 시간, 한국 시간 기준)·24시·야간·일요일 필터, 검색, 즐겨찾기(폰에만 저장)
+- 구 추가는 `collect.py`의 `AREAS`에 사각형 하나 추가 (구글 요청이 구당 20건쯤 늘어남, 상한 `MAX_REQUESTS`)

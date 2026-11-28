@@ -24,18 +24,23 @@ DATA = ROOT / "data"
 OUT = DATA / "hospitals.json"
 CACHE = DATA / "score_cache.json"
 
-# 용산구를 덮는 사각형 (경계 근처 이웃 구 병원도 일부 들어옴 — 내 위치 기준 추천이라 오히려 좋음)
-AREA = {"name": "용산구", "low": (37.508, 126.940), "high": (37.558, 127.020)}
-GRID = 3  # 3x3 칸으로 나눠 검색 (검색 한 번에 최대 60곳이라)
+# 구마다 덮는 사각형 (경계 근처 이웃 구 병원도 일부 들어옴 — 내 위치 기준 추천이라 오히려 좋음)
+AREAS = [
+    {"name": "용산구", "low": (37.508, 126.940), "high": (37.558, 127.020)},
+    {"name": "마포구", "low": (37.535, 126.855), "high": (37.590, 126.965)},
+    {"name": "서대문구", "low": (37.555, 126.900), "high": (37.605, 126.970)},
+    {"name": "종로구", "low": (37.565, 126.950), "high": (37.635, 127.025)},
+]
+GRID = 3  # 구마다 3x3 칸으로 나눠 검색 (검색 한 번에 최대 60곳이라)
 QUERIES = ["동물병원", "동물의료센터"]
-MAX_REQUESTS = 200  # 한 번 돌 때 구글 요청 상한 (무료 사용량 보호)
+MAX_REQUESTS = 300  # 한 번 돌 때 구글 요청 상한 (무료 사용량 보호, 주 1회면 월 1,000건 안)
 
 FIELDS = ",".join(
     "places." + f
     for f in [
         "id", "displayName", "formattedAddress", "location", "rating", "userRatingCount",
         "businessStatus", "primaryType", "types", "nationalPhoneNumber", "googleMapsUri",
-        "websiteUri", "regularOpeningHours.weekdayDescriptions", "reviews",
+        "websiteUri", "regularOpeningHours.weekdayDescriptions", "regularOpeningHours.periods", "reviews",
     ]
 ) + ",nextPageToken"
 
@@ -87,11 +92,12 @@ def search(key: str, query: str, low, high, budget: Budget) -> list[dict]:
 
 
 def cells():
-    (la0, lo0), (la1, lo1) = AREA["low"], AREA["high"]
-    dla, dlo = (la1 - la0) / GRID, (lo1 - lo0) / GRID
-    for i in range(GRID):
-        for j in range(GRID):
-            yield (la0 + i * dla, lo0 + j * dlo), (la0 + (i + 1) * dla, lo0 + (j + 1) * dlo)
+    for area in AREAS:
+        (la0, lo0), (la1, lo1) = area["low"], area["high"]
+        dla, dlo = (la1 - la0) / GRID, (lo1 - lo0) / GRID
+        for i in range(GRID):
+            for j in range(GRID):
+                yield (la0 + i * dla, lo0 + j * dlo), (la0 + (i + 1) * dla, lo0 + (j + 1) * dlo)
 
 
 VET_WORDS = re.compile(r"병원|의료|메디컬|클리닉|센터|hospital|vet|clinic|animal", re.I)
@@ -215,15 +221,36 @@ def animal_score(rating, count, fit: str) -> int:
     return round(base + FIT_BONUS.get(fit, 10))
 
 
+def periods(p: dict) -> list[list[int]]:
+    """구글 진료 시간을 [여는 요일, 여는 분, 닫는 요일, 닫는 분]으로 (요일 0=일요일, 닫는 요일 -1 = 24시간). 앱이 '지금 진료 중'을 계산."""
+    out = []
+    for x in p.get("regularOpeningHours", {}).get("periods", []):
+        o, c = x.get("open", {}), x.get("close")
+        om = o.get("hour", 0) * 60 + o.get("minute", 0)
+        if c is None:
+            out.append([o.get("day", 0), om, -1, 0])
+        else:
+            out.append([o.get("day", 0), om, c.get("day", 0), c.get("hour", 0) * 60 + c.get("minute", 0)])
+    return out
+
+
 def hours_tags(p: dict) -> list[str]:
     days = p.get("regularOpeningHours", {}).get("weekdayDescriptions", [])
     tags = []
-    if days and all("24시간" in d for d in days):
+    ps = periods(p)
+    if (days and all("24시간" in d for d in days)) or any(c == -1 for _, _, c, _ in ps):
         tags.append("24시")
+    elif any(cd != od or cm >= 21 * 60 for od, _, cd, cm in ps):
+        tags.append("야간 진료")
     sun = next((d for d in days if d.startswith("일요일")), "")
     if sun and "휴무" not in sun:
         tags.append("일요일 진료")
     return tags
+
+
+def gu(address: str) -> str:
+    m = re.search(r"(\S+구)(?:\s|$)", address)
+    return m.group(1) if m else ""
 
 
 def build(places: list[dict], cache: dict, use_claude: bool) -> list[dict]:
@@ -257,6 +284,8 @@ def build(places: list[dict], cache: dict, use_claude: bool) -> list[dict]:
             "google": p.get("googleMapsUri", ""),
             "website": p.get("websiteUri", ""),
             "hours": p.get("regularOpeningHours", {}).get("weekdayDescriptions", []),
+            "periods": periods(p),
+            "gu": gu(p.get("formattedAddress", "")),
             "tags": hours_tags(p) + c.get("tags", []),
             "summary": c.get("summary", ""),
         }
@@ -288,7 +317,7 @@ def main() -> int:
     cache = {k: v for k, v in cache.items() if k in live}
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     OUT.write_text(json.dumps({
-        "area": AREA["name"],
+        "area": "·".join(a["name"].removesuffix("구") for a in AREAS),
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "hospitals": hospitals,
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
