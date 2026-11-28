@@ -108,6 +108,19 @@
    "과잉진료 없음"
   ]
  },
+ "ChIJ-Y7DHCekfDURfZKPHA3VGzI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "dec01dc9e1a4be41",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ-_K8kou8fDURhOqg54xxXI4": {
   "cat": {
    "fit": "보통",
@@ -308,6 +321,32 @@
    "친절"
   ]
  },
+ "ChIJ0X-yIgCffDURtOcXgOBD58o": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "878ff4e89220e2d7",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ0ZsLl3SwfDURSyxhnicBKHk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "77a95e9aca7fd363",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ0atvAgCxfDURBlo7xGTDz8A": {
   "cat": {
    "fit": "보통",
@@ -318,6 +357,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "41b690c4705787d2",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ0dHL_VqjfDUR7FvKOiCoEMA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "6e597e6484f30f6f",
   "summary": "후기 없음",
   "tags": []
  },
@@ -513,6 +565,40 @@
    "설명 꼼꼼"
   ]
  },
+ "ChIJ1XwuCAikfDUR1brKAzGbGpc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "전문",
+   "reason": "심장 진료 칭찬 후기 여러 개, 전문성 높음"
+  },
+  "fp": "2e2fac92262d7887",
+  "summary": "심장 검사와 설명이 꼼꼼하다는 강아지 후기가 많은 심장 전문 병원.",
+  "tags": [
+   "설명 꼼꼼",
+   "친절",
+   "가격 부담"
+  ]
+ },
+ "ChIJ1_7h-rShfDURsBFFqlErGXQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "동물별 언급 없고 전반 후기는 친절·정확"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "동물별 언급 없고 전반 후기는 친절·정확"
+  },
+  "fp": "421a8437729d87ab",
+  "summary": "24시간 운영, 친절하나 진료비가 비싼 편인 동물병원.",
+  "tags": [
+   "24시 응급",
+   "친절",
+   "가격 부담"
+  ]
+ },
  "ChIJ1_CacVKkfDUR7WIU_SjZr1A": {
   "cat": {
    "fit": "보통",
@@ -545,6 +631,19 @@
    "친절",
    "설명 꼼꼼"
   ]
+ },
+ "ChIJ1ahp7N2nfDURB4WuBNllSXg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f41cbb7deaa664f9",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJ1bnFUQCjfDURzh83zuoCdjk": {
   "cat": {
@@ -717,6 +816,19 @@
    "주차 불편"
   ]
  },
+ "ChIJ2ZfR6eehfDURhK_1eCkY644": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d271968f7aee27a4",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ2aRQD9q7fDUReert7z81PxA": {
   "cat": {
    "fit": "보통",
@@ -727,6 +839,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "f51b7043cee96d2b",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ2dSrQFG9fDURiG57qrCkVyg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "c476c7b852ccc63e",
   "summary": "후기 없음",
   "tags": []
  },
@@ -797,6 +922,23 @@
    "단골 많음"
   ]
  },
+ "ChIJ2xctUj-cfDURfETNCA1Mrrg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "고양이 치료 후기는 있으나 진료 칭찬 근거 부족"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "강아지 진료 언급 없고 호두 치료 후기는 종 불명"
+  },
+  "fp": "cc3a0369ae5a04d2",
+  "summary": "원장님이 친절하고 필요한 만큼만 치료한다는 후기가 많은 동물병원",
+  "tags": [
+   "친절",
+   "과잉진료 없음",
+   "미용 좋음"
+  ]
+ },
  "ChIJ2yRdY0ykfDURKd3iWDC9NC8": {
   "cat": {
    "fit": "좋음",
@@ -844,6 +986,22 @@
    "치과 전문"
   ]
  },
+ "ChIJ333EmIGefDURqO5Q7t82Muk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "동물 종류 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "동물 종류 언급 없음"
+  },
+  "fp": "3ac38b26566082d5",
+  "summary": "수의사가 친절하고 정성껏 진료한다는 후기가 있는 동물병원.",
+  "tags": [
+   "친절",
+   "경력 많음"
+  ]
+ },
  "ChIJ3347x86lfDURE9YMWC7i-i8": {
   "cat": {
    "fit": "보통",
@@ -887,6 +1045,21 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJ35SejmmjfDURyBVBjZXxZ8c": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "00b9bea03c446caf",
+  "summary": "애완동물의 마음을 잘 헤아려 주는 곳으로 평가받는 동물병원이다.",
+  "tags": [
+   "친절"
+  ]
+ },
  "ChIJ3R538bqjfDURrdMKIwW7VMo": {
   "cat": {
    "fit": "좋음",
@@ -903,6 +1076,19 @@
    "설명 꼼꼼",
    "가격 부담"
   ]
+ },
+ "ChIJ3REuoKevfDUR79HW8z9EpVE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "da3a624a7438afa5",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJ3UhgiS6efDURJGqUQaoqkLo": {
   "cat": {
@@ -1105,6 +1291,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJ48EFMqihfDURUg_oN5F4MW8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4e4e4280ab21631f",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ4TP058GffDURC3_3cCGo0VQ": {
   "cat": {
    "fit": "보통",
@@ -1120,6 +1319,22 @@
    "친절",
    "소동물 진료",
    "주차 불편"
+  ]
+ },
+ "ChIJ4UUxyimgfDURIHTH4bqdS68": {
+  "cat": {
+   "fit": "보통",
+   "reason": "동물 종 언급 없는 불만 후기뿐"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "동물 종 언급 없는 불만 후기뿐"
+  },
+  "fp": "2470331ab5febc20",
+  "summary": "불친절하고 설명이 부족하다는 불만 후기가 있는 동물병원이다.",
+  "tags": [
+   "불친절",
+   "가격 불명확"
   ]
  },
  "ChIJ4V-eDo68fDURqcUzD1zsK4w": {
@@ -1156,6 +1371,19 @@
    "과잉진료 없음"
   ]
  },
+ "ChIJ4Y6Jpte6fDUR3HZoMYxW5Z8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "77a95e9aca7fd363",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ4ZSBNEigfDURzRh2lFdRDMY": {
   "cat": {
    "fit": "보통",
@@ -1170,6 +1398,32 @@
   "tags": [
    "친절"
   ]
+ },
+ "ChIJ4_lUOQ6kfDURX3Uv5XSpzWU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f8cf084a393db61a",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ4bW-GKKkfDURkCOKnAn-YYQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f205e61893676164",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJ4ddI3ihgezURs--ltTQLVYA": {
   "cat": {
@@ -1296,6 +1550,19 @@
    "깨끗함"
   ]
  },
+ "ChIJ54ihFgC7fDURTgP6I5nKGDw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "b0d732e059e900ef",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ55cBLACZfDURBhhScjyfaqo": {
   "cat": {
    "fit": "보통",
@@ -1311,6 +1578,32 @@
    "친절",
    "설명 꼼꼼"
   ]
+ },
+ "ChIJ56gBXYKlfDURAwqFNjn1V_c": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "624686198b681025",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ56se6uajfDURQk0B3-OgU5U": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "a3159395b221f887",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJ584oMqahfDURdtmXSDHi4w0": {
   "cat": {
@@ -1340,22 +1633,6 @@
   "fp": "e5637a64afcdfcba",
   "summary": "후기 없음",
   "tags": []
- },
- "ChIJ59Y6hDWjfDURfqCugEfjqG0": {
-  "cat": {
-   "fit": "보통",
-   "reason": "동물병원이 아닌 약국이라 판단 근거 없음"
-  },
-  "dog": {
-   "fit": "보통",
-   "reason": "동물병원이 아닌 약국이라 판단 근거 없음"
-  },
-  "fp": "d01d5450f5b932b1",
-  "summary": "북촌의 웰니스 약국으로 상품이 다양하고 직원이 친절하다는 후기가 많다.",
-  "tags": [
-   "친절",
-   "상품 다양"
-  ]
  },
  "ChIJ5TyDCoevfDURTFy6bkdR9bs": {
   "cat": {
@@ -1440,6 +1717,19 @@
    "주차 어려움"
   ]
  },
+ "ChIJ5VDp8yWZfDURDFCyewI0IfY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a4b2551cf4bfe195",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ5X4XPt-mfDURidYLzqYKcy0": {
   "cat": {
    "fit": "보통",
@@ -1457,6 +1747,19 @@
    "진료 꼼꼼",
    "미용 주의"
   ]
+ },
+ "ChIJ5YQXuy6lfDURND2oBSipBac": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "58899e082b9954c7",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJ5Z0fe5uvfDURHMdTlk-o4bQ": {
   "cat": {
@@ -1491,6 +1794,21 @@
    "설명 꼼꼼"
   ]
  },
+ "ChIJ5cVLi7ShfDURSn0yx9TJvZk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4b86f6adc7a2de6a",
+  "summary": "의료진 성실, 직원 배려가 좋다는 후기가 있는 병원.",
+  "tags": [
+   "직원 배려"
+  ]
+ },
  "ChIJ5eT2H2G5fDURU1bSyzod7So": {
   "cat": {
    "fit": "보통",
@@ -1501,6 +1819,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "b8d78096e4b17017",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ5fzjISWgfDURoX7CPuT7QKI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "8119d104346ee0e6",
   "summary": "후기 없음",
   "tags": []
  },
@@ -1536,6 +1867,21 @@
    "친절"
   ]
  },
+ "ChIJ5y_N22yjfDURNH0zsEHZCwU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "8498f8853d234273",
+  "summary": "오랜 기간 안정적인 서비스로 평가받으며 반려용품도 함께 판매하는 병원이다.",
+  "tags": [
+   "동물용품 판매"
+  ]
+ },
  "ChIJ5zH7CbiYfDURrGE1RUhNGFo": {
   "cat": {
    "fit": "보통",
@@ -1568,6 +1914,36 @@
    "친절",
    "24시 응급진료",
    "넓은 놀이방"
+  ]
+ },
+ "ChIJ6-6BUj2kfDURgv4OaaP1dzE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "fp": "18055de0789b1804",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ633JQEWcfDURJWooCMQ3O_o": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f003f36c954504d5",
+  "summary": "토끼 진료 불만 후기가 강한 병원, 강아지·고양이 후기는 없음.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "과잉진료 지적"
   ]
  },
  "ChIJ67UgUBelfDURiMU9WzxduFA": {
@@ -1638,6 +2014,19 @@
    "설명 자세"
   ]
  },
+ "ChIJ6TLoPI6lfDURCPSEqANMEBg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "b98ed0dac38b15a2",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ6UFahCCYfDUR5Z2fvRKRy-c": {
   "cat": {
    "fit": "보통",
@@ -1693,6 +2082,51 @@
   "fp": "e45f2fb3cf6b89e9",
   "summary": "후기 없음",
   "tags": []
+ },
+ "ChIJ6fOR5cmmfDURf_FYbe9iARI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "고양이 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "동물 종 구분 후기 없음, 동물 전반 칭찬"
+  },
+  "fp": "f9775dd4cf0e32bb",
+  "summary": "원장님들이 친절하고 과잉진료 없이 꼼꼼히 진단한다는 후기가 많은 병원.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "과잉진료 없음"
+  ]
+ },
+ "ChIJ6fXTH9iYfDURToZNISYGK7c": {
+  "cat": {
+   "fit": "전문",
+   "reason": "이름상 고양이 전문 병원으로 보임"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "고양이 전문으로 보여 강아지 진료 확인 어려움"
+  },
+  "fp": "58c37c437a0c384b",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ6fjeg-KifDURnzblqtf-xbI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a3f10cdafcd68958",
+  "summary": "1점 후기 한 건이 있으며 응대 태도에 대한 불만이 적혀 있다.",
+  "tags": [
+   "불친절 후기"
+  ]
  },
  "ChIJ6zF3rhmkfDURZOTW9xj5Owg": {
   "cat": {
@@ -1753,6 +2187,22 @@
   "fp": "e5644567ba284c7e",
   "summary": "후기 없음",
   "tags": []
+ },
+ "ChIJ75XlXLedfDURFjinD4MyOuc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "반려동물 종 구분 없는 후기만 있음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "반려동물 종 구분 없는 후기만 있음"
+  },
+  "fp": "e29dddd41215ac84",
+  "summary": "친절하고 상냥한 의사가 약 먹이는 방법까지 알려준다는 후기가 많은 병원.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼"
+  ]
  },
  "ChIJ76zhu8WdfDURwYrllrsPzms": {
   "cat": {
@@ -1819,6 +2269,32 @@
    "친절",
    "가격 부담"
   ]
+ },
+ "ChIJ79My3UOvfDURGw9yMIRH1Ts": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "c64b06a618d65c87",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ79agz5GkfDURD44oFfc9PLI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e32ddf867c466296",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJ79bibU-ifDUR2TL7xlroM0I": {
   "cat": {
@@ -2063,6 +2539,19 @@
    "아이 이름 기억"
   ]
  },
+ "ChIJ7coOQQCZfDURbjxLOK_5nxY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7ccf79222bf8e144",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ7wo_hH27fDURowMDlz6sUFk": {
   "cat": {
    "fit": "보통",
@@ -2108,6 +2597,22 @@
    "꼼꼼한 진료",
    "거품 없는 비용",
    "예약 어려움"
+  ]
+ },
+ "ChIJ7zVEdcqhfDURNaTK0lnB6GM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 챙김 칭찬, 진료 능숙하다는 후기"
+  },
+  "fp": "8d89e8b850fbc02b",
+  "summary": "원장 친절, 설명 많고 진료 능숙하다는 후기가 많은 병원.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼"
   ]
  },
  "ChIJ8-3KyWG8fDURPHk65ued9X0": {
@@ -2181,6 +2686,35 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "f29db0bbb1dd2af6",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ82ZEfuKifDUR9C936y_VScE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "퍼그 보호자 후기이나 진료 내용 언급 적음"
+  },
+  "fp": "3a7548db629839e2",
+  "summary": "원장이 친절하고 상담을 잘해준다는 후기가 있는 동물병원이다.",
+  "tags": [
+   "친절",
+   "상담 잘함"
+  ]
+ },
+ "ChIJ88DDBCeZfDUR9oE0eD1KxGI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "77ec815f63bf9ef0",
   "summary": "후기 없음",
   "tags": []
  },
@@ -2413,6 +2947,36 @@
   "tags": [
    "친절",
    "실력 좋음"
+  ]
+ },
+ "ChIJ9arIVW2wfDUR0mOi48IqyGY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "3c4c561ffbc6da08",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ9bK78fShfDURjRoD29FPhwc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "진료 칭찬 있으나 강아지 명시 없음"
+  },
+  "fp": "2d9d8a0f5fe2225e",
+  "summary": "차분하게 정확히 진료하고 과잉진료가 없다는 평이 있으나 미용 불만 후기도 있음",
+  "tags": [
+   "친절",
+   "정확한 진단",
+   "과잉진료 없음"
   ]
  },
  "ChIJ9domWwCZfDURBZE7FEBEER4": {
@@ -2720,6 +3284,47 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJAWliLQWffDURhW1zovCmJk8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 고양이 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 강아지 언급 없음"
+  },
+  "fp": "662002cca6b1081c",
+  "summary": "원장 선생님이 친절하고 진료를 잘 본다는 후기가 있는 병원.",
+  "tags": [
+   "친절"
+  ]
+ },
+ "ChIJAXOG_6iefDURJE4xDU13RIo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "6d951b96de3d37bc",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJAZGbZLGlfDURCyiz8BPvKJo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7cd35f4321b274ea",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJAc1o9YiXfDURsEO3wZ122DE": {
   "cat": {
    "fit": "보통",
@@ -2730,6 +3335,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "823dcba18417eb75",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJAcSpm3OlfDURO_0G48iM8ok": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "88efff4b85a65bdc",
   "summary": "후기 없음",
   "tags": []
  },
@@ -2761,6 +3379,32 @@
    "친절",
    "수술 경험"
   ]
+ },
+ "ChIJAwQ2z3WlfDURFRO9ExIpRMw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "246090c8181854f6",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJAz-nLiO7fDURR6n4JvdSV0M": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "ad742e8bf308ad39",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJB-BGfyWYfDURXMYBKDNExjY": {
   "cat": {
@@ -2858,23 +3502,6 @@
    "가격 부담"
   ]
  },
- "ChIJB6lKTmSjfDURGUoxtazvP34": {
-  "cat": {
-   "fit": "보통",
-   "reason": "고양이 분양 매장이며 진료 관련 후기는 적음"
-  },
-  "dog": {
-   "fit": "보통",
-   "reason": "후기에 언급 없음"
-  },
-  "fp": "f3da68e76ab4f62d",
-  "summary": "고양이 분양 매장으로 상담이 친절하고 위생 관리가 좋다는 후기가 많다.",
-  "tags": [
-   "친절",
-   "위생 관리",
-   "예약제"
-  ]
- },
  "ChIJB9cu1oavfDURf9bhbhJYYrE": {
   "cat": {
    "fit": "보통",
@@ -2922,6 +3549,19 @@
    "거친 보정 논란"
   ]
  },
+ "ChIJBVx7WgOifDURpcuiktKizq4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d259180d5ac12e9d",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJBWJOo6iffDUR9sLoSOx5xf0": {
   "cat": {
    "fit": "좋음",
@@ -2937,6 +3577,23 @@
    "친절",
    "설명 꼼꼼",
    "대기 김"
+  ]
+ },
+ "ChIJBYvYHCekfDURPy4J0GXRSjs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "의사 친절, 진료 후 확인 연락 등 호평"
+  },
+  "fp": "ab5539561e5f26f8",
+  "summary": "친절한 원장과 저렴한 가격, 미용 호평이 있으나 과잉진료 불만도 있음",
+  "tags": [
+   "친절",
+   "가격 저렴",
+   "미용 좋음"
   ]
  },
  "ChIJB_PxAgyffDURwTVgEH1FQ28": {
@@ -3005,6 +3662,23 @@
    "진료비 일관"
   ]
  },
+ "ChIJBclEFEygfDUR5jmkuFqz02k": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 진료 칭찬 후기 여러 개, 대체로 좋음"
+  },
+  "fp": "6ea9837992f13733",
+  "summary": "채혈·검사 비용이 저렴하고 과잉진료가 없다는 후기가 많은 병원.",
+  "tags": [
+   "가격 저렴",
+   "과잉진료 없음",
+   "친절"
+  ]
+ },
  "ChIJBddWUkigfDUR3mJs9QvMW-M": {
   "cat": {
    "fit": "보통",
@@ -3033,6 +3707,19 @@
    "친절",
    "설명 꼼꼼"
   ]
+ },
+ "ChIJBzwoTj-cfDURZar0FjOvWzU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7f94ded38406cbc4",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJC3SzfQ-ifDURQZlXMtkz0vs": {
   "cat": {
@@ -3088,6 +3775,19 @@
   },
   "fp": "c62e7ae7503446f3",
   "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJC8g_y32hfDUR4SYROsWdpIc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "3c306c59a4d41f5a",
+  "summary": "후기가 한 건뿐이라 진료 특징을 판단하기 어려운 동물병원이다.",
   "tags": []
  },
  "ChIJCQZlQR6kfDURR1_BcxVjs_Q": {
@@ -3165,6 +3865,19 @@
    "설명 꼼꼼",
    "대기 김"
   ]
+ },
+ "ChIJCUNRPnqifDURSOu9-xOOW6Q": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "5228473f2164f7d1",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJCUpBfeWjfDURA6w5xCYbpJI": {
   "cat": {
@@ -3247,6 +3960,19 @@
    "외국인 응대"
   ]
  },
+ "ChIJCxSfGgC7fDURnMtl9W4JQQ4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "84f7cf884766205a",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJCylY8bdhezURbEzWDfcGQ5M": {
   "cat": {
    "fit": "보통",
@@ -3259,6 +3985,23 @@
   "fp": "52a0c538591ba57a",
   "summary": "후기 1건만 있고 동물 관리가 편하다는 내용뿐임",
   "tags": []
+ },
+ "ChIJCzUJpBajfDUR7z6NzzxE5pU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "치료비 부담과 설명 부족에 대한 불만이 여럿 있음"
+  },
+  "fp": "1bc86e8fc1c0ea42",
+  "summary": "강아지 진료비와 설명에 대한 불만이 있으나 친절하다는 평도 함께 있는 병원이다.",
+  "tags": [
+   "가격 부담",
+   "설명 부족",
+   "친절"
+  ]
  },
  "ChIJD-Aqh-SjfDUR7b_4X_aizPA": {
   "cat": {
@@ -3323,6 +4066,19 @@
    "호텔링"
   ]
  },
+ "ChIJDQF_i0ygfDURQ1gnrzETj8E": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7ee9240ed468c311",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJDQMaqZ68fDURhHzFWwgvY7c": {
   "cat": {
    "fit": "보통",
@@ -3369,6 +4125,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJDS3fHpSffDURJUcJovmSo1M": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "16215ec4cca29109",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJDSk_YQCdfDUR5sEkuzlcf7w": {
   "cat": {
    "fit": "보통",
@@ -3394,6 +4163,36 @@
   "fp": "6804822235a98de8",
   "summary": "폐업된 것으로 보인다는 후기가 있어요.",
   "tags": []
+ },
+ "ChIJDX0EHYqhfDURPcCK-n2Myhs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d8efb392add60054",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJDX0EHYqhfDURnHA8ZxugbnQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "노견 진료 오진 의심 불만이 있음"
+  },
+  "fp": "223666ef4e6f9ea5",
+  "summary": "엑스레이와 검사 내용을 보여주며 자세히 설명하지만 노견 오진 의심 불만이 있음",
+  "tags": [
+   "과잉진료 없음",
+   "자세한 설명",
+   "엑스레이 설명"
+  ]
  },
  "ChIJDZWxEz2jfDUR5BDlTR9WJdc": {
   "cat": {
@@ -3424,6 +4223,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJD_rv93K7fDURtXIuRoThzWQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "3db179769ac7e2c1",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJDd4mCdthezUROCBBL9tlvr8": {
   "cat": {
    "fit": "보통",
@@ -3447,6 +4259,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "7bf49f96c359a761",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJDxJR9mWdfDURQW3uI5x6VdA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "ce4fe1d1f861c088",
   "summary": "후기 없음",
   "tags": []
  },
@@ -3592,6 +4417,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJERNlffi6fDURQqHTcp5xPs0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f0fecb9db7ffc0d3",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJERvfkJi7fDUR6LP8FlOnWyI": {
   "cat": {
    "fit": "보통",
@@ -3642,6 +4480,19 @@
    "24시 운영"
   ]
  },
+ "ChIJEUisBJ-efDURkvmnovCDqzM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "70f51259764e2c89",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJEWPcRwehfDURxPeIiVmKO6E": {
   "cat": {
    "fit": "보통",
@@ -3673,6 +4524,19 @@
    "친절",
    "과잉진료 없음"
   ]
+ },
+ "ChIJEXmn6kedfDURcV6_k2hFCV4": {
+  "cat": {
+   "fit": "전문",
+   "reason": "이름에 고양이 혈액센터가 명시됨"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d0266de34b2734f1",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJEYLe5nqkfDURdgX9lMtcm60": {
   "cat": {
@@ -3802,6 +4666,19 @@
    "일요일 진료"
   ]
  },
+ "ChIJExpsETSYfDURbRsNwsRCe-o": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "980c2d795ba52394",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJExpzVBKYfDURV4aNIMZ_E24": {
   "cat": {
    "fit": "보통",
@@ -3831,6 +4708,19 @@
    "청결"
   ]
  },
+ "ChIJF-DWHa6lfDURnjbZTZinW20": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "13e2f0354dbb0236",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJF-JSfEuZfDURdoFlRdPCMKc": {
   "cat": {
    "fit": "보통",
@@ -3841,6 +4731,19 @@
    "reason": "후기 없음"
   },
   "fp": "97645adbac373102",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJF07glg6ifDUREU0rlvTj7eE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "08aa1784f2a6ea6a",
   "summary": "후기 없음",
   "tags": []
  },
@@ -3997,6 +4900,19 @@
    "친절"
   ]
  },
+ "ChIJFdiXday7fDUR4_E1wNQ_7TY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "01d5c52be7be0eb5",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJFdyP-l68fDUR64NtypkfqL0": {
   "cat": {
    "fit": "보통",
@@ -4088,6 +5004,22 @@
    "과잉진료 없음",
    "설명 꼼꼼",
    "Fear Free 인증"
+  ]
+ },
+ "ChIJFyAVaWmjfDURrquI7RNm9cI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "ee7e558cb05e1cdf",
+  "summary": "동물약을 함께 판매하는 약국으로 친절한 약사 평가와 응대 불만이 함께 있다.",
+  "tags": [
+   "동물약 판매",
+   "친절"
   ]
  },
  "ChIJG32Nm2SkfDURrbbfU-QwALo": {
@@ -4188,6 +5120,19 @@
    "설명 모호"
   ]
  },
+ "ChIJGUSZ4cedfDURKcO_PtIK_UM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "5c9add82079db4f8",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJGWSvWwCxfDURsHj-ogyrtmA": {
   "cat": {
    "fit": "보통",
@@ -4281,6 +5226,22 @@
    "가격 합리적"
   ]
  },
+ "ChIJGfejLhmjfDURUlLpJUCSRHs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "진료 후 사망·수술 부작용 불만 후기 있음"
+  },
+  "fp": "68dd07e2d92d4f2d",
+  "summary": "원장님 친절 후기와 가성비 언급이 있으나 강아지 사망·부작용 불만 후기가 있다.",
+  "tags": [
+   "가성비",
+   "친절"
+  ]
+ },
  "ChIJGwSuP6ihfDURhEVXjkevinc": {
   "cat": {
    "fit": "보통",
@@ -4326,6 +5287,21 @@
   "fp": "e353ddbcc58dedc1",
   "summary": "주사 후 쇼크가 발생했다는 1점 후기 한 건만 있음",
   "tags": []
+ },
+ "ChIJH1BQauqYfDURKsI8ax2krnI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "초콜릿 중독 응급 처치 불만 후기 있음"
+  },
+  "fp": "6bd136d29e2938c8",
+  "summary": "초콜릿 응급 처치 불만 1건과 친절 칭찬 1건이 있는 병원.",
+  "tags": [
+   "친절"
+  ]
  },
  "ChIJH1LZS067fDURodXNwh4oXYM": {
   "cat": {
@@ -4375,6 +5351,23 @@
   "tags": [
    "친절",
    "수술 실력"
+  ]
+ },
+ "ChIJH42Y2P-YfDURCKClxTUASBs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "중형견 진료 거부와 불친절 후기"
+  },
+  "fp": "ffba07e82423b36a",
+  "summary": "중형견 진료를 거부했다는 불만 후기가 있으나 친절하고 과잉진료가 없다는 평도 있음.",
+  "tags": [
+   "친절",
+   "과잉진료 없음",
+   "중형견 진료 거부 후기"
   ]
  },
  "ChIJH4acVemjfDURRZ_zl4gzluo": {
@@ -4502,6 +5495,22 @@
    "미용 가능"
   ]
  },
+ "ChIJHZOErwukfDURliBB3lyja5s": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 원인 불명 질병을 찾아 살렸다는 후기"
+  },
+  "fp": "e2e3e3f26d3c189f",
+  "summary": "강아지 질병을 정확히 찾아 치료해 준 경험이 있고, 치료 과정을 유리로 볼 수 있음",
+  "tags": [
+   "친절",
+   "치료 과정 투명"
+  ]
+ },
  "ChIJHavJygy7fDUR1CCWhAs_wvg": {
   "cat": {
    "fit": "좋음",
@@ -4534,6 +5543,32 @@
    "상담 친절"
   ]
  },
+ "ChIJHy_DZwCvfDUR3Q55vByEbms": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "8eb5598ad2e63ba1",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJHzDcqGqjfDURSS7om8Bbv10": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f743aed3e61bd909",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJI4Q3tmy5fDURgwKw5L-_Sz0": {
   "cat": {
    "fit": "보통",
@@ -4545,6 +5580,19 @@
   },
   "fp": "81de244f5c87747e",
   "summary": "고양이 전문으로 보이는 병원이며 24시 동물의료센터 3층에 위치함, 후기 없음",
+  "tags": []
+ },
+ "ChIJI5W9qhKlfDURNGug1MbfrbE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "b4d422b558b5ef0c",
+  "summary": "후기 없음",
   "tags": []
  },
  "ChIJIQa_deG6fDURVVXXbNFzrE8": {
@@ -4609,6 +5657,19 @@
    "세심한 진료"
   ]
  },
+ "ChIJIU3ibsWdfDURA5MD2Nnqago": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "60a97b8ccc6482d0",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJIWflNrKvfDUR5Sy8jgdAZx8": {
   "cat": {
    "fit": "좋음",
@@ -4625,6 +5686,19 @@
    "최신 장비",
    "친절"
   ]
+ },
+ "ChIJIXf6qJ6ffDURA2RYJStJKEA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "bfe8dcb98e634c88",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJIY9MDSmYfDUR6CJSZy5HGNA": {
   "cat": {
@@ -4688,6 +5762,19 @@
   "summary": "후기가 짧고 동물 종 언급이 없어 진료 특징을 파악하기 어려운 병원.",
   "tags": []
  },
+ "ChIJIatBwhqkfDURHqSHFPEonDw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "8ae3582b326052f0",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJIeSJ6UpgezURaZZWtiuffp4": {
   "cat": {
    "fit": "보통",
@@ -4704,6 +5791,19 @@
    "과잉 진료 없음",
    "위생 불만"
   ]
+ },
+ "ChIJIwi2SBCjfDURkoZSDwY4-Qc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "fe45b6aa36662648",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJJ1bc74yhfDURIfv-am9QVsg": {
   "cat": {
@@ -4799,6 +5899,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJJVG1lC-efDUR9mgXTAZwZdQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "614535e3ff2b09a8",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJJWPWvEO6fDURQ1Xn8vxjHp4": {
   "cat": {
    "fit": "보통",
@@ -4886,6 +5999,19 @@
    "전화 응대 불만"
   ]
  },
+ "ChIJJy_EACeZfDURIev0O0sW_yI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a4b2551cf4bfe195",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJJzZKNn-lfDURKDzdHwhAgrQ": {
   "cat": {
    "fit": "보통",
@@ -4902,6 +6028,19 @@
    "친절",
    "오진 후기 있음"
   ]
+ },
+ "ChIJK1aIF_WhfDURs1oHxJtLqEg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "77ec815f63bf9ef0",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJK3pmB2evfDURGpUUKv7_mmI": {
   "cat": {
@@ -5016,6 +6155,32 @@
    "청결"
   ]
  },
+ "ChIJKX0V58qhfDUR3faSk7PjD98": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7a2256cf014be6d0",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJKZH4c1O7fDURpA3QVLxYHLA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "1edf3f7857d01e5e",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJKcV64PKlfDURrGN5o9HogUQ": {
   "cat": {
    "fit": "전문",
@@ -5065,6 +6230,19 @@
    "가격 부담"
   ]
  },
+ "ChIJKyBRyvaefDUR56lm21oJ_7A": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9800147ffa6574b2",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJKyG0vXGjfDURxJ3PFrHPLqY": {
   "cat": {
    "fit": "보통",
@@ -5079,6 +6257,19 @@
   "tags": [
    "설명 꼼꼼"
   ]
+ },
+ "ChIJKyazCQGhfDURwfqLpI-r1Xk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e2ecd78095b08326",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJKyelfZ-dfDURXFptLtcWVNs": {
   "cat": {
@@ -5112,6 +6303,19 @@
    "과잉 진료 없음",
    "깨끗함"
   ]
+ },
+ "ChIJL--WmR2jfDURAjdLUvasavE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a0d1b2a418bf4c73",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJL17hOfabfDUR9qBuZY6uPHM": {
   "cat": {
@@ -5173,6 +6377,19 @@
    "친절"
   ]
  },
+ "ChIJL5nDz7KkfDUR2khO49HWtwI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d1b0521c828ece08",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJL6oIIfC8fDURDAh3GcrOrP0": {
   "cat": {
    "fit": "보통",
@@ -5187,6 +6404,24 @@
   "tags": [
    "친절",
    "원장 설명"
+  ]
+ },
+ "ChIJL7rfYqmhfDUR9vBDGYW9Guk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 첫진료·접종 후기, 직원 친절하다는 평"
+  },
+  "fp": "3f9461ec0337ed52",
+  "summary": "24시간 운영되며 직원이 친절하고 설명이 꼼꼼하다는 평이 많은 동물병원이다.",
+  "tags": [
+   "24시 진료",
+   "친절",
+   "설명 꼼꼼",
+   "신식 기기"
   ]
  },
  "ChIJLQTImbW-fDURFx3ZzRs34FM": {
@@ -5216,6 +6451,32 @@
   "tags": [
    "성심 진료"
   ]
+ },
+ "ChIJLS0ZSZ-lfDURIE5ZR0HeuqU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "640e499a3f4d70cc",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJLUQIEICmfDURSi4EoVt7r5M": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "19bebe9803b9542a",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJLWS7_1-vfDURTP-zBZ7DVGE": {
   "cat": {
@@ -5264,6 +6525,35 @@
    "주차 공간 부족"
   ]
  },
+ "ChIJLZqQBqalfDURM0LVOop2RJ4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a19c99c6cc92a83d",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJL_DBBqimfDURp-7VOpU-Mhg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a3b0c0c9c88c4b1c",
+  "summary": "희귀·소형동물과 조류 진료 호평이 많고 친절하다는 후기가 다수",
+  "tags": [
+   "친절",
+   "설명 꼼꼼"
+  ]
+ },
  "ChIJLa6HmTylfDUR3mXmcwlwODM": {
   "cat": {
    "fit": "보통",
@@ -5280,6 +6570,32 @@
    "야간 진료",
    "외과 수술"
   ]
+ },
+ "ChIJLb-kf6uZfDURjwdLDu00kB8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9cbd7c4c874cd473",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJLd18A5ykfDURgCoV6otanIQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "c3015f487f1df0ea",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJLdICquKYfDURbBJwg0tJV7Q": {
   "cat": {
@@ -5433,6 +6749,19 @@
    "대기 김"
   ]
  },
+ "ChIJM3F-yXuhfDURfZRLYE90Epc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d259180d5ac12e9d",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJM3mRr86mfDURHKeKo3OAJkI": {
   "cat": {
    "fit": "보통",
@@ -5500,6 +6829,19 @@
    "친절"
   ]
  },
+ "ChIJMRUwbAmcfDURWNxxkuQkq5A": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "fab250a2cbe54301",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJMVC5wbmdfDURkSI_lxrhlso": {
   "cat": {
    "fit": "보통",
@@ -5515,6 +6857,23 @@
    "친절",
    "설명 상세",
    "호텔 미용 가능"
+  ]
+ },
+ "ChIJMVFU-KyhfDURX0gzmESe2kU": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이용 진료실 언급, 후기 대체로 좋음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "강아지 언급 없고 전반 후기는 긍정적"
+  },
+  "fp": "6e9112aedb17e9b2",
+  "summary": "친절하고 시설이 깨끗하며 고양이용 진료실을 갖춘 신규 동물병원.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "시설 깨끗"
   ]
  },
  "ChIJMVeap9a7fDURPIzHH_oX3Cc": {
@@ -5579,6 +6938,19 @@
    "꼼꼼함"
   ]
  },
+ "ChIJMeo6Z-KkfDURgm7BJthikpk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "bd934cb473207bbd",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJMwUJxYGxfDURO9oLbsi62wU": {
   "cat": {
    "fit": "보통",
@@ -5594,6 +6966,19 @@
    "친절",
    "설명 꼼꼼"
   ]
+ },
+ "ChIJN1GH4KWmfDURruyq4sTJFOg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "fp": "200524ce573a7a34",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJN7EqXCuYfDURbXnBImpBkxU": {
   "cat": {
@@ -5629,6 +7014,19 @@
    "외과 실력"
   ]
  },
+ "ChIJNX8DIKuZfDURXIugao4LeHI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "fce44387b85896b7",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJNYCZ1NSlfDURgUFoAn1nNuM": {
   "cat": {
    "fit": "보통",
@@ -5660,6 +7058,21 @@
   "tags": [
    "친절",
    "가격 부담"
+  ]
+ },
+ "ChIJNZl1IbGlfDUR3RC6sNA2McY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "유기견을 받아준 점이 호평받음"
+  },
+  "fp": "92a3e32804440b46",
+  "summary": "유기견을 받아줬다는 후기 1건이 있음",
+  "tags": [
+   "유기견 수용"
   ]
  },
  "ChIJN_UPnBawfDURYMQrI_FQGDE": {
@@ -5730,6 +7143,21 @@
    "미용 좋음"
   ]
  },
+ "ChIJNyDWNZqlfDUR2K1IQr2TWrU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "50593db36d8983b6",
+  "summary": "규모가 크고 여러 분야 의료진이 있다는 후기 1건",
+  "tags": [
+   "여러 분야 의료진"
+  ]
+ },
  "ChIJNyHHHKShfDUR7FHQ2sxq3DY": {
   "cat": {
    "fit": "보통",
@@ -5773,6 +7201,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "1be1c4bdaf5cd410",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJO0vK6bShfDURBgP2Qb3vMJQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a0afa1866348748e",
   "summary": "후기 없음",
   "tags": []
  },
@@ -5840,6 +7281,23 @@
    "안락사 배려"
   ]
  },
+ "ChIJOR08RYeefDUR7kgrkUDsrec": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 보호자 후기, 안심하고 맡긴다고 함"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 자주 진료, 상담 꼼꼼하다는 후기"
+  },
+  "fp": "de2a34086a8f577d",
+  "summary": "원장과 간호사가 친절하고 상담이 꼼꼼해 강아지와 고양이 모두 맡기기 좋은 병원.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "가격 양호"
+  ]
+ },
  "ChIJORoNQkuefDURmIWg9clRd-o": {
   "cat": {
    "fit": "전문",
@@ -5898,6 +7356,36 @@
    "시설 깨끗"
   ]
  },
+ "ChIJOZ-nWHalfDURMuq64L5zFYg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a64ecf78b122f6be",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJOZp0ioxhezUREZF4hU88stc": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 발톱정리·진료를 여러 번 칭찬"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 언급 있으나 대부분 고양이 후기"
+  },
+  "fp": "72d9ced8b1ba622a",
+  "summary": "고양이 보호자 후기가 많고 친절하며 넓고 깨끗한 신규 동물병원이다.",
+  "tags": [
+   "친절",
+   "응급처치 대응",
+   "넓고 깨끗함"
+  ]
+ },
  "ChIJOZxhrSWlfDURmLO9ogLaREY": {
   "cat": {
    "fit": "좋음",
@@ -5946,6 +7434,19 @@
    "친절",
    "진료비 저렴"
   ]
+ },
+ "ChIJOdVP6wekfDURuCqFDwrG0Dc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "870c312ec85eefe0",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJOeK3PQClfDURtU6KqXH7T7M": {
   "cat": {
@@ -6015,6 +7516,19 @@
    "과잉진료 없음"
   ]
  },
+ "ChIJP-qVvUykfDURZaacOiDqfGc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "cddbf41dcdf273d0",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJP0EzKACnfDURLxToqpy6BLk": {
   "cat": {
    "fit": "주의",
@@ -6031,6 +7545,19 @@
    "입원 가능",
    "가격 부담"
   ]
+ },
+ "ChIJP2cJOACjfDURVUGMRgVwaRw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9655e32a56f90d52",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJP3sQEL2dfDURRxWCKhacppA": {
   "cat": {
@@ -6074,6 +7601,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJP9CdeJ-hfDUR9t7v3W_qD4w": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "cb80bef894acd4b2",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJP9tEoc-7fDURFYDF4F6D85E": {
   "cat": {
    "fit": "주의",
@@ -6105,6 +7645,22 @@
   "tags": [
    "접근성 좋음",
    "친절"
+  ]
+ },
+ "ChIJPSsP11KkfDURwaaRdS-Q2I0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "후기에서 직원 응대와 처치 태도 불만 언급"
+  },
+  "fp": "b5026c6bdb5591d6",
+  "summary": "후기 2건 모두 불만이 있으며 대표원장 외 직원 응대에 찜찜함을 느낀 후기가 있음",
+  "tags": [
+   "불친절",
+   "응대 불만"
   ]
  },
  "ChIJPSx4jg-hfDURVJseQB94wQE": {
@@ -6368,6 +7924,34 @@
    "설명 잘함"
   ]
  },
+ "ChIJQR9paOWjfDUR4rQkpJOC68k": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e5c904da08fc8cda",
+  "summary": "친절하다는 후기가 있는 동물병원이며 동물 종 관련 정보는 부족하다.",
+  "tags": [
+   "친절"
+  ]
+ },
+ "ChIJQR9paOWjfDURX8xaQSCAGb0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7619cb2c1a65efb2",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJQUA-wLOlfDURPpliXWelQSk": {
   "cat": {
    "fit": "보통",
@@ -6394,6 +7978,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJQXSzRdmjfDURIzUUcifR0wE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4eef3ddbfd5113e9",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJQXl-mL6XfDUR6hv2QNLdOQs": {
   "cat": {
    "fit": "보통",
@@ -6410,6 +8007,32 @@
    "가격 저렴"
   ]
  },
+ "ChIJQYtiRh6wfDURTd-BL6AoRbk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "65f052691f9f2712",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJQ_D72uKYfDURve9_doAJ4oI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "2a5d6230e99fc787",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJQa1mTG2wfDURkcqXH8NvwmQ": {
   "cat": {
    "fit": "보통",
@@ -6424,6 +8047,23 @@
   "tags": [
    "친절",
    "과잉진료 없음"
+  ]
+ },
+ "ChIJQbPe4VKhfDUReqvhgSi-m00": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 보호자 후기가 있고 대체로 친절하다는 평"
+  },
+  "fp": "1b7362f101f451a9",
+  "summary": "필요한 진료만 해주고 친절하며 비용이 저렴하다는 평이 많은 동물병원이고 미용도 함",
+  "tags": [
+   "과잉진료 없음",
+   "친절",
+   "비용 저렴"
   ]
  },
  "ChIJQeKo2YW7fDURtV5cTFUFSbA": {
@@ -6494,6 +8134,19 @@
    "가격 부담"
   ]
  },
+ "ChIJR5km1EWefDUR2B33eNyxjR8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7af0419937b41fe1",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJR7rvCAChfDURTL0QuQ6TIcQ": {
   "cat": {
    "fit": "보통",
@@ -6552,6 +8205,19 @@
    "과잉진료 없음",
    "설명 꼼꼼"
   ]
+ },
+ "ChIJRRvH7TWefDURwsYqvvOo2hE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "88c81d48181c0b09",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJRSBC3ZGkfDURP8lfEhg88r8": {
   "cat": {
@@ -6614,6 +8280,35 @@
   "tags": [
    "친절",
    "설명 꼼꼼"
+  ]
+ },
+ "ChIJRcqwIQylfDURqkbKhGhTR6I": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e161e3082e74ecf8",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJRd3m4rmmfDURW2j95AQrk3g": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 고양이 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 강아지 언급 없음"
+  },
+  "fp": "8e7682f5c3d8d91d",
+  "summary": "수의사 실력이 좋다는 후기가 있으나 근처 주차가 어려운 병원.",
+  "tags": [
+   "실력 좋음",
+   "주차 불편"
   ]
  },
  "ChIJRdV84r27fDURmVOyfwUhaXM": {
@@ -6713,6 +8408,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJS2bPKB6ZfDURrfFgTAqAO4A": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9551413f66c21819",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJS5yW1327fDURxtT1pPshC0o": {
   "cat": {
    "fit": "보통",
@@ -6723,6 +8431,19 @@
    "reason": "후기 없음"
   },
   "fp": "341495a60063cda2",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJSQcKssWdfDURIL3LeivmcYM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "e69e46f337fa372c",
   "summary": "후기 없음",
   "tags": []
  },
@@ -6759,6 +8480,19 @@
    "가격 저렴",
    "대기 김"
   ]
+ },
+ "ChIJSTW-NEacfDURE1VknFwIMJY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e002f172d733cb02",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJSU1x9JaifDUR1hk4SzQZ8Hs": {
   "cat": {
@@ -6994,6 +8728,19 @@
    "과잉진료 없음"
   ]
  },
+ "ChIJT5yz7-iefDURxckSfy7Yw_I": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "26d4bdcd8653b569",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJT7Jx8iCYfDURGV9o9tz2MtI": {
   "cat": {
    "fit": "보통",
@@ -7022,6 +8769,19 @@
    "친절",
    "위생적"
   ]
+ },
+ "ChIJTT8uTzWhfDURe7OBZz_HhDQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "aedaaef6df5e4c6c",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJTVn5Px6ZfDUR1MHgAc6xWYA": {
   "cat": {
@@ -7055,6 +8815,23 @@
    "친절",
    "설명 잘함",
    "고양이 대기공간"
+  ]
+ },
+ "ChIJTWtKiR2cfDURWetUFVVfbc4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "유기견 보호자 후기, 친절하고 과잉진료 없음"
+  },
+  "fp": "b642848f13d7191b",
+  "summary": "친절하고 비용이 저렴하다는 후기, 일부는 체험 시설 내용.",
+  "tags": [
+   "친절",
+   "과잉진료 없음",
+   "비용 저렴"
   ]
  },
  "ChIJTZPpaoqffDURxtCmflgjqlE": {
@@ -7096,6 +8873,19 @@
    "reason": "후기 없음"
   },
   "fp": "2e7597a4c1a4afd2",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJTcxD6_GkfDURRuIlBxYDfH0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "6a77e7a0e698f1ee",
   "summary": "후기 없음",
   "tags": []
  },
@@ -7194,6 +8984,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJU9km7xy7fDURIfi_zj56_D0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "383315d66ba38666",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJU9nuzImbfDURALOy0uos0tc": {
   "cat": {
    "fit": "보통",
@@ -7275,6 +9078,19 @@
    "미용"
   ]
  },
+ "ChIJUWRF6gijfDURgi7_U5FFSBE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "b351f9de35f481c4",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJUXYAzo27fDUR57mCKxUmsbk": {
   "cat": {
    "fit": "보통",
@@ -7287,6 +9103,23 @@
   "fp": "67413004a5f1c5a3",
   "summary": "후기 없음",
   "tags": []
+ },
+ "ChIJUY5DhW2mfDUR4MtqNspzI4k": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 고양이 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "탈모 문의에 대한 설명 부족과 미용 후 추가비용 불만"
+  },
+  "fp": "fe6a5a28e581bbeb",
+  "summary": "직원과 선생님은 친절하다는 평이 있으나 설명과 추가 요금에 대한 불만이 있는 병원.",
+  "tags": [
+   "추가비용 불만",
+   "설명 부족",
+   "친절"
+  ]
  },
  "ChIJUYsA2gGZfDURZ3t2ermkLQM": {
   "cat": {
@@ -7303,6 +9136,22 @@
    "친절",
    "24시간 운영",
    "예약 시 할인"
+  ]
+ },
+ "ChIJU_teahiZfDURr1tlaq1nCFg": {
+  "cat": {
+   "fit": "주의",
+   "reason": "예약 지연 불만, 고양이 피부병 대기 1주"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "슬개골 탈구 진료 후기 긍정, 친절 칭찬"
+  },
+  "fp": "298126a7abe0277c",
+  "summary": "진료 칭찬과 예약 지연 불만이 엇갈리는 병원, 간호사 친절 언급 많음.",
+  "tags": [
+   "친절",
+   "예약 대기 김"
   ]
  },
  "ChIJUat3NAWkfDURDtgM77x-JxQ": {
@@ -7322,6 +9171,19 @@
    "설명 자세함"
   ]
  },
+ "ChIJUbq4bCGcfDURO3c-zzYkRr4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "74ad32131de7752e",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJUef59sSkfDURJHhLs0m3lZs": {
   "cat": {
    "fit": "보통",
@@ -7332,6 +9194,19 @@
    "reason": "후기 없음"
   },
   "fp": "bcf79b678be16573",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJUwH5mL2lfDURrc-AXYfUFGo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f1f0c445cdd97619",
   "summary": "후기 없음",
   "tags": []
  },
@@ -7375,6 +9250,58 @@
    "reason": "후기 없음"
   },
   "fp": "3b3e595c0088db69",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJV-XSPbOmfDUR3soEh-ODsHw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "b778cc89b6990342",
+  "summary": "친절하다는 후기 한 건만 있는 병원.",
+  "tags": []
+ },
+ "ChIJV03OSpWYfDURaUbIKv80gXI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "판단 근거 부족, 내용 불명확"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "판단 근거 부족, 내용 불명확"
+  },
+  "fp": "fb54606fd069bff9",
+  "summary": "1점 후기 1건뿐이라 진료 내용 판단이 어려운 병원.",
+  "tags": []
+ },
+ "ChIJV2NYHKalfDUR7K6f_kWuZhw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "65ccd5aff18de44b",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJV5WmPEyYfDURMiBJPpHUCWU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f315c948641fc642",
   "summary": "후기 없음",
   "tags": []
  },
@@ -7445,6 +9372,32 @@
    "가격 부담"
   ]
  },
+ "ChIJVRZlfGShfDURSzniAAUmBwQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "fp": "dec01dc9e1a4be41",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJVRm9Biu7fDUR4wOM9Uugqb8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "6bc73fda6858238a",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJVSqyQgClfDURqx-oDjNyvxg": {
   "cat": {
    "fit": "보통",
@@ -7461,6 +9414,32 @@
    "설명 꼼꼼",
    "일요일 진료"
   ]
+ },
+ "ChIJVTaa4lOhfDURa1NIAy8ZMiQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "fp": "cc1ba4e69c7265a1",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJVTkE09ijfDURvUm_XpC8jtY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "fp": "2a4b714d7034b694",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJVUy0V_qYfDURtGKaBZn2jsY": {
   "cat": {
@@ -7769,6 +9748,32 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJW7M-Zb2dfDURhAlH1DVfbDE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7d3a3099ae33d323",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJW8dv62ecfDUR-Cz1b80cgFk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "1d5d08652a7f912a",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJWSjkb_qjfDUR-cbc41fWdCo": {
   "cat": {
    "fit": "보통",
@@ -7825,6 +9830,23 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJWXL0f1ulfDURj9iaKEQNG30": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e7f9e7d1733f426a",
+  "summary": "줄기세포 치료 후기로, 질문에 친절히 설명해 주고 시설이 깔끔하다는 평이 있음",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "시설 깔끔"
+  ]
+ },
  "ChIJW_LwawCxfDURtZHt8xy2eJw": {
   "cat": {
    "fit": "보통",
@@ -7839,6 +9861,22 @@
   "tags": [
    "가격 부담 적음",
    "신규 개업"
+  ]
+ },
+ "ChIJWcnlzkShfDUR_NVYIMSe9uo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 주치의로 믿는다는 후기 있음"
+  },
+  "fp": "9792edfebe0e08b9",
+  "summary": "의사와 간호사가 친절하다는 후기가 많지만 미용 중 부상 불만 후기도 있다.",
+  "tags": [
+   "친절",
+   "공감 잘함"
   ]
  },
  "ChIJWctlXKaYfDURZeFEM7rTvOM": {
@@ -7953,6 +9991,19 @@
    "진료 잘함"
   ]
  },
+ "ChIJX7Wjyx2jfDURIpHRwf-mfk4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a3faacc25b19c37f",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJX7p6tiejfDUR1pWh6_iFMPw": {
   "cat": {
    "fit": "보통",
@@ -7982,6 +10033,48 @@
    "친절",
    "서비스 간식"
   ]
+ },
+ "ChIJXUED_8eYfDUR3LDX7NYzZz0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "털 관리 후 강아지 스트레스 호소 후기 있음"
+  },
+  "fp": "09b3fc1341a6ab82",
+  "summary": "털 미용 후 강아지 컨디션 저하를 호소한 1점 후기가 있는 병원",
+  "tags": [
+   "스트레스 호소",
+   "간호사 잦은 교대"
+  ]
+ },
+ "ChIJXVA3tGqhfDURcHwdkUDwkPo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "fd42d09297ce127b",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJXVA3tGqhfDURtrk_PYbnr8I": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "25f9d8acf0152114",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJXVr-OAy7fDUR-wLbLEJ-YmM": {
   "cat": {
@@ -8058,6 +10151,19 @@
    "한방 치료",
    "주차 불편"
   ]
+ },
+ "ChIJXw_3hpSjfDURfCm_D7vhDqA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "60a97b8ccc6482d0",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJXw_G8UW9fDURphLixw8qr1c": {
   "cat": {
@@ -8137,6 +10243,23 @@
    "과잉진료 없음"
   ]
  },
+ "ChIJY66v9bGhfDURQFgrkn9n1Cc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f8130790bcba2011",
+  "summary": "간호사·의사 모두 친절하고 과잉진료 없이 설명을 잘해준다는 후기.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "과잉진료 없음"
+  ]
+ },
  "ChIJY8FQn9O7fDURKH3BLsMKUmY": {
   "cat": {
    "fit": "보통",
@@ -8163,6 +10286,32 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJY8rIR-ejfDUR4QBj97j9ppo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "0ae808dd237c354c",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJY9CVJQClfDURKE3exHPRqH8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "998dc4ce0fd7f987",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJY9yx86OhfDURkJIZ3CWj9l0": {
   "cat": {
    "fit": "보통",
@@ -8173,6 +10322,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "947e98f1f1f9563d",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJYQBTBniifDURVWPPtaZKzMA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "2b525b7fb0b2a632",
   "summary": "후기 없음",
   "tags": []
  },
@@ -8187,6 +10349,19 @@
   },
   "fp": "984890930d19a2ef",
   "summary": "3점 후기 2건뿐이고 진료 내용이 나와 있지 않음.",
+  "tags": []
+ },
+ "ChIJYS_QUJ2efDURrjX_OcO8URk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "3f9f8644ac66c64e",
+  "summary": "후기 없음",
   "tags": []
  },
  "ChIJYTapOq67fDURTpSHU7KKrAo": {
@@ -8206,6 +10381,19 @@
    "친절"
   ]
  },
+ "ChIJYXR6SIuefDURIsxqF4rtlzM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "10a09751dbc3a79f",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJYbtJpQukfDUROSeLpUmV8uo": {
   "cat": {
    "fit": "좋음",
@@ -8223,6 +10411,19 @@
    "일요일 진료"
   ]
  },
+ "ChIJYcAxUgCjfDUR758aNqDlLvc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "bacac9cb7de84b07",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJYcEUIBqwfDURzoSRxzds-CU": {
   "cat": {
    "fit": "보통",
@@ -8239,6 +10440,19 @@
    "친절",
    "규모 작음"
   ]
+ },
+ "ChIJYcHwqw2lfDURbf9hxhLUaik": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "5a14ee6ef4b36389",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJYdqG8a-lfDURGDUm_jMhGWA": {
   "cat": {
@@ -8272,6 +10486,19 @@
    "미용"
   ]
  },
+ "ChIJYwGScICmfDURn_0XANiBd7Y": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "07861fdeec336017",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJYwsXDZ6hfDURYtIhxhLpPr4": {
   "cat": {
    "fit": "보통",
@@ -8302,6 +10529,49 @@
   "summary": "원장님이 친절하다는 짧은 후기가 대부분인 동물병원이다.",
   "tags": [
    "친절"
+  ]
+ },
+ "ChIJZ1dGJLulfDURACxdRYwS4BI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "cd25c8da7bdd3f57",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJZ4iohFilfDURUWtYrV7oNUI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "b98ed0dac38b15a2",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJZ5HMd-ajfDURlbBLunp1C8w": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "047431f3f6475fb8",
+  "summary": "원장이 문제를 정확히 짚고 원인과 처치를 명확히 설명한다는 평이 많은 24시 병원",
+  "tags": [
+   "설명 명확",
+   "가격 무난",
+   "냄새 없음"
   ]
  },
  "ChIJZ71T0puhfDUR58zdwJ0u-6s": {
@@ -8364,6 +10634,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "a638ccd2c9608c0e",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJZR93QFucfDURcQq9te3o3pE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "c06973f1dd8044ce",
   "summary": "후기 없음",
   "tags": []
  },
@@ -8455,6 +10738,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "fca7d4277e174fdd",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJZ_klCoqjfDUR_47VI5f0vYs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "c2a6700790fa7142",
   "summary": "후기 없음",
   "tags": []
  },
@@ -8551,6 +10847,19 @@
    "설명 꼼꼼"
   ]
  },
+ "ChIJ_-VstWSkfDURGTElVmQ0_Fc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "817bc6e80db50f90",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ_2DwswicfDUR4CysuaTM514": {
   "cat": {
    "fit": "전문",
@@ -8566,6 +10875,22 @@
    "과잉진료 없음",
    "설명 꼼꼼",
    "대기 김"
+  ]
+ },
+ "ChIJ_6NnL-6jfDURvkoUFmJSLfk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "강아지 진료 불만, 제대로 진단 안 했다는 후기"
+  },
+  "fp": "efacc643b325063d",
+  "summary": "24시간 운영 동물병원이나 후기상 응대와 진단에 불만이 많음",
+  "tags": [
+   "불친절",
+   "가격 부담"
   ]
  },
  "ChIJ_6m-vyO7fDURO03mI3C6LKE": {
@@ -8601,6 +10926,19 @@
    "가격 저렴"
   ]
  },
+ "ChIJ_7p9KwikfDURuTPT9j073UE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "4578c11a4669a08d",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJ_SAHCLa7fDUR0pFcAUiMiD4": {
   "cat": {
    "fit": "전문",
@@ -8632,6 +10970,19 @@
   "tags": [
    "친절"
   ]
+ },
+ "ChIJ_____8iffDURGnUCGYOl75w": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "c7b7cda8a09f02a2",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJ_aQxuQiwfDURU6C-oUYA4pc": {
   "cat": {
@@ -8760,6 +11111,19 @@
    "주차 좁음"
   ]
  },
+ "ChIJ_zaDRqOdfDURy0A6FnRugjA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "1bcc395c944ae381",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJa0DYIACjfDURfi5sxsDuU08": {
   "cat": {
    "fit": "보통",
@@ -8770,6 +11134,32 @@
    "reason": "후기 없음"
   },
   "fp": "477ff3ccff621721",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJa2GCWLamfDURLCY-L_Tbmpw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e9d3b8b5b5f14def",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJa55-VwCnfDURQJK1AoQ_cEc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "873ceee3472151e1",
   "summary": "후기 없음",
   "tags": []
  },
@@ -8800,6 +11190,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "15eb1e119b04eae6",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJaQCxVKOYfDURkPSouyEJL8Y": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4b43a5323c254b2b",
   "summary": "후기 없음",
   "tags": []
  },
@@ -8956,6 +11359,21 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJayLO8WKhfDURHcvn18cR0As": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "미용 불만만 있고 진료 언급 없음"
+  },
+  "fp": "6a19b0b5be648070",
+  "summary": "미용 서비스에 대한 강한 불만 후기가 있으며 진료에 대한 정보는 없다.",
+  "tags": [
+   "미용 불만"
+  ]
+ },
  "ChIJazmpiqSYfDURqWwOdg4bxSI": {
   "cat": {
    "fit": "보통",
@@ -9066,6 +11484,19 @@
    "친절"
   ]
  },
+ "ChIJb8cKKL2hfDUR_7khNKhoavg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "816ff6b8d5fe4166",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJbRWllDG5fDURgiQsvIJrocs": {
   "cat": {
    "fit": "좋음",
@@ -9128,6 +11559,19 @@
    "친절",
    "따뜻한 분위기"
   ]
+ },
+ "ChIJbXfIiTaYfDURu8L--C2v5rs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f276f27a5fce615e",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJbYzElGSifDUREJAT46WU2_o": {
   "cat": {
@@ -9209,6 +11653,19 @@
    "친절"
   ]
  },
+ "ChIJc0WcYFyhfDURE7T85vMpef8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "525b1a008efee10e",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJc3o9_H-vfDURVWzVZyaDGCw": {
   "cat": {
    "fit": "보통",
@@ -9237,6 +11694,19 @@
    "의사 친절"
   ]
  },
+ "ChIJc4Mi2Di6fDURfwxBrzg6sMk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 보호자 후기가 있고 5점으로 좋음"
+  },
+  "fp": "e28dc2236f0da0ca",
+  "summary": "강아지 보호자에게 5점 후기를 받은 동물병원, 고양이 관련 후기는 없음",
+  "tags": []
+ },
  "ChIJc4Mzdk2efDURZUkK7QlarNQ": {
   "cat": {
    "fit": "좋음",
@@ -9264,6 +11734,36 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "99fc6d5a5743ce7f",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJc7v0YqOYfDUR4UwidHDOO-s": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 진료실 별도 있어 좋았다는 후기 있음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "강아지 명시 후기 없음, 전반 평은 긍정"
+  },
+  "fp": "7650da15bdd59481",
+  "summary": "친절하고 과잉진료 없다는 평이 많지만 예약 없으면 대기가 김",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "대기 김"
+  ]
+ },
+ "ChIJc7v0YqOYfDURxTkFAa5tGDY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "905e742d621c3618",
   "summary": "후기 없음",
   "tags": []
  },
@@ -9299,6 +11799,19 @@
    "과잉진료 없음",
    "설명 꼼꼼"
   ]
+ },
+ "ChIJcQAi_COZfDURriqNkvfPEOQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "b651fa6de8516551",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJcR17FquxfDURCThDplynuiE": {
   "cat": {
@@ -9441,6 +11954,23 @@
    "영어 가능"
   ]
  },
+ "ChIJcbv1qxicfDUR-0d2vDY51QQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "종별 언급 없음, 부정 후기 내용 불분명"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "종별 언급 없음, 부정 후기 내용 불분명"
+  },
+  "fp": "0f374f856ca10c9e",
+  "summary": "저렴한 치료와 입양 지원이 언급되지만 부정 후기도 있음.",
+  "tags": [
+   "저렴한 가격",
+   "입양 도움",
+   "부정 후기 있음"
+  ]
+ },
  "ChIJceMTX6qlfDURF9JxUkDbXzE": {
   "cat": {
    "fit": "보통",
@@ -9544,6 +12074,23 @@
    "병원 내 흡연 불만"
   ]
  },
+ "ChIJd4HLFpOjfDUREVfaVceIjcU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "동물 종 언급 없는 호평 1건"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "동물 종 언급 없는 호평 1건"
+  },
+  "fp": "1dff185956dd1f07",
+  "summary": "원장이 친절하고 실력 있으며 설명을 잘한다는 평이 있는 클리닉",
+  "tags": [
+   "친절",
+   "설명 잘함",
+   "실력 좋음"
+  ]
+ },
  "ChIJd4VJ5Ea9fDURCe7i32aH9Sk": {
   "cat": {
    "fit": "보통",
@@ -9582,6 +12129,47 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "319d9d9b5f84c24a",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJd6wQt5WYfDURowVl3xszwz4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "간식 가격 언급뿐, 진료 근거 없음"
+  },
+  "fp": "c1a09850eb2191c2",
+  "summary": "강아지 간식 가성비 후기 1건만 있는 곳.",
+  "tags": [
+   "간식 저렴"
+  ]
+ },
+ "ChIJd7A_i_66fDURZmtlbg0cQUI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "16836b7da6663d8b",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJd7iebQCZfDURaYrzRNM5Tl0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "23379280dccace08",
   "summary": "후기 없음",
   "tags": []
  },
@@ -9693,6 +12281,19 @@
    "친절"
   ]
  },
+ "ChIJd_Hik6ihfDURxm1yCm2YrsQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e819e99325ff2398",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJd_da7xC8fDURdTnyEpT3NDI": {
   "cat": {
    "fit": "보통",
@@ -9733,6 +12334,22 @@
   "tags": [
    "친절",
    "경험 많은 원장"
+  ]
+ },
+ "ChIJdcO6NCucfDURPNcSh0HR89w": {
+  "cat": {
+   "fit": "보통",
+   "reason": "종 구분 없는 친절 후기 1건"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "종 구분 없는 친절 후기 1건"
+  },
+  "fp": "1a65e87de1b668b4",
+  "summary": "규모는 작지만 의사가 친절하고 병원비가 합리적이라는 후기가 있는 병원.",
+  "tags": [
+   "친절",
+   "가격 합리적"
   ]
  },
  "ChIJdddrEEqvfDUR_JoxoL9ATwc": {
@@ -10267,6 +12884,19 @@
    "대형 장비"
   ]
  },
+ "ChIJfTnhNKumfDURKEVdn5K3S-w": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "259b62357d2e3da3",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJfVhyZ225fDURlbAmuCjGr_A": {
   "cat": {
    "fit": "보통",
@@ -10296,6 +12926,19 @@
    "과잉진료 없음",
    "진료비 부담"
   ]
+ },
+ "ChIJfXwiV7idfDURJL_PQ9oZqw4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "f2cfa90086930066",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJfbl05huxfDURBnDzPYp9Ons": {
   "cat": {
@@ -10329,6 +12972,19 @@
    "친절한 설명",
    "비용 합리적"
   ]
+ },
+ "ChIJfepGpXmefDURmSf7UIRL1j8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "3bae7bfe7d3ec6e9",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJfwVmMtKffDURJJlwpSTDwJc": {
   "cat": {
@@ -10377,6 +13033,19 @@
    "인테리어 깔끔"
   ]
  },
+ "ChIJg2-l9bGhfDURnkZQK7pap5A": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d68ec68648d0926d",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJg4TtwnGjfDUReX-7ouOK9bk": {
   "cat": {
    "fit": "보통",
@@ -10392,6 +13061,32 @@
    "친절",
    "섬세한 진료"
   ]
+ },
+ "ChIJg4eCWxWwfDURV8_5tH-eAek": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "28c5804743a40198",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJg7eoRrKdfDURsTAPamiRzYM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "0a9fe94a8358d4a6",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJg8IMgWqhfDUR-bxXFWudL6c": {
   "cat": {
@@ -10425,6 +13120,19 @@
    "과잉진료 언급",
    "원장 연령 언급"
   ]
+ },
+ "ChIJgQRgMtKffDURjM5HahPvWII": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d67c2697ea98c5b7",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJgSBDAQ6cfDURwyjq2_Ubsc4": {
   "cat": {
@@ -10517,6 +13225,32 @@
    "reason": "후기 없음"
   },
   "fp": "c70affcea345667d",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJgeFvT8mdfDURKgV2JBHEwpw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "6613a03f2b24470a",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJgem4p22hfDURYDmR7fCeNio": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없어 판단 근거 부족"
+  },
+  "fp": "d22e4655f174e20c",
   "summary": "후기 없음",
   "tags": []
  },
@@ -10620,6 +13354,19 @@
    "친절"
   ]
  },
+ "ChIJhQd_KX-efDURoA7GfK7v80w": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "b7fc8cea887d3f95",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJhSuFWCulfDURpOyIWHkp5kk": {
   "cat": {
    "fit": "보통",
@@ -10637,6 +13384,19 @@
    "가격 양심적"
   ]
  },
+ "ChIJhX2DVOmYfDUR6saAXlD5q50": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "387c643ba82daf5e",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJhZRbe2uefDURtcMMxO7RHtY": {
   "cat": {
    "fit": "좋음",
@@ -10653,6 +13413,19 @@
    "합리적 비용",
    "대기 김"
   ]
+ },
+ "ChIJhd40ebGhfDURsNZgKNSyUvg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "8119d104346ee0e6",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJheiuWoO7fDURVjSMvdQIxvw": {
   "cat": {
@@ -10748,6 +13521,21 @@
    "고가 비용 불만"
   ]
  },
+ "ChIJhzXy72GhfDUROAFgZY4jOcQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 보호자 후기, 원장님 친절 칭찬"
+  },
+  "fp": "766250aa4036dcfc",
+  "summary": "원장님이 친절하게 진료한다는 후기가 있는 동물병원.",
+  "tags": [
+   "친절"
+  ]
+ },
  "ChIJi-SQNgCjfDUR9qurDelelfw": {
   "cat": {
    "fit": "보통",
@@ -10823,6 +13611,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJiVfM9TOYfDURRQct50QDQa0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "ea1c9ce692807c28",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJiW8OBX2ffDURvEVRHFowrds": {
   "cat": {
    "fit": "보통",
@@ -10833,6 +13634,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "e3ecae65ad8314d1",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJiWP_WbWZfDURTDDW6z5I2FA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "3f4992330d25bdf5",
   "summary": "후기 없음",
   "tags": []
  },
@@ -10878,6 +13692,32 @@
   "summary": "접종과 성장 관리로 오래 다녔다는 후기가 있는 병원",
   "tags": []
  },
+ "ChIJicCD7gOffDURBGUK-7HU3CA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "ea1c9ce692807c28",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJiec7SgCffDURmnBx8uyztP0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "fed0f34d381aee07",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJiegH3T6ffDUR-wsqCQrmx5Y": {
   "cat": {
    "fit": "보통",
@@ -10890,6 +13730,23 @@
   "fp": "8cc9c6615336e07a",
   "summary": "강아지 이발 후기 1건이 있는 병원으로 진료 평가 근거는 부족함.",
   "tags": []
+ },
+ "ChIJieqMXMWkfDURSlFCavZxbwU": {
+  "cat": {
+   "fit": "전문",
+   "reason": "여러 후기가 고양이 진료 만족을 칭찬함"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4d449ea2bb094dc3",
+  "summary": "고양이 진료 칭찬이 많고 설명이 꼼꼼한 병원",
+  "tags": [
+   "설명 꼼꼼",
+   "친절",
+   "간식 주의 조언"
+  ]
  },
  "ChIJifCsRI2jfDURaMaCmvKibj4": {
   "cat": {
@@ -10918,6 +13775,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "83a9408b4e084872",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJiy37mdmlfDURGoTHPRyJH_Y": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4ef1232f9b81093a",
   "summary": "후기 없음",
   "tags": []
  },
@@ -10985,6 +13855,19 @@
    "진료 시간 제한"
   ]
  },
+ "ChIJj9lvpmKhfDURHWC_YtI_2so": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d259180d5ac12e9d",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJj9sR-3ylfDURsJOSslxFsz8": {
   "cat": {
    "fit": "보통",
@@ -11000,6 +13883,19 @@
    "온라인 진료",
    "퀵 처방"
   ]
+ },
+ "ChIJjR-HiruffDURaoMeU117Eso": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "65f27454a4a09058",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJjVzlMimefDURmkvux4HWSjg": {
   "cat": {
@@ -11144,6 +14040,21 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJk1GuoUqgfDURzU6ID0_G_LE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "댕댕이 보호자 후기 많고 병원 좋아함"
+  },
+  "fp": "f5bcf5e1d522fc53",
+  "summary": "원장님들이 동물을 사랑하고 친절하다는 후기가 많은 병원.",
+  "tags": [
+   "친절"
+  ]
+ },
  "ChIJk1hQtwe8fDUR-0NwX0v9hEg": {
   "cat": {
    "fit": "보통",
@@ -11195,6 +14106,19 @@
    "저렴"
   ]
  },
+ "ChIJk62xz2KhfDURX8J74_i3UkU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "6cb2cb831b2a4004",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJk84eGnCffDURPhVJfJXiYmA": {
   "cat": {
    "fit": "좋음",
@@ -11211,6 +14135,19 @@
    "고양이 대기실",
    "합리적 비용"
   ]
+ },
+ "ChIJk8Xhp8WdfDURBuQdZ-0DupQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e170f92ee8bc3986",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJk8Xhp8WdfDURNh7kH5r3eN4": {
   "cat": {
@@ -11290,6 +14227,19 @@
    "귀청소 잘함"
   ]
  },
+ "ChIJkTz3dbGhfDURfEn-nVXi-0k": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "90666d79c35fda3c",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJkUi3b4OlfDURXoWzF3_2LE8": {
   "cat": {
    "fit": "보통",
@@ -11338,6 +14288,32 @@
   "tags": [
    "친절"
   ]
+ },
+ "ChIJkb1j7QeffDURMtgtCg2HT_U": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9fc350175749802e",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJkbCc0gmkfDURRWpuPBhV45Q": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "781c6f3ae3f8d840",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJkbJU5BydfDURsZXrjy6emN0": {
   "cat": {
@@ -11388,6 +14364,19 @@
    "설명 상세",
    "예약제"
   ]
+ },
+ "ChIJkwcbaaq7fDURXNp4WSACCwA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7551ded15c6d9498",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJkx3AtVOcfDURaWy9Zk4VpN8": {
   "cat": {
@@ -11466,6 +14455,34 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJlT8bntGdfDUR8JFUbueVI9Y": {
+  "cat": {
+   "fit": "보통",
+   "reason": "동물 종 언급 없는 친절 후기 1건"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "동물 종 언급 없는 친절 후기 1건"
+  },
+  "fp": "1d0ab0634416f33e",
+  "summary": "수의사가 친절하다는 후기가 있는 동물병원.",
+  "tags": [
+   "친절"
+  ]
+ },
+ "ChIJlVjo3eGjfDURugK9QRGnMrs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "fd42d09297ce127b",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJlVooQdKxfDURpTpDubbtFYY": {
   "cat": {
    "fit": "보통",
@@ -11500,6 +14517,19 @@
    "대기 김"
   ]
  },
+ "ChIJlb5DhWyffDURo9FHlM7h2XI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "979a6fe95f0205b0",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJlbYwXHu8fDURNFQ9BP8B_l8": {
   "cat": {
    "fit": "보통",
@@ -11532,6 +14562,19 @@
    "설명 꼼꼼"
   ]
  },
+ "ChIJld-Zj3GlfDUR1Gx7Wl2nmjw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d0316b6d02efece1",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJlfE7-YilfDURpNNPzOWvCts": {
   "cat": {
    "fit": "전문",
@@ -11548,6 +14591,19 @@
    "설명 꼼꼼",
    "대기실 분리"
   ]
+ },
+ "ChIJm2kQPv66fDURwAk2S4sBqEI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "5406772c5c2f4afc",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJm4JZ6YW8fDUR_3yoXipeKaU": {
   "cat": {
@@ -11629,6 +14685,19 @@
    "설명 잘함"
   ]
  },
+ "ChIJmRB4OvilfDUR9yJP9DMbsg8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "92fa1a89c20aa066",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJmSlfRSOffDURLJABqw-G0EU": {
   "cat": {
    "fit": "보통",
@@ -11652,6 +14721,19 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "c94c912d7ce89b5d",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJmZdzhbOhfDUR6OzXPahvhQQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "aba37c5657b5f9ce",
   "summary": "후기 없음",
   "tags": []
  },
@@ -11703,6 +14785,32 @@
    "호텔 가능"
   ]
  },
+ "ChIJmzDxwbKlfDURJlRGbxQyEHY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "cca2784cf9152012",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJmzekBeKvfDUR9Dpt_FNCf3Q": {
+  "cat": {
+   "fit": "전문",
+   "reason": "고양이 전문 병원으로 이름에 명시됨"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "고양이 전문 병원이라 강아지 진료 제외"
+  },
+  "fp": "e56f26681f194191",
+  "summary": "고양이 전문 동물영상진단센터로 보이나 후기 없음",
+  "tags": []
+ },
  "ChIJn-6QMPOYfDURQFQlRb5bb_4": {
   "cat": {
    "fit": "주의",
@@ -11718,6 +14826,19 @@
    "친절",
    "아기자기한 규모"
   ]
+ },
+ "ChIJn-YxoJChfDURZCokRyQk4LU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "1d011cb4d28b7258",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJn2fWogmwfDURaDgvY2souLs": {
   "cat": {
@@ -11902,6 +15023,19 @@
    "진료비 높음"
   ]
  },
+ "ChIJnb4UsXGkfDURawG8BLkLYAM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "6ef9eb9267e81c54",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJnxz6YQBhezURqS5LO0YXwlA": {
   "cat": {
    "fit": "보통",
@@ -11928,6 +15062,23 @@
   "summary": "친절하다는 짧은 후기 1건만 있는 병원.",
   "tags": [
    "친절"
+  ]
+ },
+ "ChIJo72n2BGjfDURjZpZAT1SSGc": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 진료를 잘 봐줬다는 후기가 있음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "원장님 친절하고 과잉 진찰 없다는 후기가 있음"
+  },
+  "fp": "583a203e25fb3e05",
+  "summary": "고양이 진료 후기가 좋고 과잉 진찰 없이 본업에 충실하다는 평이 있는 병원이다.",
+  "tags": [
+   "친절",
+   "과잉진료 없음",
+   "가격 협의 언급"
   ]
  },
  "ChIJo7nV50i7fDUR2APTCHFoLZM": {
@@ -11979,6 +15130,23 @@
    "설명 상세"
   ]
  },
+ "ChIJo9Et9q2lfDURwEOh0hZoXPo": {
+  "cat": {
+   "fit": "주의",
+   "reason": "토하는 고양이 오진·악화 후기가 있음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "후기에서 강아지 진료 언급 없이 불만 후기 다수"
+  },
+  "fp": "dc4844de8c7183c2",
+  "summary": "친절하고 치료내역을 자세히 알려주나, 진료 실력과 안전에 대한 불만 후기가 많다.",
+  "tags": [
+   "친절",
+   "치료내역 설명",
+   "뉴스 언급"
+  ]
+ },
  "ChIJoSdqC3FiezUROY7ePIoGwwc": {
   "cat": {
    "fit": "좋음",
@@ -11996,6 +15164,32 @@
    "정기 검진"
   ]
  },
+ "ChIJoUDuQ1ijfDURNABIGUvr2l0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9804c033c8818c27",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJoV_CnLShfDURG5giA2vqyWo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "0e25dde317a571ae",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJoXxtyxicfDURIhhtrUEaVxg": {
   "cat": {
    "fit": "좋음",
@@ -12011,6 +15205,22 @@
    "외국어 가능",
    "가격 합리적",
    "설명 친절"
+  ]
+ },
+ "ChIJoYh5f4affDURlfGaMgv_Zlo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "반려동물 종 구분 없는 후기만 있음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "반려동물 종 구분 없는 후기만 있음"
+  },
+  "fp": "26cc06d48bce8a34",
+  "summary": "친절하고 진료를 잘한다는 단골 후기가 있는 동물병원이다.",
+  "tags": [
+   "친절",
+   "단골 많음"
   ]
  },
  "ChIJobYhM3uffDURCwbsidAsvX0": {
@@ -12078,6 +15288,19 @@
   "tags": [
    "주사 실력"
   ]
+ },
+ "ChIJoyI2yHGffDURlqEv0nCbgGk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7615ee4dfcebc08c",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJozhRzsdhezUR-caYKvFg1RA": {
   "cat": {
@@ -12161,6 +15384,32 @@
    "가격 부담"
   ]
  },
+ "ChIJp6NGqQacfDURzXBB6wIBU50": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "dec01dc9e1a4be41",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJp6qGLWKifDURFXB8lsWGZcE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d259180d5ac12e9d",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJp7KstEKjfDURF6MCezchdh8": {
   "cat": {
    "fit": "보통",
@@ -12177,6 +15426,36 @@
    "가격 부담",
    "친절"
   ]
+ },
+ "ChIJpQ8Qx_KefDURjhm0RUNdBzg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "노견 유선종양 수술 검사·설명 부족 불만 후기"
+  },
+  "fp": "46ed475b04596a4b",
+  "summary": "친절하다는 후기도 있지만 노견 수술 후 검사와 사후 관리 불만이 큰 병원.",
+  "tags": [
+   "친절",
+   "수술 전 검사 불만",
+   "사후 설명 부족"
+  ]
+ },
+ "ChIJpQ8Qx_KefDURoNRUuCcxDBo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e7c507ab7ba6f839",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJpUq84nSffDURXev2Br9RFNI": {
   "cat": {
@@ -12220,6 +15499,22 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJpaj1lXGjfDURtJ3GOGKwCW0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "진료를 잘 본다는 장기 보호자 후기가 있음"
+  },
+  "fp": "28bdbcf34911d21a",
+  "summary": "진료를 잘 본다는 평이 있어 이사 후에도 다니는 보호자가 있는 병원이다.",
+  "tags": [
+   "실력 좋음",
+   "장기 이용"
+  ]
+ },
  "ChIJpbkHWEacfDURheSoJmmZKrM": {
   "cat": {
    "fit": "보통",
@@ -12252,6 +15547,19 @@
    "예약제"
   ]
  },
+ "ChIJpx_h1OmjfDUR6ALwZgZ3eKg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4203d3cc7191ec57",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJq0icz-2dfDURYoRgU4gf80o": {
   "cat": {
    "fit": "보통",
@@ -12266,19 +15574,6 @@
   "tags": [
    "불친절"
   ]
- },
- "ChIJq3lX_sa8fDURoQOdM74fGWk": {
-  "cat": {
-   "fit": "보통",
-   "reason": "후기 없음"
-  },
-  "dog": {
-   "fit": "보통",
-   "reason": "후기 없음"
-  },
-  "fp": "ca2f6080a413fd4b",
-  "summary": "후기 없음",
-  "tags": []
  },
  "ChIJq3sMprajfDURr0O_7jYaCUI": {
   "cat": {
@@ -12415,6 +15710,19 @@
    "간호사 교체 잦음"
   ]
  },
+ "ChIJq6qqquuffDUROJf1BWP8UlQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f21c85aa72969e94",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJq6qqqvm6fDURaEOk-2dErEs": {
   "cat": {
    "fit": "보통",
@@ -12526,6 +15834,19 @@
    "반복 진료 시 대충 언급"
   ]
  },
+ "ChIJqWcXOseefDURXYAKOaaftUU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d91619504b023061",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJqZwytXi5fDURlJdkaloR67U": {
   "cat": {
    "fit": "좋음",
@@ -12636,6 +15957,49 @@
    "비용 저렴"
   ]
  },
+ "ChIJqxwdktyYfDURDaUv4BHii1o": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "강아지 골절 관련 1점 후기, 불만 취지"
+  },
+  "fp": "6cbfdb594335c9da",
+  "summary": "강아지 골절 관련 1점 후기 1건만 확인되는 병원.",
+  "tags": []
+ },
+ "ChIJr2PfoqCmfDUR1KABeGk-rnE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7aeb18c2e5b7aabc",
+  "summary": "1점 후기 하나뿐이며 내용이 구체적이지 않음",
+  "tags": []
+ },
+ "ChIJr2UDFLOdfDURF-1XkmirB5A": {
+  "cat": {
+   "fit": "보통",
+   "reason": "종 구분 없이 과잉진료 불만 후기 있음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "종 구분 없이 과잉진료 불만 후기 있음"
+  },
+  "fp": "e3b0787341bba6ea",
+  "summary": "친절하다는 평과 함께 과잉 검사와 병원비 불만이 있는 동물병원.",
+  "tags": [
+   "친절",
+   "가격 부담",
+   "주차 불편"
+  ]
+ },
  "ChIJr3TOQHO5fDURqKViCELJhnk": {
   "cat": {
    "fit": "보통",
@@ -12648,6 +16012,48 @@
   "fp": "f4d9242e156036eb",
   "summary": "후기 없음",
   "tags": []
+ },
+ "ChIJr8Rdc3aifDURBCCIvO3kVjk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f7292e16d888ec37",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJr8zWJomffDURGjf-k5voJqk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7a695e80754bfee9",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJrSFVDGShfDURxmmyhPj6B5o": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "미용 후기만 있고 진료 언급 없음"
+  },
+  "fp": "f3888b61606d1f6c",
+  "summary": "미용을 깔끔하고 섬세하게 해준다는 후기가 있으며 진료 정보는 없다.",
+  "tags": [
+   "위생 관리",
+   "섬세한 미용"
+  ]
  },
  "ChIJrSdRbV6lfDURgVMTIOjdBpM": {
   "cat": {
@@ -12881,6 +16287,21 @@
    "주차 불편"
   ]
  },
+ "ChIJs5tkqMWdfDUR7vjwnmNWlJ8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "수술 후 완치된 반려견 후기가 있음"
+  },
+  "fp": "cba5b56a89f3820d",
+  "summary": "친절하다는 평가를 받은 신정동 동물병원으로 수술 후 완치 후기가 있음.",
+  "tags": [
+   "친절"
+  ]
+ },
  "ChIJsQNKbXiifDURnetZYjWRnDI": {
   "cat": {
    "fit": "보통",
@@ -12915,6 +16336,19 @@
    "청결",
    "검사기기 부족 지적"
   ]
+ },
+ "ChIJsTvq1YSefDURi-gO8yivLMw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d259180d5ac12e9d",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJsUpfrsnvi4wR_fMcXBGz8QE": {
   "cat": {
@@ -12979,6 +16413,19 @@
    "정확한 진단"
   ]
  },
+ "ChIJsZEiFMSkfDURfIsg9UJw1hs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "477eb4e89afc7164",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJs_Atwe-8fDURqkRRnbyNysk": {
   "cat": {
    "fit": "보통",
@@ -13037,6 +16484,19 @@
    "대기 김",
    "느린 진료"
   ]
+ },
+ "ChIJsx-iXPmjfDUR229dcNOxAyI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "bbe552b95cf33555",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJszFdbKKkfDUR4-KdIKIL5j4": {
   "cat": {
@@ -13127,6 +16587,19 @@
    "병원비 부담"
   ]
  },
+ "ChIJtRdcgXWifDURZ9RtY80JJsk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "37aba3d151f1cc49",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJtY7eIXKffDURhYpsgy0jyno": {
   "cat": {
    "fit": "보통",
@@ -13139,6 +16612,23 @@
   "fp": "641771f9a0937e39",
   "summary": "후기 없음",
   "tags": []
+ },
+ "ChIJtYf4nZylfDURvlNWEAu1L44": {
+  "cat": {
+   "fit": "보통",
+   "reason": "고양이 관련 후기 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 보호자 후기가 다수이며 대체로 칭찬"
+  },
+  "fp": "84aa355c12d50abb",
+  "summary": "친절하고 설명을 꼼꼼히 해주며 과잉진료를 하지 않는다는 강아지 보호자 후기가 많다.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "과잉진료 없음"
+  ]
  },
  "ChIJtZCZpzq6fDURryr_MHCwZqg": {
   "cat": {
@@ -13261,6 +16751,19 @@
    "친절"
   ]
  },
+ "ChIJu3fvQT-cfDURMmXjw82G0fM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "756cd489d867407a",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJu8pXoUy7fDURj6pHryKM8dc": {
   "cat": {
    "fit": "보통",
@@ -13329,6 +16832,19 @@
    "reason": "후기 없음"
   },
   "fp": "03b1bf5c40eeb9b4",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJuWkqItGlfDURmteqDWHBJBc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d2e9da74f553f5df",
   "summary": "후기 없음",
   "tags": []
  },
@@ -13422,6 +16938,19 @@
   "tags": [
    "무료 치료"
   ]
+ },
+ "ChIJv1zc4OehfDURb_qUN-MYZ-U": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "482ee92b2b2eadb8",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJv632wfOlfDURPYUjoEIafF8": {
   "cat": {
@@ -13549,6 +17078,19 @@
    "이용료 납득"
   ]
  },
+ "ChIJvYoKmDuYfDURDAS4Kwf-YJE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "51be260e99fa65b5",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJvZwN2TeYfDUR61YQo4q-dmg": {
   "cat": {
    "fit": "좋음",
@@ -13565,6 +17107,19 @@
    "예약 위주",
    "오후 대기 김"
   ]
+ },
+ "ChIJv_jR-UyefDURMbLaLCyd15s": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7f07c45a4c4750b5",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJvbe1FhGZfDURJyFO6Na9Jn0": {
   "cat": {
@@ -13618,6 +17173,19 @@
    "병원 깨끗"
   ]
  },
+ "ChIJw0XZrSOkfDURo-IUjT82kuM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 동물 정보 없음"
+  },
+  "fp": "c74909f6952d7e23",
+  "summary": "짧은 5점 후기만 있어 병원 특징을 파악하기 어렵다.",
+  "tags": []
+ },
  "ChIJw1l9_tZhezURDKbPgKa6n54": {
   "cat": {
    "fit": "보통",
@@ -13631,6 +17199,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJw36g6U6hfDUR5kOwAgdgFus": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "95d645ed4d08bfae",
+  "summary": "24시 운영 이름의 병원으로 후기상 폐업 흔적이 있음, 커피숍으로 바뀌었다는 후기 1건.",
+  "tags": []
+ },
  "ChIJw4L_4BukfDURykjKeXmZ2qo": {
   "cat": {
    "fit": "보통",
@@ -13641,6 +17222,19 @@
    "reason": "후기 없음"
   },
   "fp": "c0ce1ecfa3e8e806",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJw6_NTkqYfDURJL0cI396Gzw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9bb12af219aa5484",
   "summary": "후기 없음",
   "tags": []
  },
@@ -13674,6 +17268,32 @@
    "예약제 아님"
   ]
  },
+ "ChIJwW4rbwGwfDURZ5L8IcB47I4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "2f7cebc9fdd3d4fe",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJwWMzuQK7fDURNe_qy4MNqx8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "c851fc70e328bf42",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJwWTtPzWifDURyewqMmXDeTI": {
   "cat": {
    "fit": "좋음",
@@ -13690,6 +17310,19 @@
    "꼼꼼한 진료",
    "주차장 없음"
   ]
+ },
+ "ChIJwZo9r-ehfDURcWfi-JnEh_A": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "bdbead7f8d90cad1",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJw_Szt0aefDUR_aScAVY1k28": {
   "cat": {
@@ -13895,6 +17528,21 @@
    "예방접종"
   ]
  },
+ "ChIJx9Ka15WYfDURj8oi4jBazl0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "응급 진료비 청구 불만, 기록 미작성 언급"
+  },
+  "fp": "f3c098f5c80c7f7c",
+  "summary": "응급 진료비 불만 후기 1건이 있는 병원.",
+  "tags": [
+   "가격 부담"
+  ]
+ },
  "ChIJxQty8LS8fDURPbGdxx33eMo": {
   "cat": {
    "fit": "보통",
@@ -13963,6 +17611,75 @@
    "가격 합리적"
   ]
  },
+ "ChIJxadI6T-ffDURrkvbcjJ_Vtk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "c3727ee2e97fe383",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJxaoI9micfDURm0hRuPQ8Mm0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4ed66598d6c199ee",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJxcD8IW2kfDURCzfh23su9tw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "파보 완치 후기와 실력 좋다는 칭찬"
+  },
+  "fp": "b4d9b395ed84f978",
+  "summary": "원장 친절과 실력 칭찬이 있으나 익명의 부정적 후기도 함께 있음",
+  "tags": [
+   "친절",
+   "과잉진료 없음",
+   "대기 김"
+  ]
+ },
+ "ChIJxcIKavmjfDURdgTDdo3qrok": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "870c312ec85eefe0",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJxdBBy32hfDURIta0ml82L40": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "8cd9173ef1d016a4",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJxdJubAhiezURVG03tltb_QU": {
   "cat": {
    "fit": "보통",
@@ -13988,6 +17705,22 @@
   "fp": "4b6fb6ab8163b3ef",
   "summary": "후기 없음",
   "tags": []
+ },
+ "ChIJxeqvbsimfDURLll7mWz3vA0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "고양이 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "반려견 예방접종·중성화·미용 칭찬 후기 있음"
+  },
+  "fp": "22e1de89905dd79e",
+  "summary": "원장님이 친절하고 동물을 사랑한다는 후기가 많으며 반려견 진료와 미용이 좋다는 병원.",
+  "tags": [
+   "친절",
+   "미용 잘함"
+  ]
  },
  "ChIJxf14_lSYfDURz1NxiOlcLOQ": {
   "cat": {
@@ -14176,6 +17909,47 @@
    "친절"
   ]
  },
+ "ChIJyZrJ00ScfDURLXNKEzBYCRQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "dec01dc9e1a4be41",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJy_nWD46ffDURAwpCASsrg2k": {
+  "cat": {
+   "fit": "보통",
+   "reason": "고양이 관련 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "강아지 진료 관련 구체적 언급 없음"
+  },
+  "fp": "2fde1fbf23f616d8",
+  "summary": "사료 판매와 저렴한 가격이 언급된 동물병원이며 진료 평가 근거는 적다.",
+  "tags": [
+   "저렴한 사료 판매"
+  ]
+ },
+ "ChIJyafEQQClfDUR7jF2hkoJpV4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "3d84809ca3f5c48e",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJyeWPF3SvfDURxBoVFv-AVDU": {
   "cat": {
    "fit": "보통",
@@ -14255,6 +18029,19 @@
    "설명 꼼꼼"
   ]
  },
+ "ChIJz2Lt7yCYfDUR_FYVhZ05aGE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f8dcded6d10a343f",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJz30jXuyjfDUR4hkUnSqxkcw": {
   "cat": {
    "fit": "보통",
@@ -14298,6 +18085,19 @@
   "summary": "후기 없음",
   "tags": []
  },
+ "ChIJz9iblg6ffDURSUHgCX5Pt0I": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7a2256cf014be6d0",
+  "summary": "후기 없음",
+  "tags": []
+ },
  "ChIJz9mir02cfDUR2d1YGzXBR8s": {
   "cat": {
    "fit": "좋음",
@@ -14314,6 +18114,19 @@
    "365일 진료",
    "대기 김"
   ]
+ },
+ "ChIJzQMbU7qlfDURkHxwS4pqpvQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "59362d77bc77aac7",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJzSXh20a7fDURgiAkkLcRz0Q": {
   "cat": {
@@ -14364,6 +18177,19 @@
    "친절",
    "깔끔한 시설"
   ]
+ },
+ "ChIJzW1vsju7fDUR84HPP5m6i_Q": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "322310c43d2642f6",
+  "summary": "후기 없음",
+  "tags": []
  },
  "ChIJzXcR2RqkfDUR4FwmJREEnUM": {
   "cat": {
@@ -14484,6 +18310,19 @@
    "reason": "후기 없음"
   },
   "fp": "ab9b67f835784257",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJzwtTY3ikfDURQs1T-pHrWJY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "1d9c29b6ddd11c78",
   "summary": "후기 없음",
   "tags": []
  },
