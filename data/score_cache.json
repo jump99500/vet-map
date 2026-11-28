@@ -336,19 +336,6 @@
    "설명 꼼꼼"
   ]
  },
- "ChIJBVx7WgOifDURDbKBLIb39VM": {
-  "cat": {
-   "fit": "보통",
-   "reason": "후기에 언급 없음"
-  },
-  "dog": {
-   "fit": "보통",
-   "reason": "후기에 언급 없음"
-  },
-  "fp": "a11917fc214e70ce",
-  "summary": "후기 없음",
-  "tags": []
- },
  "ChIJBVx7WgOifDURpcuiktKizq4": {
   "cat": {
    "fit": "보통",
@@ -554,19 +541,6 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "77ec815f63bf9ef0",
-  "summary": "후기 없음",
-  "tags": []
- },
- "ChIJM9Wvd1ijfDURS_5QNYG1z2g": {
-  "cat": {
-   "fit": "보통",
-   "reason": "후기에 언급 없음"
-  },
-  "dog": {
-   "fit": "보통",
-   "reason": "후기에 언급 없음"
-  },
-  "fp": "a77b7fa76882e1d5",
   "summary": "후기 없음",
   "tags": []
  },
@@ -834,19 +808,6 @@
    "reason": "후기에 언급 없음"
   },
   "fp": "bacac9cb7de84b07",
-  "summary": "후기 없음",
-  "tags": []
- },
- "ChIJafUsJbCjfDURIIyvmmYToCw": {
-  "cat": {
-   "fit": "전문",
-   "reason": "이름상 고양이 전문 병원으로 보임"
-  },
-  "dog": {
-   "fit": "주의",
-   "reason": "고양이 전문으로 보여 강아지 진료 근거 없음"
-  },
-  "fp": "1e12bfdbf3ae8731",
   "summary": "후기 없음",
   "tags": []
  },

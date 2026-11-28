@@ -12,6 +12,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -93,8 +94,17 @@ def cells():
             yield (la0 + i * dla, lo0 + j * dlo), (la0 + (i + 1) * dla, lo0 + (j + 1) * dlo)
 
 
+VET_WORDS = re.compile(r"병원|의료|메디컬|클리닉|센터|hospital|vet|clinic|animal", re.I)
+EXCLUDE = {"(주)쿨캣츠클럽", "더펫컴퍼니용산점", "장수멍멍"}  # 병원이 아닌 곳 (사용자 요청으로 뺌)
+
+
 def is_vet(p: dict) -> bool:
     name = p.get("displayName", {}).get("text", "")
+    if name in EXCLUDE:
+        return False
+    # 이름에 병원 같은 말이 없고 후기도 없으면 펫숍·회사일 가능성이 커서 뺀다
+    if not VET_WORDS.search(name) and not p.get("userRatingCount"):
+        return False
     return p.get("primaryType") == "veterinary_care" or "veterinary_care" in p.get("types", []) or "동물" in name
 
 

@@ -34,6 +34,15 @@ class ScoreTest(unittest.TestCase):
         self.assertEqual(out[0]["cat"]["fit"], "전문")
         self.assertEqual(out[0]["tags"], ["친절"])
 
+    def test_not_vet_filtered(self):
+        shop = {"displayName": {"text": "장수멍멍"}, "primaryType": "veterinary_care", "userRatingCount": 0}
+        vet = {"displayName": {"text": "가나동물병원"}, "primaryType": "veterinary_care", "userRatingCount": 0}
+        named_with_reviews = {"displayName": {"text": "FLYING PET"}, "types": ["veterinary_care"], "userRatingCount": 53}
+        self.assertFalse(collect.is_vet(shop))
+        self.assertTrue(collect.is_vet(vet))
+        self.assertTrue(collect.is_vet(named_with_reviews))
+        self.assertFalse(collect.is_vet({"displayName": {"text": "(주)쿨캣츠클럽"}, "primaryType": "veterinary_care", "userRatingCount": 5}))
+
 
 if __name__ == "__main__":
     unittest.main()

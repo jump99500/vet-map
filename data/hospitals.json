@@ -329,31 +329,6 @@
    }
   },
   {
-   "id": "ChIJafUsJbCjfDURIIyvmmYToCw",
-   "name": "(주)쿨캣츠클럽",
-   "address": "서울특별시 용산구 한남동 713-2번지 1층",
-   "lat": 37.5372352,
-   "lng": 127.0059508,
-   "rating": null,
-   "reviews": 0,
-   "phone": "",
-   "google": "https://maps.google.com/?cid=3215591465345322016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "후기 없음",
-   "dog": {
-    "score": 37,
-    "fit": "주의",
-    "reason": "고양이 전문으로 보여 강아지 진료 근거 없음"
-   },
-   "cat": {
-    "score": 67,
-    "fit": "전문",
-    "reason": "이름상 고양이 전문 병원으로 보임"
-   }
-  },
-  {
    "id": "ChIJ1bnFUQCjfDURzh83zuoCdjk",
    "name": "클레어동물병원(CLAIRE animal clinic)",
    "address": "서울특별시 서초구 잠원로8길 25 212호 신반포스퀘어",
@@ -2040,31 +2015,6 @@
    }
   },
   {
-   "id": "ChIJBVx7WgOifDURDbKBLIb39VM",
-   "name": "더펫컴퍼니용산점",
-   "address": "서울특별시 용산구 한강로3가 40-999",
-   "lat": 37.5288539,
-   "lng": 126.96404469999999,
-   "rating": null,
-   "reviews": 0,
-   "phone": "02-2012-1256",
-   "google": "https://maps.google.com/?cid=6050013830086504973&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "후기 없음",
-   "dog": {
-    "score": 47,
-    "fit": "보통",
-    "reason": "후기에 언급 없음"
-   },
-   "cat": {
-    "score": 47,
-    "fit": "보통",
-    "reason": "후기에 언급 없음"
-   }
-  },
-  {
    "id": "ChIJF07glg6ifDUREU0rlvTj7eE",
    "name": "펫동물병원",
    "address": "서울특별시 효창동 79-1번지 1층 용산구 서울특별시 KR",
@@ -2074,31 +2024,6 @@
    "reviews": 0,
    "phone": "02-3275-0079",
    "google": "https://maps.google.com/?cid=16279918867645156625&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "후기 없음",
-   "dog": {
-    "score": 47,
-    "fit": "보통",
-    "reason": "후기에 언급 없음"
-   },
-   "cat": {
-    "score": 47,
-    "fit": "보통",
-    "reason": "후기에 언급 없음"
-   }
-  },
-  {
-   "id": "ChIJM9Wvd1ijfDURS_5QNYG1z2g",
-   "name": "장수멍멍",
-   "address": "서울특별시 용산구 서빙고로 17",
-   "lat": 37.5266412,
-   "lng": 126.96662579999999,
-   "rating": null,
-   "reviews": 0,
-   "phone": "010-5701-8947",
-   "google": "https://maps.google.com/?cid=7552454666673520203&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "",
    "hours": [],
    "tags": [],
