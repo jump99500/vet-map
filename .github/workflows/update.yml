@@ -34,4 +34,5 @@ jobs:
           git add data
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
           git commit -m "병원 데이터 갱신"
+          git pull --rebase
           git push
