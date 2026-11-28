@@ -146,8 +146,11 @@ def review_texts(p: dict) -> list[str]:
     return out
 
 
+SCHEMA_VERSION = "2"  # 분석 항목이 바뀌면 올림 → 다음 갱신 때 전부 다시 분석 (2: 펫샵 연계 판단 추가)
+
+
 def fingerprint(p: dict) -> str:
-    src = p.get("displayName", {}).get("text", "") + "\n".join(review_texts(p))
+    src = SCHEMA_VERSION + p.get("displayName", {}).get("text", "") + "\n".join(review_texts(p))
     return hashlib.sha256(src.encode("utf-8")).hexdigest()[:16]
 
 
@@ -164,8 +167,9 @@ SCORE_SCHEMA = {
                     "cat": {"$ref": "#/$defs/fit"},
                     "tags": {"type": "array", "items": {"type": "string"}},
                     "summary": {"type": "string"},
+                    "petshop": {"type": "boolean"},
                 },
-                "required": ["id", "dog", "cat", "tags", "summary"],
+                "required": ["id", "dog", "cat", "tags", "summary", "petshop"],
                 "additionalProperties": False,
             },
         }
@@ -195,7 +199,8 @@ fit 기준:
 - 주의: 그 동물 진료에 대한 불만(오진, 거친 처치, 과잉진료 등)이 눈에 띔. 고양이 전문 병원이 강아지를 안 보면 강아지는 주의.
 
 reason: 한국어 한 문장, 25자 안팎. 근거가 없으면 "후기에 언급 없음".
-tags: 후기에서 확인되는 특징만 0~3개, 짧게 (예: 친절, 설명 꼼꼼, 야간 진료, 대형 장비, 가격 부담, 대기 김).
+tags: 후기에서 확인되는 특징만 0~3개, 짧게 (예: 친절, 설명 꼼꼼, 과잉진료 없음, 건강검진, 응급 대응, 입원 관리, 대형 장비, 가격 부담, 대기 김).
+petshop: 펫샵·분양샵을 같이 하거나 연계된 병원이면 true (이름·구글 분류·후기에 분양, 강아지·고양이 판매, 분양 후 접종 연계가 보이면). 유기동물 입양 주선이나 사료·용품 판매만 하는 건 false.
 summary: 병원을 한 문장(40자 안팎)으로. 후기가 없으면 "후기 없음".
 id는 입력 그대로 돌려줘.
 """
@@ -207,7 +212,7 @@ def score_with_claude(batch: list[dict]) -> dict[str, dict]:
     client = anthropic.Anthropic()
     lines = []
     for p in batch:
-        lines.append(f"### id: {p['id']}\n이름: {p['displayName']['text']}\n주소: {p.get('formattedAddress', '')}")
+        lines.append(f"### id: {p['id']}\n이름: {p['displayName']['text']}\n주소: {p.get('formattedAddress', '')}\n구글 분류: {', '.join(p.get('types', []))}")
         lines += review_texts(p) or ["(후기 없음)"]
     resp = client.messages.create(
         model=MODEL,
@@ -278,11 +283,13 @@ def build(places: list[dict], cache: dict, use_claude: bool) -> list[dict]:
                 got = {}
             for p in chunk:
                 if p["id"] in got:
-                    cache[p["id"]] = {"fp": fingerprint(p), **{k: got[p["id"]][k] for k in ("dog", "cat", "tags", "summary")}}
+                    cache[p["id"]] = {"fp": fingerprint(p), **{k: got[p["id"]][k] for k in ("dog", "cat", "tags", "summary", "petshop")}}
 
     out = []
     for p in places:
         c = cache.get(p["id"], {})
+        if c.get("petshop"):  # 펫샵 연계 병원은 아예 뺌 (사용자 결정)
+            continue
         rating, count = p.get("rating"), p.get("userRatingCount", 0)
         item = {
             "id": p["id"],
@@ -373,6 +380,25 @@ def apply_badges(hospitals: list[dict]) -> None:
     print(f"ISFM 표시: {sum(1 for h in hospitals if h['isfm'] in ISFM_BONUS)}곳 인증, {sum(1 for h in hospitals if h['isfm'] == 'claim')}곳 표방", file=sys.stderr)
 
 
+# 펫샵 연계 병원 빼기 (사용자 결정, 2026-11-29). Claude 판단(petshop)에 더해 이름·요약에 드러난 곳도 코드로 뺀다.
+PETSHOP = re.compile(r"펫샵|펫숍|애견샵|애견숍|분양샵|pet\s*shop|petshop|분양", re.I)
+NOT_PETSHOP = re.compile(r"유기|입양|구조")
+
+
+def is_petshop(h: dict) -> bool:
+    if PETSHOP.search(h["name"]):
+        return True
+    s = h.get("summary", "")
+    return bool(PETSHOP.search(s)) and not NOT_PETSHOP.search(s)
+
+
+def drop_petshops(hospitals: list[dict]) -> list[dict]:
+    gone = [h["name"] for h in hospitals if is_petshop(h)]
+    if gone:
+        print(f"펫샵 연계로 뺌: {', '.join(gone)}", file=sys.stderr)
+    return [h for h in hospitals if not is_petshop(h)]
+
+
 def count_only(key: str) -> None:
     """요금이 안 드는 ID만 검색으로 요청 수·병원 수를 미리 세 본다: python collect.py --count"""
     budget, ids = Budget(MAX_REQUESTS), set()
@@ -392,6 +418,7 @@ def main() -> int:
         return 0
     if "--badges" in sys.argv:  # 구글 조회 없이 기존 데이터에 고양이 친화 표시만 다시 붙임
         d = json.loads(OUT.read_text(encoding="utf-8"))
+        d["hospitals"] = drop_petshops(d["hospitals"])
         apply_badges(d["hospitals"])
         OUT.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         return 0
@@ -406,6 +433,7 @@ def main() -> int:
         print("병원을 하나도 못 찾았습니다 (기존 데이터 유지)", file=sys.stderr)
         return 1
     hospitals = build(places, cache, use_claude)
+    hospitals = drop_petshops(hospitals)
     apply_badges(hospitals)
     live = {p["id"] for p in places}
     cache = {k: v for k, v in cache.items() if k in live}

@@ -61,6 +61,12 @@ class ScoreTest(unittest.TestCase):
         self.assertEqual(collect.isfm_from_text("고양이 친화 병원을 지향합니다"), "claim")
         self.assertEqual(collect.isfm_from_text("강아지 미용"), "")
 
+    def test_petshop(self):
+        self.assertTrue(collect.is_petshop({"name": "연동물병원펫샵", "summary": ""}))
+        self.assertTrue(collect.is_petshop({"name": "도그마루", "summary": "분양샵과 진료를 함께 운영"}))
+        self.assertFalse(collect.is_petshop({"name": "둔촌동물병원", "summary": "유기동물 분양과 길고양이 보호"}))
+        self.assertFalse(collect.is_petshop({"name": "한사랑동물병원", "summary": "고양이 진료 칭찬"}))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -6713,90 +6713,6 @@
    "isfm": ""
   },
   {
-   "id": "ChIJ1QZ-3RSlfDURzEL8yd-JHCs",
-   "name": "도그마루 메디컬 센터",
-   "address": "서울특별시 송파구 백제고분로 127 6 층",
-   "lat": 37.5064699,
-   "lng": 127.08142180000002,
-   "rating": 4.7,
-   "reviews": 24,
-   "phone": "1877-8536",
-   "google": "https://maps.google.com/?cid=3106509437238264524&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [
-    "월요일: 오전 10:00 ~ 오후 8:00",
-    "화요일: 오전 10:00 ~ 오후 8:00",
-    "수요일: 오전 10:00 ~ 오후 8:00",
-    "목요일: 오전 10:00 ~ 오후 8:00",
-    "금요일: 오전 10:00 ~ 오후 8:00",
-    "토요일: 오전 10:00 ~ 오후 8:00",
-    "일요일: 오전 10:00 ~ 오후 8:00"
-   ],
-   "periods": [
-    [
-     0,
-     600,
-     0,
-     1200
-    ],
-    [
-     1,
-     600,
-     1,
-     1200
-    ],
-    [
-     2,
-     600,
-     2,
-     1200
-    ],
-    [
-     3,
-     600,
-     3,
-     1200
-    ],
-    [
-     4,
-     600,
-     4,
-     1200
-    ],
-    [
-     5,
-     600,
-     5,
-     1200
-    ],
-    [
-     6,
-     600,
-     6,
-     1200
-    ]
-   ],
-   "gu": "송파구",
-   "tags": [
-    "일요일 진료",
-    "친절",
-    "넓은 시설",
-    "설명 꼼꼼"
-   ],
-   "summary": "분양샵과 진료를 함께 운영하며 넓은 시설과 친절한 설명으로 평가받는 곳",
-   "dog": {
-    "score": 71,
-    "fit": "좋음",
-    "reason": "강아지 보호자 후기 다수, 진료 정성껏 칭찬"
-   },
-   "cat": {
-    "score": 61,
-    "fit": "보통",
-    "reason": "진료 후기에 고양이 언급 없음"
-   },
-   "isfm": ""
-  },
-  {
    "id": "ChIJVR9upSycfDURUIP5IYVhj_4",
    "name": "신정동물병원",
    "address": "대한민국 서울특별시",
@@ -39732,34 +39648,6 @@
    "isfm": ""
   },
   {
-   "id": "ChIJxadI6T-ffDURrkvbcjJ_Vtk",
-   "name": "러브펫동물병원&멀티펫샵",
-   "address": "서울특별시 영등포구 영중로 15 타임스퀘어 B104 러브펫동물병원",
-   "lat": 37.5161259,
-   "lng": 126.90279369999998,
-   "rating": null,
-   "reviews": 0,
-   "phone": "010-3699-7924",
-   "google": "https://maps.google.com/?cid=15660844608879545262&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "https://blog.naver.com/dr_animal",
-   "hours": [],
-   "periods": [],
-   "gu": "영등포구",
-   "tags": [],
-   "summary": "후기 없음",
-   "dog": {
-    "score": 47,
-    "fit": "보통",
-    "reason": "후기에 언급 없음"
-   },
-   "cat": {
-    "score": 47,
-    "fit": "보통",
-    "reason": "후기에 언급 없음"
-   },
-   "isfm": ""
-  },
-  {
    "id": "ChIJEUisBJ-efDURkvmnovCDqzM",
    "name": "나우동물종합병원",
    "address": "서울특별시 양천구 목2동 752-1",
@@ -47928,34 +47816,6 @@
    "reviews": 0,
    "phone": "02-6369-0075",
    "google": "https://maps.google.com/?cid=17062375941858313396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "periods": [],
-   "gu": "도봉구",
-   "tags": [],
-   "summary": "후기 없음",
-   "dog": {
-    "score": 47,
-    "fit": "보통",
-    "reason": "후기 없음"
-   },
-   "cat": {
-    "score": 47,
-    "fit": "보통",
-    "reason": "후기 없음"
-   },
-   "isfm": ""
-  },
-  {
-   "id": "ChIJ480IFSy5fDUR9Wy89jDik1Y",
-   "name": "연동물병원펫샵",
-   "address": "서울특별시 도봉구 도봉동 601-51번지 1층",
-   "lat": 37.674954299999996,
-   "lng": 127.0442072,
-   "rating": null,
-   "reviews": 0,
-   "phone": "02-954-0075",
-   "google": "https://maps.google.com/?cid=6238578608764120309&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "",
    "hours": [],
    "periods": [],

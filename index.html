@@ -32,7 +32,16 @@ html,body{margin:0;background:var(--bg);color:var(--text);
   font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%}
 button{font-family:inherit}
 header{position:sticky;top:0;z-index:1000;background:var(--bg);padding:calc(env(safe-area-inset-top) + 10px) 16px 8px;border-bottom:1px solid var(--line)}
-h1{font-size:18px;margin:0 0 8px}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.modes button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:12px;padding:8px 10px;text-align:left}
+.modes button b{display:block;font-size:15px}
+.modes button span{font-size:12px;color:var(--muted)}
+.modes button.on{border-color:var(--accent);background:var(--accent-soft)}
+.modes button[data-m="sick"].on{border-color:var(--warn);background:color-mix(in srgb, var(--warn) 12%, var(--card))}
+.sick-only{display:none} body.sick .sick-only{display:block} body.sick .check-only{display:none}
+.callbig{display:block;text-align:center;margin-top:10px;padding:11px;border-radius:10px;background:var(--warn);color:#fff !important;font-weight:700;text-decoration:none;font-size:15px}
+.note{font-size:13px;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;line-height:1.5}
+footer details summary{color:var(--accent)}
 .row{display:flex;gap:6px;align-items:center}
 .row + .row{margin-top:8px}
 .seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;flex:none}
@@ -89,19 +98,22 @@ footer{color:var(--muted);font-size:12px;line-height:1.6;margin-top:16px}
 </head>
 <body>
 <header>
-  <h1>우리동네 동물병원</h1>
+  <div class="modes" id="modes">
+    <button data-m="check"><b>🩺 정기검진</b><span>믿을 만한 단골 병원</span></button>
+    <button data-m="sick"><b>🚨 아플 때</b><span>지금 갈 수 있는 곳</span></button>
+  </div>
   <div class="row">
     <div class="seg" id="animal">
       <button data-a="cat">🐱 고양이</button><button data-a="dog">🐶 강아지</button>
     </div>
-    <select id="sort" aria-label="정렬">
+    <select id="sort" aria-label="정렬" class="check-only">
       <option value="rec">추천순</option>
       <option value="dist">가까운순</option>
       <option value="score">점수순</option>
     </select>
   </div>
-  <div class="row"><input id="q" type="search" placeholder="병원 이름·동네 검색" autocomplete="off"></div>
-  <div class="chips" id="chips">
+  <div class="row" id="qrow"><input id="q" type="search" placeholder="병원 이름·동네 검색" autocomplete="off"></div>
+  <div class="chips check-only" id="chips">
     <button class="chip" data-f="open">지금 진료 중</button>
     <button class="chip" data-f="night">24시·야간</button>
     <button class="chip" data-f="sun">일요일 진료</button>
@@ -112,6 +124,7 @@ footer{color:var(--muted);font-size:12px;line-height:1.6;margin-top:16px}
 <div class="legend"><span><i style="background:var(--good)"></i>70점 이상</span><span><i style="background:var(--mid)"></i>55~69점</span><span><i style="background:var(--muted)"></i>그 외</span><span><i style="background:#3b82f6"></i>내 위치</span></div>
 <main>
   <p class="status" id="status">불러오는 중…</p>
+  <div class="note sick-only">지금 진료 중이라고 구글에 나온 곳만, 가까운 순으로 보여 줘요 (24시·큰 의료센터는 조금 앞으로). 공휴일·임시 휴진은 반영이 안 되니 <b>출발 전에 꼭 전화</b>하세요. 숨을 헐떡이거나 경련·출혈·의식 저하면 24시 병원으로 바로 가세요.</div>
   <div id="list"></div>
   <button class="more" id="more" hidden>더 보기</button>
   <footer id="foot"></footer>
@@ -125,6 +138,7 @@ const store = {
   set(k,v){ try { localStorage.setItem(k,v); } catch {} },
 };
 let animal = store.get("animal") === "dog" ? "dog" : "cat";
+let mode = store.get("mode") === "sick" ? "sick" : "check";
 let favs = new Set((() => { try { return JSON.parse(store.get("favs") || "[]"); } catch { return []; } })());
 let filters = new Set(), query = "", limit = PAGE, refit = false, qTimer = null;
 let verified = {};
@@ -195,6 +209,13 @@ function openNow(h){
 const DAYS = ["일요일","월요일","화요일","수요일","목요일","금요일","토요일"];
 const todayHours = h => (h.hours.find(x => x.startsWith(DAYS[kstNow().day])) || "").replace(/^\S+:\s*/, "");
 
+// 아플 때: 큰 의료센터(장비·입원·야간 인력이 있을 가능성)와 24시는 조금 앞으로
+const BIG = /의료센터|메디컬센터|메디컬|의료원|2차/;
+const isBig = h => BIG.test(h.name) || h.tags.includes("대형 장비");
+const is24 = h => h.tags.includes("24시");
+// 거리(km)에서 빼 주는 만큼 앞으로: 24시 0.7km, 큰 곳 0.7km, 점수 60점 기준 ±30점당 1km
+const sickRank = h => (h.dist ?? 0) - (is24(h) ? 0.7 : 0) - (isBig(h) ? 0.7 : 0) - (h[animal].score - 60) / 30;
+
 // 60점 밑인데 24시간·일요일 진료도 안 하는 곳은 안 보여 줌 (사용자 결정). 즐겨찾기와 이름 검색은 예외.
 const MIN_SCORE = 60;
 const ISFM = { gold: 1, silver: 1, bronze: 1 };
@@ -202,6 +223,7 @@ const keep = h => h[animal].score >= MIN_SCORE || favs.has(h.id) || h.tags.some(
   || (animal === "cat" && ISFM[h.isfm]);
 
 function passes(h){
+  if (mode === "sick") return openNow(h) === true && h[animal].score >= 50 && h[animal].fit !== "주의" && (!query || (h.name + " " + h.address).toLowerCase().includes(query));
   if (!keep(h) && !query) return false;
   if (query){
     const hay = (h.name + " " + h.address).toLowerCase();
@@ -216,12 +238,15 @@ function passes(h){
 
 function render(){
   document.querySelectorAll("#animal button").forEach(b => b.classList.toggle("on", b.dataset.a === animal));
+  document.querySelectorAll("#modes button").forEach(b => b.classList.toggle("on", b.dataset.m === mode));
+  document.body.classList.toggle("sick", mode === "sick");
   document.querySelectorAll("#chips .chip").forEach(b => b.classList.toggle("on", filters.has(b.dataset.f)));
   data.forEach(h => h.dist = me ? km(me, [h.lat, h.lng]) : null);
   const sort = $("sort").value;
   const searching = query || filters.size;
   const list = data.filter(h => passes(h) && (h[animal].fit !== "주의" || sort !== "rec" || searching));
-  list.sort(sort === "dist" && me ? (a,b) => a.dist - b.dist
+  list.sort(mode === "sick" ? (a,b) => sickRank(a) - sickRank(b)
+          : sort === "dist" && me ? (a,b) => a.dist - b.dist
           : sort === "score" ? (a,b) => b[animal].score - a[animal].score
           : (a,b) => rec(b) - rec(a));
 
@@ -229,7 +254,7 @@ function render(){
   for (const h of data){
     const s = h[animal].score, on = shownIds.has(h.id), sel = h.id === selected;
     if (!map) continue;
-    if (!keep(h)){ if (markers[h.id]) markers[h.id].ov.setMap(null); continue; }
+    if (mode === "sick" ? !on : !keep(h)){ if (markers[h.id]) markers[h.id].ov.setMap(null); continue; }
     const m = markers[h.id] || (markers[h.id] = pin(h));
     if (!m.ov.getMap()) m.ov.setMap(map);
     const d = 2 * ((sel ? 11 : 6) + Math.max(0, s - 50) / 7);
@@ -256,13 +281,15 @@ function render(){
   refit = false;
   const shown = list.slice(0, limit);
   $("list").innerHTML = shown.length ? shown.map((h, i) => card(h, i)).join("")
-    : `<div class="empty">조건에 맞는 병원이 없어요</div>`;
+    : `<div class="empty">${mode === "sick" ? "지금 진료 중으로 확인되는 병원이 없어요. 아래 '정기검진'에서 24시 필터를 써 보세요." : "조건에 맞는 병원이 없어요"}</div>`;
   $("more").hidden = list.length <= limit;
   $("more").textContent = `더 보기 (${list.length - limit}곳 남음)`;
 
   const label = animal === "dog" ? "강아지" : "고양이";
-  $("status").textContent = `${me ? "내 위치 기준 " : ""}${label} ${sort === "dist" && me ? "가까운순" : sort === "score" ? "점수순" : "추천"} ${list.length}곳`
-    + (me ? "" : " · 지도의 ◎를 누르면 가까운 곳 위주로 추천");
+  $("status").textContent = mode === "sick"
+    ? `${label} · 지금 진료 중 ${list.length}곳${me ? " · 가까운 순" : " · 지도의 ◎를 눌러 내 위치를 켜 주세요"}`
+    : `${me ? "내 위치 기준 " : ""}${label} ${sort === "dist" && me ? "가까운순" : sort === "score" ? "점수순" : "추천"} ${list.length}곳`
+      + (me ? "" : " · 지도의 ◎를 누르면 가까운 곳 위주로 추천");
 }
 
 function card(h, i){
@@ -274,15 +301,16 @@ function card(h, i){
     <div class="top">
       <div>
         <div class="name"><button class="fav${favs.has(h.id) ? " on" : ""}" data-fav="${h.id}" aria-label="즐겨찾기">★</button><span>${i+1}. ${esc(h.name)}</span></div>
-        <div class="meta">${[fmtDist(h.dist), h.rating ? `★ ${h.rating} (${h.reviews})` : "별점 없음", esc(h.address.replace(/^대한민국 /, "").replace(/^서울특별시 /, ""))].filter(Boolean).join(" · ")}</div>
+        <div class="meta">${[mode === "sick" && h.dist != null ? `<b style="color:var(--text)">${fmtDist(h.dist)}</b>` : fmtDist(h.dist), h.rating ? `★ ${h.rating} (${h.reviews})` : "별점 없음", esc(h.address.replace(/^대한민국 /, "").replace(/^서울특별시 /, ""))].filter(Boolean).join(" · ")}</div>
       </div>
       <div class="score" style="color:var(${colorVar(a.score)})"><b>${a.score}</b><span>점</span></div>
     </div>
     ${openLine ? `<div class="open">${openLine}</div>` : ""}
     ${a.reason ? `<div class="reason"><span class="fit ${a.fit}">${a.fit}</span>${esc(a.reason)}</div>` : ""}
     ${verified[h.id] ? `<div class="verified">🔎 웹 후기 확인 (${esc(verified[h.id].checked.slice(5).replace("-", "/"))}): ${esc(verified[h.id].note)}</div>` : ""}
-    ${h.tags.length ? `<div class="tags">${h.tags.map(t => `<span class="tag${t.startsWith("ISFM") ? " isfm" : ""}">${t.startsWith("ISFM") ? "🐱 " : ""}${esc(t)}</span>`).join("")}</div>` : ""}
-    ${h.summary && h.summary !== "후기 없음" ? `<div class="meta" style="margin-top:6px">${esc(h.summary)}</div>` : ""}
+    ${h.tags.length || isBig(h) ? `<div class="tags">${(isBig(h) && !h.tags.includes("대형 장비") ? ["큰 의료센터", ...h.tags] : h.tags).map(t => `<span class="tag${t.startsWith("ISFM") ? " isfm" : ""}">${t.startsWith("ISFM") ? "🐱 " : ""}${esc(t)}</span>`).join("")}</div>` : ""}
+    ${!a.reason && h.summary && h.summary !== "후기 없음" ? `<div class="meta" style="margin-top:6px">${esc(h.summary)}</div>` : ""}
+    ${mode === "sick" && h.phone ? `<a class="callbig" href="tel:${esc(h.phone)}">📞 전화로 지금 진료되는지 확인</a>` : ""}
     <div class="links">
       ${h.phone ? `<a href="tel:${esc(h.phone)}">📞 전화</a>` : ""}
       <a href="https://map.naver.com/p/search/${q}" target="_blank" rel="noopener">네이버지도</a>
@@ -329,7 +357,9 @@ function locate(goToMe){
     }
     render();
     $("gps").classList.remove("busy");
-    if (goToMe === true && map){ map.setLevel(4); map.panTo(LL(...me)); } else fitTop();
+    if (goToMe === true && map){ map.setLevel(4); map.panTo(LL(...me)); }
+    else if (mode === "sick"){ refit = true; render(); }
+    else fitTop();
   }, () => { $("gps").classList.remove("busy"); render(); $("status").textContent = "위치를 못 가져왔어요 (설정 → 개인정보 보호 → 위치 서비스 → Safari 허용)"; },
   { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
 }
@@ -341,6 +371,10 @@ document.querySelectorAll("#chips .chip").forEach(b => b.addEventListener("click
   const f = b.dataset.f; filters.has(f) ? filters.delete(f) : filters.add(f); limit = PAGE; refit = true; render();
 }));
 $("sort").addEventListener("change", () => { limit = PAGE; render(); });
+document.querySelectorAll("#modes button").forEach(b => b.addEventListener("click", () => {
+  mode = b.dataset.m; store.set("mode", mode); limit = PAGE; refit = true; selected = null; render();
+  if (mode === "sick" && !me) locate();
+}));
 $("q").addEventListener("input", e => {
   query = e.target.value.trim().toLowerCase(); limit = PAGE; render();
   clearTimeout(qTimer); qTimer = setTimeout(() => { refit = true; render(); }, 600); // 다 친 뒤에 지도 이동
@@ -367,12 +401,12 @@ fetch("data/hospitals.json", { cache: "no-cache" }).then(r => r.json()).then(d =
   data = d.hospitals;
   const t = new Date(d.updated.replace("Z", ":00Z"));
   $("foot").innerHTML =
-    `${esc(d.area)} ${data.length}곳 · ${t.toLocaleDateString("ko-KR")} 업데이트<br>` +
+    `${esc(d.area)} ${data.length}곳 · ${t.toLocaleDateString("ko-KR")} 업데이트 · 펫샵 연계 병원 제외<details><summary>점수는 어떻게 매기나요?</summary>` +
     `점수 = 구글 별점(후기 수가 적으면 평균 쪽으로 보정) 70점 + 고양이·강아지별 후기 판단 30점 (전문 30 · 좋음 20 · 보통 10 · 주의 0). ` +
     `고양이 점수에는 국제고양이의학회(ISFM) 고양이 친화 병원 인증 가산점(골드 +8 · 실버 +5)이 붙어요 (병원 홈페이지·기사 기준). ` +
     `60점 밑인데 24시간·일요일 진료도 안 하는 곳은 빼고 보여 줘요 (고양이 친화 인증 병원과 이름 검색은 예외). ` +
     `추천순은 가까울수록 올라가고, '주의' 병원은 빠져요. 진료 시간은 구글 정보라 공휴일·임시 휴진은 전화로 확인하세요.<br>` +
-    `즐겨찾기는 이 폰에만 저장돼요. 별점·후기: Google`;
+    `즐겨찾기는 이 폰에만 저장돼요. 🔎 메모는 Claude가 웹에서 직접 확인한 내용이에요. 별점·후기: Google</details>`;
   render();
   locate();
 }).catch(e => { console.error(e); $("status").textContent = "데이터를 못 불러왔어요"; });
