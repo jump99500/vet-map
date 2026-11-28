@@ -317,6 +317,7 @@ ISFM_MANUAL = {
     "VIP동물의료센터 서초점": "gold", "VIP동물의료센터 성북점": "gold",  # 'VIP 전 지점 골드' (vipah.co.kr)
     "서울탑동물병원": "gold", "24시 연 동물의료센터": "gold", "동물의료센터24인치": "gold",
     "24시 월드펫동물메디컬센터": "gold",
+    "아떼꼬떼 동물병원": "gold",  # 홈페이지 'ISFM Gold 인증' (자바스크립트 페이지라 자동 확인 실패)
 }
 ISFM_BONUS = {"gold": 8, "silver": 5, "bronze": 3}  # 고양이 점수에만 더함 (최대 100)
 ISFM_LABEL = {"gold": "ISFM 골드", "silver": "ISFM 실버", "bronze": "ISFM 브론즈", "claim": "고양이 친화 표방"}

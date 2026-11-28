@@ -5411,6 +5411,7 @@
    ],
    "gu": "마포구",
    "tags": [
+    "ISFM 골드",
     "야간 진료",
     "과잉진료 없음",
     "설명 꼼꼼",
@@ -5423,11 +5424,11 @@
     "reason": "후기에 언급 없음"
    },
    "cat": {
-    "score": 73,
+    "score": 81,
     "fit": "전문",
     "reason": "고양이 치료를 여러 후기가 특히 칭찬"
    },
-   "isfm": ""
+   "isfm": "gold"
   },
   {
    "id": "ChIJs4ajPNukfDURNZK1EL6mExs",
