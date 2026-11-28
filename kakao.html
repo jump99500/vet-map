@@ -121,7 +121,7 @@ const store = {
 let animal = store.get("animal") === "dog" ? "dog" : "cat";
 let favs = new Set((() => { try { return JSON.parse(store.get("favs") || "[]"); } catch { return []; } })());
 let filters = new Set(), query = "", limit = PAGE, refit = false, qTimer = null;
-let me = null, data = [], markers = {}, selected = null, meMarker = null, label = null, map = null;
+let me = null, data = [], markers = {}, selected = null, meMarker = null, nameTag = null, map = null;
 
 // 지도: 카카오맵 (도메인 등록된 jump99500.github.io에서만 뜸). 못 불러와도 목록은 그대로 동작.
 const LL = (lat, lng) => new kakao.maps.LatLng(lat, lng);
@@ -218,14 +218,14 @@ function render(){
     m.ov.setZIndex(sel ? 10 : on ? 2 : 1);
   }
   if (map){
-    if (label) label.setMap(null);
+    if (nameTag) nameTag.setMap(null);
     const h = data.find(x => x.id === selected);
     if (h){
       const el = document.createElement("div");
       el.className = "pinlabel";
       el.textContent = `${favs.has(h.id) ? "★ " : ""}${h.name} · ${h[animal].score}점`;
-      label = new kakao.maps.CustomOverlay({ position: LL(h.lat, h.lng), content: el, zIndex: 11 });
-      label.setMap(map);
+      nameTag = new kakao.maps.CustomOverlay({ position: LL(h.lat, h.lng), content: el, zIndex: 11 });
+      nameTag.setMap(map);
     }
   }
 
