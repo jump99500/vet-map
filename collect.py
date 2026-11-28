@@ -26,10 +26,12 @@ CACHE = DATA / "score_cache.json"
 
 # 서울 전체를 덮는 사각형을 칸으로 나눠 검색. 검색 한 번은 최대 60곳까지라, 60곳이 꽉 찬 칸은 4칸으로 쪼개 다시 찾는다.
 SEOUL = {"name": "서울", "low": (37.413, 126.764), "high": (37.715, 127.184)}
-GRID = 6  # 처음 6x6 칸
+GRID = 12  # 처음 12x12 칸 (6x6이면 구글이 덜 관련 있다고 본 병원을 빠뜨림, 2026-11 비교: 12칸이 1,600곳)
 MAX_SPLIT = 3  # 칸 쪼개기 최대 깊이
 QUERY = "동물병원"
-MAX_REQUESTS = 300  # 한 번 돌 때 구글 요청 상한 (무료 사용량 보호. 2026-11 기준 서울 전체 76건, 주 1회면 월 300건대)
+# 1차: 구글이 '동물병원' 유형으로 분류한 곳만 (깔끔), 2차: 유형 제한 없이 (유형이 빠진 병원 보충, is_vet으로 거름)
+PASSES = (True,)  # 유형 제한 없는 2차 검색은 12칸에선 거의 안 늘어서 끔 (요청만 2배)
+MAX_REQUESTS = 250  # 한 번 돌 때 구글 요청 상한 (무료 사용량 보호. 2026-11 기준 서울 전체 175건, 월 2회 갱신이면 월 350건)
 
 FIELDS = ",".join(
     "places." + f
@@ -57,7 +59,7 @@ class Budget:
         return True
 
 
-def search(key: str, query: str, low, high, budget: Budget, fields: str = FIELDS) -> tuple[list[dict], bool]:
+def search(key: str, query: str, low, high, budget: Budget, fields: str = FIELDS, strict: bool = True) -> tuple[list[dict], bool]:
     """(찾은 곳, 60곳이 꽉 차서 더 있을 수 있는지)"""
     places, token = [], None
     for _ in range(3):  # 페이지는 최대 3장(60곳)
@@ -66,7 +68,7 @@ def search(key: str, query: str, low, high, budget: Budget, fields: str = FIELDS
             break
         body = {
             "textQuery": query, "languageCode": "ko", "regionCode": "KR", "pageSize": 20,
-            "includedType": "veterinary_care", "strictTypeFiltering": True,
+            **({"includedType": "veterinary_care", "strictTypeFiltering": True} if strict else {}),
             "locationRestriction": {"rectangle": {
                 "low": {"latitude": low[0], "longitude": low[1]},
                 "high": {"latitude": high[0], "longitude": high[1]},
@@ -97,11 +99,11 @@ def split(low, high, n: int):
             yield (la0 + i * dla, lo0 + j * dlo), (la0 + (i + 1) * dla, lo0 + (j + 1) * dlo)
 
 
-def search_area(key: str, low, high, budget: Budget, fields: str = FIELDS, depth: int = 0) -> list[dict]:
-    places, full = search(key, QUERY, low, high, budget, fields)
+def search_area(key: str, low, high, budget: Budget, fields: str = FIELDS, strict: bool = True, depth: int = 0) -> list[dict]:
+    places, full = search(key, QUERY, low, high, budget, fields, strict)
     if full and depth < MAX_SPLIT:
         for lo, hi in split(low, high, 2):
-            places += search_area(key, lo, hi, budget, fields, depth + 1)
+            places += search_area(key, lo, hi, budget, fields, strict, depth + 1)
     return places
 
 
@@ -116,7 +118,7 @@ EXCLUDE = {"(주)쿨캣츠클럽", "더펫컴퍼니용산점", "장수멍멍"}  
 
 def is_vet(p: dict) -> bool:
     name = p.get("displayName", {}).get("text", "")
-    if name in EXCLUDE:
+    if name in EXCLUDE or ("약국" in name and "동물" not in name):
         return False
     # 이름에 병원 같은 말이 없고 후기도 없으면 펫숍·회사일 가능성이 커서 뺀다
     if not VET_WORDS.search(name) and not p.get("userRatingCount"):
@@ -126,10 +128,11 @@ def is_vet(p: dict) -> bool:
 
 def collect(key: str) -> list[dict]:
     budget, seen = Budget(MAX_REQUESTS), {}
-    for low, high in split(SEOUL["low"], SEOUL["high"], GRID):
-        for p in search_area(key, low, high, budget):
-            if p.get("businessStatus", "OPERATIONAL") == "OPERATIONAL" and in_seoul(p) and is_vet(p):
-                seen[p["id"]] = p
+    for strict in PASSES:
+        for low, high in split(SEOUL["low"], SEOUL["high"], GRID):
+            for p in search_area(key, low, high, budget, strict=strict):
+                if p.get("businessStatus", "OPERATIONAL") == "OPERATIONAL" and in_seoul(p) and is_vet(p):
+                    seen[p["id"]] = p
     print(f"구글 요청 {budget.used}건, 병원 {len(seen)}곳", file=sys.stderr)
     return list(seen.values())
 
@@ -309,8 +312,9 @@ def build(places: list[dict], cache: dict, use_claude: bool) -> list[dict]:
 def count_only(key: str) -> None:
     """요금이 안 드는 ID만 검색으로 요청 수·병원 수를 미리 세 본다: python collect.py --count"""
     budget, ids = Budget(MAX_REQUESTS), set()
-    for low, high in split(SEOUL["low"], SEOUL["high"], GRID):
-        ids |= {p["id"] for p in search_area(key, low, high, budget, "places.id,nextPageToken")}
+    for strict in PASSES:
+        for low, high in split(SEOUL["low"], SEOUL["high"], GRID):
+            ids |= {p["id"] for p in search_area(key, low, high, budget, "places.id,nextPageToken", strict)}
     print(f"요청 {budget.used}건, 병원(서울 밖·펫숍 거르기 전) {len(ids)}곳")
 
 
