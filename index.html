@@ -65,7 +65,7 @@ footer{color:var(--muted);font-size:12px;line-height:1.6;margin-top:16px}
   <h1>우리동네 동물병원</h1>
   <div class="row">
     <div class="seg" id="animal">
-      <button data-a="dog">🐶 강아지</button><button data-a="cat">🐱 고양이</button>
+      <button data-a="cat">🐱 고양이</button><button data-a="dog">🐶 강아지</button>
     </div>
     <select id="sort" aria-label="정렬">
       <option value="rec">추천순</option>
@@ -88,7 +88,7 @@ const store = {
   get(k){ try { return localStorage.getItem(k); } catch { return null; } },
   set(k,v){ try { localStorage.setItem(k,v); } catch {} },
 };
-let animal = store.get("animal") === "cat" ? "cat" : "dog";
+let animal = store.get("animal") === "dog" ? "dog" : "cat";
 let me = null, data = [], markers = {}, selected = null;
 
 const map = L.map("map", { zoomControl: false }).setView(DEFAULT_CENTER, 14);
