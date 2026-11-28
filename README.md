@@ -10,3 +10,4 @@
 - 테스트: `python -m unittest test_collect.py` (외부 호출 없음)
 - 화면: 지금 진료 중(구글 진료 시간, 한국 시간 기준)·24시·야간·일요일 필터, 검색, 즐겨찾기(폰에만 저장)
 - 구 추가는 `collect.py`의 `AREAS`에 사각형 하나 추가 (구글 요청이 구당 20건쯤 늘어남, 상한 `MAX_REQUESTS`)
+- 지도: 카카오맵 JavaScript SDK (키는 index.html에, 카카오 개발자 콘솔에서 jump99500.github.io 도메인만 허용). 무료 할당량 안.
