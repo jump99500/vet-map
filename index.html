@@ -137,7 +137,7 @@ function render(){
         </div>
         <div class="score" style="color:${color(a.score)}"><b>${a.score}</b><span>점</span></div>
       </div>
-      <div class="reason"><span class="fit ${a.fit}">${a.fit}</span>${esc(a.reason || "후기 분석 전")}</div>
+      ${a.reason ? `<div class="reason"><span class="fit ${a.fit}">${a.fit}</span>${esc(a.reason)}</div>` : ""}
       ${h.tags.length ? `<div class="tags">${h.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
       ${h.summary ? `<div class="meta" style="margin-top:6px">${esc(h.summary)}</div>` : ""}
       <div class="links">

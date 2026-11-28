@@ -40,7 +40,7 @@ FIELDS = ",".join(
 
 ANIMALS = ("dog", "cat")
 FIT_BONUS = {"전문": 30, "좋음": 20, "보통": 10, "주의": 0}
-MODEL = "claude-opus-5-5"
+MODEL = "claude-haiku-5-5"  # 후기 몇 줄 읽는 일이라 Haiku로 충분 (사용자 결정, 비용 절약)
 BATCH = 10
 
 
@@ -181,11 +181,9 @@ def score_with_claude(batch: list[dict]) -> dict[str, dict]:
     for p in batch:
         lines.append(f"### id: {p['id']}\n이름: {p['displayName']['text']}\n주소: {p.get('formattedAddress', '')}")
         lines += review_texts(p) or ["(후기 없음)"]
-    resp = client.beta.messages.create(
+    resp = client.messages.create(
         model=MODEL,
         max_tokens=16000,
-        betas=["server-side-fallback-2026-07-01"],
-        extra_body={"fallbacks": "default"},
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCORE_SCHEMA}},
         messages=[{"role": "user", "content": PROMPT + "\n\n" + "\n".join(lines)}],
     )
