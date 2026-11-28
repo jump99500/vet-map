@@ -1,1 +1,1337 @@
-{}
+{
+ "ChIJ-1Qq0quYfDURpoHi7gh7Qr0": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 진료 후기 여러 개, 정성껏 진료한다는 평"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "df9bba4b75b34aa6",
+  "summary": "토끼 진료로 알려진 병원이며 고양이도 정성껏 진료한다는 후기가 있음.",
+  "tags": [
+   "토끼 진료",
+   "오래 다니는 단골",
+   "혼내는 편"
+  ]
+ },
+ "ChIJ-RmZ8LWZfDURBDHd2Hhngvc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 종 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 종 언급 없음"
+  },
+  "fp": "f52025178408363d",
+  "summary": "친절하고 진료 설명을 잘해준다는 후기가 많고 과잉진료가 적다는 평이 있음.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "과잉진료 없음"
+  ]
+ },
+ "ChIJ0eMeBKCjfDURPBESnZFycsU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 보호자가 꾸준히 이용하며 칭찬함"
+  },
+  "fp": "319a01dcb7615a24",
+  "summary": "원장이 동물을 아끼고 꼼꼼히 봐준다는 후기가 많은 병원이다.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "원장 동물 사랑"
+  ]
+ },
+ "ChIJ1bnFUQCjfDURzh83zuoCdjk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "노령견 검진 상담 만족, 후기 대체로 좋음"
+  },
+  "fp": "a617c5fa2c8a3dda",
+  "summary": "잠원역 근처 새로 문을 연 병원으로, 깔끔하고 검진 상담이 체계적이라는 후기가 많다.",
+  "tags": [
+   "노령견 검진 프로그램",
+   "원장 친절",
+   "채광 좋음"
+  ]
+ },
+ "ChIJ25PXytyjfDURGYtx3VS_eRE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "758f8fb3a9e041b9",
+  "summary": "원장과 스태프가 친절하다는 후기가 있으나 진료 특징은 확인되지 않는다.",
+  "tags": [
+   "친절"
+  ]
+ },
+ "ChIJ2ZfR6eehfDURgEJcZvQ0egg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "64883af9196f0cfb",
+  "summary": "친절하다는 후기가 많은 24시 동물병원, 주차는 멀리 해야 함.",
+  "tags": [
+   "친절",
+   "야간 진료",
+   "주차 불편"
+  ]
+ },
+ "ChIJ2ZfR6eehfDURhK_1eCkY644": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d271968f7aee27a4",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ3R538bqjfDURrdMKIwW7VMo": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 4마리 단골 후기, 친절과 꼼꼼함 칭찬"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 구강종양 수술 후기, 설명과 친절 칭찬"
+  },
+  "fp": "cdcd6867e80f6c1e",
+  "summary": "친절하고 세심한 설명으로 신뢰를 얻는 분과별 진료 병원이며 비용은 다소 높은 편이다.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "가격 부담"
+  ]
+ },
+ "ChIJ3aOaLwOjfDURP0mFsLzJObU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "고양이 종 구분 없이 진료 설명 칭찬"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "반려동물 종 구분 없이 심장내과 전문성 언급"
+  },
+  "fp": "9679f54565298073",
+  "summary": "심장내과 전문의가 자세히 설명하며 최신 장비를 갖춘 새로 생긴 병원이다.",
+  "tags": [
+   "설명 꼼꼼",
+   "최신 장비",
+   "깨끗한 대기실"
+  ]
+ },
+ "ChIJ55cBLACZfDURBhhScjyfaqo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 종 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 종 언급 없음"
+  },
+  "fp": "2418a2da98ce2bfc",
+  "summary": "친절하게 진료와 설명을 해준다는 후기 한 건이 있음.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼"
+  ]
+ },
+ "ChIJ5y_N22yjfDURNH0zsEHZCwU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "8498f8853d234273",
+  "summary": "무난하다는 평가가 있고 반려용품도 함께 판매하는 병원",
+  "tags": [
+   "반려용품 판매"
+  ]
+ },
+ "ChIJ6_NfCuehfDURZIC46ahujAA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e45f2fb3cf6b89e9",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJ79bibU-ifDUR2TL7xlroM0I": {
+  "cat": {
+   "fit": "전문",
+   "reason": "고양이 환자가 많고 여러 후기가 칭찬함"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "개 진료 언급은 있으나 평가 근거 부족"
+  },
+  "fp": "7eb94df44f2493eb",
+  "summary": "고양이 환자가 많고 실력과 과잉진료 없는 진료로 신뢰받는 병원이다.",
+  "tags": [
+   "과잉진료 없음",
+   "실력 좋음",
+   "예약제"
+  ]
+ },
+ "ChIJ7RymYA-jfDURo0vlbonuqMw": {
+  "cat": {
+   "fit": "주의",
+   "reason": "고양이 강압적 처치로 스트레스 받았다는 불만 후기 있음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 줄기세포 치료 후기가 긍정적임"
+  },
+  "fp": "17e364bed85a3fb2",
+  "summary": "줄기세포 치료 전문 병원으로 강아지 후기는 좋지만 고양이 불만 후기가 있음",
+  "tags": [
+   "줄기세포 전문",
+   "깔끔함",
+   "미용 병행 냄새"
+  ]
+ },
+ "ChIJ7TEC4kuffDURQzva_o-F1qY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "과잉진료와 오진 의심 불만이 눈에 띔"
+  },
+  "fp": "14373def8487e63a",
+  "summary": "24시 영업과 친절 후기가 있으나 과잉진료·오진 불만도 많음.",
+  "tags": [
+   "24시 진료",
+   "과잉진료 불만",
+   "직원 친절"
+  ]
+ },
+ "ChIJ9bK78fShfDURjRoD29FPhwc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "과잉진료 없이 정확한 진단이라는 후기"
+  },
+  "fp": "2d9d8a0f5fe2225e",
+  "summary": "과잉진료 없이 차분히 진료한다는 후기, 미용 관련 불만도 있음.",
+  "tags": [
+   "과잉진료 없음",
+   "차분한 진료"
+  ]
+ },
+ "ChIJA3xilauYfDURCYBGeKH1vc0": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "종양 오진 불만과 불친절 후기 있음"
+  },
+  "fp": "4f9c6e949d052df4",
+  "summary": "멸균 관리는 칭찬받지만 오진과 높은 비용 불만이 있는 병원.",
+  "tags": [
+   "멸균 관리",
+   "가격 부담",
+   "불친절 후기"
+  ]
+ },
+ "ChIJATYDYVGjfDURTwNtE-7hItc": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 중성화 후기가 친절하고 편하다고 평가"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "미용과 상세 설명을 칭찬한 강아지 후기 있음"
+  },
+  "fp": "9197971ce54321d9",
+  "summary": "원장의 상세한 설명과 미용 실력이 칭찬받는 동네 병원이다.",
+  "tags": [
+   "설명 꼼꼼",
+   "미용 호평",
+   "조용함"
+  ]
+ },
+ "ChIJAejd1BOifDURLdCAAPMRFrI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d713018da9205bee",
+  "summary": "후기는 있으나 진료와 무관한 내용만 있음",
+  "tags": []
+ },
+ "ChIJB0NPILejfDURlagNFwc8twI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "동물 종 명시 없는 호평, 근거 부족"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "동물 종 명시 없는 호평, 근거 부족"
+  },
+  "fp": "b9e78b346118bde2",
+  "summary": "오래 병원을 운영한 원장님이 친절하다는 후기가 많은 동네 병원",
+  "tags": [
+   "친절",
+   "경험 많음"
+  ]
+ },
+ "ChIJB4baHvWhfDURVQC-CcEyT1c": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 상담에 친절하고 상세한 설명 후기"
+  },
+  "fp": "1973753738243163",
+  "summary": "원장이 친절하고 상세히 설명한다는 후기가 있는 병원.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼"
+  ]
+ },
+ "ChIJBVx7WgOifDURDbKBLIb39VM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a11917fc214e70ce",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJBVx7WgOifDURpcuiktKizq4": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d259180d5ac12e9d",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJC3SzfQ-ifDURQZlXMtkz0vs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 동물 종류 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 동물 종류 언급 없음"
+  },
+  "fp": "98c77353e3c48d4e",
+  "summary": "원장님이 친절하고 정직하다는 장기 단골 후기가 많은 병원.",
+  "tags": [
+   "친절",
+   "자세한 안내",
+   "산만한 분위기"
+  ]
+ },
+ "ChIJC8g_y32hfDUR4SYROsWdpIc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "3c306c59a4d41f5a",
+  "summary": "8년 전 '좋은 병원'이라는 짧은 후기 한 건만 있다.",
+  "tags": []
+ },
+ "ChIJCUNRPnqifDURSOu9-xOOW6Q": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "5228473f2164f7d1",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJCUpBfeWjfDURA6w5xCYbpJI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "노견 스케일링과 발치를 안전하게 잘 처치함"
+  },
+  "fp": "ab0a990303824559",
+  "summary": "노견 스케일링과 발치를 안전하게 진행해 칭찬받은 병원",
+  "tags": [
+   "노견 마취 신중",
+   "무리하지 않음",
+   "결과 만족"
+  ]
+ },
+ "ChIJDX0EHYqhfDURPcCK-n2Myhs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d8efb392add60054",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJDX0EHYqhfDURnHA8ZxugbnQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "노견 오진 의심과 성의 없는 대응 불만"
+  },
+  "fp": "223666ef4e6f9ea5",
+  "summary": "과잉진료 없고 설명 꼼꼼하다는 후기 많지만 노견 오진 불만도 있음.",
+  "tags": [
+   "과잉진료 없음",
+   "설명 꼼꼼",
+   "오진 의심 불만"
+  ]
+ },
+ "ChIJDyPL942jfDURuEZSRUFh1ag": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 고양이 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "반려동물 종 언급 없이 시설과 설명 칭찬"
+  },
+  "fp": "56b96567461ac152",
+  "summary": "검사 설명이 세세하고 시설이 좋다는 후기가 있는 병원이다.",
+  "tags": [
+   "설명 꼼꼼",
+   "깨끗한 시설",
+   "발렛 주차"
+  ]
+ },
+ "ChIJF07glg6ifDUREU0rlvTj7eE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "08aa1784f2a6ea6a",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJFVnXKF2ifDURHr4WIji-0Gg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7b344d499d2fe329",
+  "summary": "선생님이 친절하다는 짧은 후기가 있는 병원이다.",
+  "tags": [
+   "친절"
+  ]
+ },
+ "ChIJFfqvZUqjKaARYre_U0_TcQo": {
+  "cat": {
+   "fit": "전문",
+   "reason": "고양이 치료를 여러 후기가 특히 칭찬"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "7c2f45e11f19dee3",
+  "summary": "고양이 치료를 체계적으로 하고 과잉진료 없이 설명해 준다는 후기가 여러 개 있음.",
+  "tags": [
+   "과잉진료 없음",
+   "설명 꼼꼼",
+   "Fear Free 인증"
+  ]
+ },
+ "ChIJG3P-UOGjfDUR6RiF3NeLPz8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "반려견 피부 질환 원정 후 만족, 설명 꼼꼼하다는 후기"
+  },
+  "fp": "7e6ffe42e303e5d2",
+  "summary": "피부 전문 동물병원으로 검사 결과를 사진과 함께 자세히 설명해줌",
+  "tags": [
+   "설명 꼼꼼",
+   "과잉진료 없음",
+   "피부 전문"
+  ]
+ },
+ "ChIJIwi2SBCjfDURkoZSDwY4-Qc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "fe45b6aa36662648",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJK1aIF_WhfDURs1oHxJtLqEg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "77ec815f63bf9ef0",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJM9Wvd1ijfDURS_5QNYG1z2g": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "a77b7fa76882e1d5",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJOTMWBcujfDURu6bd_AnsabQ": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기 없음"
+  },
+  "fp": "a966e761b89ae1b7",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJQ-3Yqj-ZfDUR2muhFw_qkAc": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 유선종양 수술과 상세한 설명 칭찬"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 강아지 언급 없음"
+  },
+  "fp": "55b6d69ee5a41dcf",
+  "summary": "고양이 유선종양 수술을 꼼꼼히 처치하고 회복 과정을 상세히 챙긴 병원이다.",
+  "tags": [
+   "설명 꼼꼼",
+   "수술 후 사진 공유",
+   "투약 보조"
+  ]
+ },
+ "ChIJQXSzRdmjfDURIzUUcifR0wE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4eef3ddbfd5113e9",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJR87y2WyjfDURfTl8qPtaOvY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "c1e9232266136c17",
+  "summary": "원장님의 수술 실력과 친절함이 언급된 병원",
+  "tags": [
+   "친절",
+   "수술 잘함"
+  ]
+ },
+ "ChIJRTiQyXSifDUR4P2IzwFyU5E": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9f044788c8f2a4f2",
+  "summary": "가깝고 친절하다는 후기가 있는 종합동물병원이다.",
+  "tags": [
+   "친절",
+   "가까움"
+  ]
+ },
+ "ChIJT836uw-ifDURtoOixwGjv1E": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e0621caaa17abc19",
+  "summary": "원장님이 친절하고 위생적이라는 후기가 있는 동물병원.",
+  "tags": [
+   "친절",
+   "위생적"
+  ]
+ },
+ "ChIJTeZscJCZfDURKiNzWQ14Xes": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 검진 후기 있고 만족도 높음"
+  },
+  "fp": "9a62bec30f0fd14f",
+  "summary": "마포 안과 전문 동물병원으로, 눈 진료 설명과 정밀 검사가 꼼꼼하다는 후기가 많음.",
+  "tags": [
+   "설명 꼼꼼",
+   "친절",
+   "안과 진료"
+  ]
+ },
+ "ChIJUWRF6gijfDURgi7_U5FFSBE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "b351f9de35f481c4",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJVTkE09ijfDURvUm_XpC8jtY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "2a4b714d7034b694",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJVW4Hlk-ifDUR-6S9KgvrkaI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "전문",
+   "reason": "강아지 진료를 칭찬하는 후기가 여러 개 있음"
+  },
+  "fp": "7ae33c9d657049a5",
+  "summary": "강아지 보호자들에게 실력과 애정을 크게 칭찬받는 병원이다.",
+  "tags": [
+   "친절",
+   "과잉진료 없음",
+   "예약 어려움"
+  ]
+ },
+ "ChIJVZdPrZCYfDURBzoAENmOqzU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "92f8e6d8bd0b5e7c",
+  "summary": "원장님이 친절하고 진료를 잘 봐준다는 후기가 있는 동물병원.",
+  "tags": [
+   "친절"
+  ]
+ },
+ "ChIJWctlXKaYfDURZeFEM7rTvOM": {
+  "cat": {
+   "fit": "주의",
+   "reason": "TNR 수술 시 귀를 과하게 절제했다는 불만"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9e95a0c656080651",
+  "summary": "친절하고 주차가 편하지만 고양이 수술 처치에 대한 불만 후기가 있는 동네 동물병원.",
+  "tags": [
+   "친절",
+   "주차 가능"
+  ]
+ },
+ "ChIJWyQpiQ6ifDURVbN88jp7qIU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "거친 보정과 태도 불만 후기 있음"
+  },
+  "fp": "8163da0537155db8",
+  "summary": "강아지 종양 수술 칭찬과 거친 보정 불만이 엇갈리는 병원.",
+  "tags": [
+   "수술 판단 빠름",
+   "수술비 저렴",
+   "대기 김"
+  ]
+ },
+ "ChIJX3b76GKZfDURjrEA78yUbOg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 진료 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "52eab1def2113259",
+  "summary": "원장이 꼼꼼하고 맞춤 처방을 해준다는 후기가 있으나 종 언급은 적음.",
+  "tags": [
+   "꼼꼼함",
+   "맞춤 처방"
+  ]
+ },
+ "ChIJX7p6tiejfDUR1pWh6_iFMPw": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f115e53440c523c9",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJY8rIR-ejfDUR4QBj97j9ppo": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "0ae808dd237c354c",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJYQBTBniifDURVWPPtaZKzMA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "2b525b7fb0b2a632",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJYcAxUgCjfDUR758aNqDlLvc": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "bacac9cb7de84b07",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJafUsJbCjfDURIIyvmmYToCw": {
+  "cat": {
+   "fit": "전문",
+   "reason": "이름상 고양이 전문 병원으로 보임"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "고양이 전문으로 보여 강아지 진료 근거 없음"
+  },
+  "fp": "1e12bfdbf3ae8731",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJazmpiqSYfDURqWwOdg4bxSI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 고양이 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "반려동물 종 구분 없이 친절하다는 평"
+  },
+  "fp": "bfcee61877e0acb8",
+  "summary": "동물을 사랑하고 친절한 선생님이 있으나 진료비가 비싸다는 후기가 있다.",
+  "tags": [
+   "친절",
+   "가격 부담"
+  ]
+ },
+ "ChIJbYzElGSifDUREJAT46WU2_o": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "수술 후 상태 악화 불만, 불필요한 수술 우려"
+  },
+  "fp": "0b2ba99f914ba31e",
+  "summary": "의사와 간호사가 친절하다는 평이 있으나 수술 권유에 대한 불만 후기가 있는 동물병원.",
+  "tags": [
+   "수술 권유 많음",
+   "친절"
+  ]
+ },
+ "ChIJc7v0YqOYfDUR4UwidHDOO-s": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 진료실이 따로 있고 설명이 자세하다는 후기"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "강아지 진료에 대한 구체적 언급 없음"
+  },
+  "fp": "7650da15bdd59481",
+  "summary": "친절하고 설명이 자세하며 과잉진료가 없다는 평이 많으나 최근 부정 후기도 있는 병원.",
+  "tags": [
+   "친절",
+   "설명 꼼꼼",
+   "과잉진료 없음",
+   "주차 편리",
+   "대기 김"
+  ]
+ },
+ "ChIJc7v0YqOYfDURxTkFAa5tGDY": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "905e742d621c3618",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJcbF76K6YfDURLeWesApzxY0": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "냥이 진료가 깔끔하고 친절하다는 후기"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "항문낭 처치 때 귀찮아한다는 불만 있음"
+  },
+  "fp": "f762a41568304962",
+  "summary": "고양이 진료와 원장 친절도 칭찬이 많고 영어 소통도 되는 병원.",
+  "tags": [
+   "친절",
+   "냥이 진료 깔끔",
+   "영어 가능"
+  ]
+ },
+ "ChIJd0fh3kyZfDURirg4HTxbzEo": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "예민한 고양이 대기 공간 마련을 칭찬한 후기"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "댕댕이 건강검진 후기, 겁 많은 아이 편안히 진료"
+  },
+  "fp": "8dab69592a2c9ed2",
+  "summary": "새로 문을 연 깔끔한 병원으로 장비와 응급 대응을 갖추고 친절하다는 평이다.",
+  "tags": [
+   "365일 운영",
+   "CT 등 장비",
+   "친절"
+  ]
+ },
+ "ChIJe281L_WhfDURRBJwVQQIA_M": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "e50f9ce8f1ccc31f",
+  "summary": "후기 한 건(최고에요)만 있어 판단 근거가 부족함.",
+  "tags": []
+ },
+ "ChIJe2q_b8GjfDURkXmnDP5Ekag": {
+  "cat": {
+   "fit": "보통",
+   "reason": "동물 종류 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "동물 종류 언급 없음"
+  },
+  "fp": "6b53ddfa587c3de0",
+  "summary": "원장이 친절하나 비용은 다소 높고 야간 진료는 하지 않는다는 후기가 있다.",
+  "tags": [
+   "친절",
+   "가격 부담",
+   "야간 진료 없음"
+  ]
+ },
+ "ChIJg4TtwnGjfDUReX-7ouOK9bk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "동물 종 언급 없는 호평 1건, 근거 부족"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "동물 종 언급 없는 호평 1건, 근거 부족"
+  },
+  "fp": "2ddf8362316f509b",
+  "summary": "귓병·피부병을 오래 치료한 보호자의 호평이 있는 병원",
+  "tags": [
+   "친절",
+   "섬세한 진료"
+  ]
+ },
+ "ChIJh1ayE0iifDURQnAmU2X6vjU": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 보호자 후기 다수, 친절하고 과잉진료 없다는 평"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 보호자 후기 대체로 좋음, 미용 상처 불만 1건"
+  },
+  "fp": "d198e4e07f85d371",
+  "summary": "이태원 일대 유명한 동네 병원으로 친절하다는 호평이 많은 곳",
+  "tags": [
+   "친절",
+   "과잉진료 없음",
+   "일요일 진료"
+  ]
+ },
+ "ChIJj9lvpmKhfDURHWC_YtI_2so": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d259180d5ac12e9d",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJmf4ghLCjfDURrAtAuRuc_zs": {
+  "cat": {
+   "fit": "보통",
+   "reason": "고양이 종 구분 없는 유선종양 수술 후기"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "강아지 과잉처방으로 트라우마를 받았다는 후기"
+  },
+  "fp": "5503ac8ef1e8d760",
+  "summary": "친절하고 깨끗하다는 평이 많지만 과잉진료 불만 후기도 있는 병원이다.",
+  "tags": [
+   "친절",
+   "깨끗한 시설",
+   "호텔 가능"
+  ]
+ },
+ "ChIJnVuRkJ-YfDUR5HTs1oD_pik": {
+  "cat": {
+   "fit": "주의",
+   "reason": "고양이 치아 오진과 전발치 불만 후기 있음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 전문성과 과잉진료 없음 호평 후기"
+  },
+  "fp": "b4c62026e25587df",
+  "summary": "강아지 진료에 과잉진료 없다는 후기가 있으나 고양이 치아 오진 불만도 있음.",
+  "tags": [
+   "과잉진료 없음",
+   "친절",
+   "오진 불만"
+  ]
+ },
+ "ChIJo72n2BGjfDURjZpZAT1SSGc": {
+  "cat": {
+   "fit": "전문",
+   "reason": "고양이 진료를 여러 후기에서 잘 봐준다고 칭찬함"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "583a203e25fb3e05",
+  "summary": "고양이 진료 칭찬과 과잉진찰 없음 평가가 많은 병원",
+  "tags": [
+   "친절",
+   "과잉진료 없음"
+  ]
+ },
+ "ChIJp6qGLWKifDURFXB8lsWGZcE": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d259180d5ac12e9d",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJpfnhZAqjfDURdKmh2B_EiVU": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "d7671cad290b11aa",
+  "summary": "앵무새와 햄스터 등 특수동물 진료 후기가 좋은 병원",
+  "tags": [
+   "친절",
+   "과잉진료 없음",
+   "예약제"
+  ]
+ },
+ "ChIJpx_h1OmjfDUR6ALwZgZ3eKg": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "4203d3cc7191ec57",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJq6qqqnmifDURXq3s6yvUNRs": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "냥이 전용병원이라는 후기와 호평이 있음"
+  },
+  "dog": {
+   "fit": "전문",
+   "reason": "강아지 디스크 침치료 후기 여럿, 호평"
+  },
+  "fp": "2d15bd9244b6bc66",
+  "summary": "침치료와 디스크 재활로 알려진 병원으로, 강아지 진료 후기가 특히 많고 친절함.",
+  "tags": [
+   "침치료",
+   "과잉진료 없음",
+   "경과 전화 확인"
+  ]
+ },
+ "ChIJr8Rdc3aifDURBCCIvO3kVjk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "f7292e16d888ec37",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJrcmItR-ifDURc4JqLF16YhQ": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 해외출국 절차 도움 후기 있음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 해외출국 서류·절차 도움 후기 다수"
+  },
+  "fp": "e2675eb5f523747c",
+  "summary": "해외 출국 서류와 절차를 챙겨주는 병원으로 후기 대부분 좋음.",
+  "tags": [
+   "해외출국 서류",
+   "상세 설명",
+   "실시간 연락"
+  ]
+ },
+ "ChIJsQNKbXiifDURnetZYjWRnDI": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "주의",
+   "reason": "중성화 수술 후 마취 부작용 사망 불만 후기"
+  },
+  "fp": "86e50fa5666e2d56",
+  "summary": "친절하다는 후기도 있으나 중성화 수술 후 사망 사고와 처방 대응 불만 후기가 있음.",
+  "tags": [
+   "수술 부작용 불만",
+   "친절",
+   "처방 거절 불만"
+  ]
+ },
+ "ChIJsXPkkcujfDURlh0FJJG9A_g": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 고양이 언급 없음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "골든리트리버 두 마리 견주의 정확한 진단 칭찬"
+  },
+  "fp": "a2ea6da22139ef3a",
+  "summary": "원장의 풍부한 경험과 정확한 진단으로 강아지 보호자에게 좋은 평을 받는 병원이다.",
+  "tags": [
+   "친절",
+   "정확한 진단"
+  ]
+ },
+ "ChIJt096WgCZfDURsqiws2zBaW8": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "9d97640f0868f834",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJtRdcgXWifDURZ9RtY80JJsk": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "37aba3d151f1cc49",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJtzrMMqGjfDURn5NULO0-BoA": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "전문",
+   "reason": "허리디스크·슬개골 등 강아지 치료 여러 건 호평"
+  },
+  "fp": "570bcf82000af379",
+  "summary": "강아지 질환 치료와 수술에 대한 호평이 많은 용산 동물병원",
+  "tags": [
+   "친절",
+   "과잉진료 없음",
+   "설명 솔직"
+  ]
+ },
+ "ChIJwWTtPzWifDURyewqMmXDeTI": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 보호자 3년 방문, 친절하다는 후기"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 심장병으로 다닌다는 만족 후기 있음"
+  },
+  "fp": "a39c87ee0c7c6f9b",
+  "summary": "오래된 병원으로 친절하고 꼼꼼한 진료와 미용 호평이 있음",
+  "tags": [
+   "친절",
+   "꼼꼼한 진료",
+   "주차장 없음"
+  ]
+ },
+ "ChIJwZo9r-ehfDURcWfi-JnEh_A": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "bdbead7f8d90cad1",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJwxwc1HWifDURNMi7F0o5Cro": {
+  "cat": {
+   "fit": "좋음",
+   "reason": "고양이 수술과 입원 치료 후기 모두 호평"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "강아지 이물질 제거 후기, 친절하고 꼼꼼함"
+  },
+  "fp": "e460e696e2f201dd",
+  "summary": "야간과 공휴일에도 진료하는 24시 병원으로, 설명이 자세하고 친절하다는 후기가 많음.",
+  "tags": [
+   "야간 진료",
+   "설명 꼼꼼",
+   "대기 김"
+  ]
+ },
+ "ChIJwy0ZzQ-jfDURpIY17TTJgfM": {
+  "cat": {
+   "fit": "보통",
+   "reason": "진료 칭찬은 있으나 동물 종 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "진료 칭찬은 있으나 동물 종 언급 없음"
+  },
+  "fp": "7e064c8616273d0e",
+  "summary": "진료와 수술을 잘하고 친절하다는 평이 많은 병원이다.",
+  "tags": [
+   "친절",
+   "진료·수술 호평",
+   "진료비 합리적"
+  ]
+ },
+ "ChIJxdBBy32hfDURIta0ml82L40": {
+  "cat": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "dog": {
+   "fit": "보통",
+   "reason": "후기에 언급 없음"
+  },
+  "fp": "8cd9173ef1d016a4",
+  "summary": "후기 없음",
+  "tags": []
+ },
+ "ChIJz_jbJV2ifDURK1l9ORAH79Q": {
+  "cat": {
+   "fit": "주의",
+   "reason": "치료 후 상태 악화·설명 부족 불만 후기 있음"
+  },
+  "dog": {
+   "fit": "좋음",
+   "reason": "푸들 보호자가 믿고 맡긴다고 칭찬함"
+  },
+  "fp": "8ec1641ac6cab10e",
+  "summary": "친절하고 진료비가 합리적이라는 평이 있으나 고양이 치료 불만 후기도 있다.",
+  "tags": [
+   "친절",
+   "진료비 합리적",
+   "고양이 치료 불만"
+  ]
+ }
+}

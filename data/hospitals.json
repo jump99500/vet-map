@@ -1,7 +1,44 @@
 {
  "area": "용산구",
- "updated": "2026-11-28T15:44Z",
+ "updated": "2026-11-28T15:58Z",
  "hospitals": [
+  {
+   "id": "ChIJ79bibU-ifDUR2TL7xlroM0I",
+   "name": "한사랑동물병원",
+   "address": "서울특별시 용산구 신흥로 36-1 1층",
+   "lat": 37.5416691,
+   "lng": 126.9873793,
+   "rating": 4.9,
+   "reviews": 27,
+   "phone": "02-749-8275",
+   "google": "https://maps.google.com/?cid=4770411906898539225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 11:00 ~ 오후 8:00",
+    "화요일: 오전 11:00 ~ 오후 8:00",
+    "수요일: 휴무일",
+    "목요일: 오전 11:00 ~ 오후 8:00",
+    "금요일: 오전 11:00 ~ 오후 8:00",
+    "토요일: 오전 11:00 ~ 오후 6:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [
+    "과잉진료 없음",
+    "실력 좋음",
+    "예약제"
+   ],
+   "summary": "고양이 환자가 많고 실력과 과잉진료 없는 진료로 신뢰받는 병원이다.",
+   "dog": {
+    "score": 68,
+    "fit": "보통",
+    "reason": "개 진료 언급은 있으나 평가 근거 부족"
+   },
+   "cat": {
+    "score": 88,
+    "fit": "전문",
+    "reason": "고양이 환자가 많고 여러 후기가 칭찬함"
+   }
+  },
   {
    "id": "ChIJrcmItR-ifDURc4JqLF16YhQ",
    "name": "BADA Animal Hospital",
@@ -23,51 +60,95 @@
     "일요일: 오전 10:00 ~ 오후 4:00"
    ],
    "tags": [
-    "일요일 진료"
+    "일요일 진료",
+    "해외출국 서류",
+    "상세 설명",
+    "실시간 연락"
    ],
-   "summary": "",
+   "summary": "해외 출국 서류와 절차를 챙겨주는 병원으로 후기 대부분 좋음.",
    "dog": {
-    "score": 77,
-    "fit": "보통",
-    "reason": ""
+    "score": 87,
+    "fit": "좋음",
+    "reason": "강아지 해외출국 서류·절차 도움 후기 다수"
    },
    "cat": {
-    "score": 77,
-    "fit": "보통",
-    "reason": ""
+    "score": 87,
+    "fit": "좋음",
+    "reason": "고양이 해외출국 절차 도움 후기 있음"
    }
   },
   {
-   "id": "ChIJ79bibU-ifDUR2TL7xlroM0I",
-   "name": "한사랑동물병원",
-   "address": "서울특별시 용산구 신흥로 36-1 1층",
-   "lat": 37.5416691,
-   "lng": 126.9873793,
-   "rating": 4.9,
-   "reviews": 27,
-   "phone": "02-749-8275",
-   "google": "https://maps.google.com/?cid=4770411906898539225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
+   "id": "ChIJVW4Hlk-ifDUR-6S9KgvrkaI",
+   "name": "퍼스동물병원",
+   "address": "서울특별시 용산구 신흥로 54",
+   "lat": 37.543073,
+   "lng": 126.98780499999998,
+   "rating": 4.7,
+   "reviews": 67,
+   "phone": "02-790-7508",
+   "google": "https://maps.google.com/?cid=11714402538961609979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://www.facebook.com/perthamc/",
    "hours": [
-    "월요일: 오전 11:00 ~ 오후 8:00",
-    "화요일: 오전 11:00 ~ 오후 8:00",
-    "수요일: 휴무일",
-    "목요일: 오전 11:00 ~ 오후 8:00",
-    "금요일: 오전 11:00 ~ 오후 8:00",
-    "토요일: 오전 11:00 ~ 오후 6:00",
+    "월요일: 오전 10:00 ~ 오후 7:00",
+    "화요일: 오전 10:00 ~ 오후 7:00",
+    "수요일: 오전 10:00 ~ 오후 7:00",
+    "목요일: 오전 10:00 ~ 오후 7:00",
+    "금요일: 오전 10:00 ~ 오후 7:00",
+    "토요일: 오전 10:00 ~ 오후 7:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "친절",
+    "과잉진료 없음",
+    "예약 어려움"
+   ],
+   "summary": "강아지 보호자들에게 실력과 애정을 크게 칭찬받는 병원이다.",
    "dog": {
-    "score": 68,
+    "score": 84,
+    "fit": "전문",
+    "reason": "강아지 진료를 칭찬하는 후기가 여러 개 있음"
+   },
+   "cat": {
+    "score": 64,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJq6qqqnmifDURXq3s6yvUNRs",
+   "name": "마음을나누는동물병원",
+   "address": "서울특별시 서대문구 신촌로35길 10",
+   "lat": 37.557797799999996,
+   "lng": 126.9554328,
+   "rating": 4.6,
+   "reviews": 31,
+   "phone": "02-365-7582",
+   "google": "https://maps.google.com/?cid=1960706497896557918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://m.cafe.naver.com/ca-fe/manadong",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 6:00",
+    "화요일: 오전 10:00 ~ 오후 6:00",
+    "수요일: 오전 10:00 ~ 오후 6:00",
+    "목요일: 휴무일",
+    "금요일: 오전 10:00 ~ 오후 6:00",
+    "토요일: 오전 10:00 ~ 오후 5:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [
+    "침치료",
+    "과잉진료 없음",
+    "경과 전화 확인"
+   ],
+   "summary": "침치료와 디스크 재활로 알려진 병원으로, 강아지 진료 후기가 특히 많고 친절함.",
+   "dog": {
+    "score": 78,
+    "fit": "전문",
+    "reason": "강아지 디스크 침치료 후기 여럿, 호평"
    },
    "cat": {
     "score": 68,
-    "fit": "보통",
-    "reason": ""
+    "fit": "좋음",
+    "reason": "냥이 전용병원이라는 후기와 호평이 있음"
    }
   },
   {
@@ -91,121 +172,58 @@
     "일요일: 오전 9:30 ~ 오후 6:30"
    ],
    "tags": [
-    "일요일 진료"
+    "일요일 진료",
+    "설명 꼼꼼",
+    "친절",
+    "안과 진료"
    ],
-   "summary": "",
+   "summary": "마포 안과 전문 동물병원으로, 눈 진료 설명과 정밀 검사가 꼼꼼하다는 후기가 많음.",
    "dog": {
-    "score": 64,
-    "fit": "보통",
-    "reason": ""
+    "score": 74,
+    "fit": "좋음",
+    "reason": "강아지 검진 후기 있고 만족도 높음"
    },
    "cat": {
     "score": 64,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
-   "id": "ChIJ-RmZ8LWZfDURBDHd2Hhngvc",
-   "name": "링크동물의료센터",
-   "address": "서울특별시 서대문구 신촌로 209 링크동물의료센터",
-   "lat": 37.5571583,
-   "lng": 126.9492609,
-   "rating": 4.9,
-   "reviews": 14,
-   "phone": "02-393-7577",
-   "google": "https://maps.google.com/?cid=17834931243072696580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "http://linkamc.kr/",
+   "id": "ChIJFfqvZUqjKaARYre_U0_TcQo",
+   "name": "아떼꼬떼 동물병원",
+   "address": "서울특별시 마포구 대흥로 183 제상가 2동 제201호, 202호",
+   "lat": 37.5551075,
+   "lng": 126.94552850000001,
+   "rating": 5,
+   "reviews": 2,
+   "phone": "02-2088-5055",
+   "google": "https://maps.google.com/?cid=752614950408533858&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://atescotes.co.kr/",
    "hours": [
-    "월요일: 오전 9:00 ~ 오후 9:00",
-    "화요일: 오전 9:00 ~ 오후 9:00",
-    "수요일: 오전 9:00 ~ 오후 9:00",
-    "목요일: 오전 9:00 ~ 오후 9:00",
-    "금요일: 오전 9:00 ~ 오후 9:00",
-    "토요일: 오전 9:00 ~ 오후 9:00",
-    "일요일: 오전 9:00 ~ 오후 6:00"
-   ],
-   "tags": [
-    "일요일 진료"
-   ],
-   "summary": "",
-   "dog": {
-    "score": 64,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 64,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJVW4Hlk-ifDUR-6S9KgvrkaI",
-   "name": "퍼스동물병원",
-   "address": "서울특별시 용산구 신흥로 54",
-   "lat": 37.543073,
-   "lng": 126.98780499999998,
-   "rating": 4.7,
-   "reviews": 67,
-   "phone": "02-790-7508",
-   "google": "https://maps.google.com/?cid=11714402538961609979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "https://www.facebook.com/perthamc/",
-   "hours": [
-    "월요일: 오전 10:00 ~ 오후 7:00",
-    "화요일: 오전 10:00 ~ 오후 7:00",
-    "수요일: 오전 10:00 ~ 오후 7:00",
-    "목요일: 오전 10:00 ~ 오후 7:00",
-    "금요일: 오전 10:00 ~ 오후 7:00",
-    "토요일: 오전 10:00 ~ 오후 7:00",
+    "월요일: 오후 2:00~5:00, 오후 6:00~9:00",
+    "화요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~7:00",
+    "수요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~7:00",
+    "목요일: 휴무일",
+    "금요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~7:00",
+    "토요일: 오전 9:00 ~ 오후 4:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 64,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 64,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJmf4ghLCjfDURrAtAuRuc_zs",
-   "name": "달래동물의료센터",
-   "address": "서울특별시 용산구 한남동 프라자 76 2층 달래동물의료센터",
-   "lat": 37.5355035,
-   "lng": 127.00653909999998,
-   "rating": 4.7,
-   "reviews": 29,
-   "phone": "02-794-1255",
-   "google": "https://maps.google.com/?cid=4323345810184997804&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [
-    "월요일: 오전 10:00 ~ 오후 9:00",
-    "화요일: 오전 10:00 ~ 오후 9:00",
-    "수요일: 오전 10:00 ~ 오후 9:00",
-    "목요일: 오전 10:00 ~ 오후 9:00",
-    "금요일: 오전 10:00 ~ 오후 9:00",
-    "토요일: 오전 10:00 ~ 오후 9:00",
-    "일요일: 오후 1:00~6:00"
-   ],
    "tags": [
-    "일요일 진료"
+    "과잉진료 없음",
+    "설명 꼼꼼",
+    "Fear Free 인증"
    ],
-   "summary": "",
+   "summary": "고양이 치료를 체계적으로 하고 과잉진료 없이 설명해 준다는 후기가 여러 개 있음.",
    "dog": {
-    "score": 61,
+    "score": 53,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
-    "score": 61,
-    "fit": "보통",
-    "reason": ""
+    "score": 73,
+    "fit": "전문",
+    "reason": "고양이 치료를 여러 후기가 특히 칭찬"
    }
   },
   {
@@ -220,108 +238,20 @@
    "google": "https://maps.google.com/?cid=17871336177408482710&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "",
    "hours": [],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "친절",
+    "정확한 진단"
+   ],
+   "summary": "원장의 풍부한 경험과 정확한 진단으로 강아지 보호자에게 좋은 평을 받는 병원이다.",
    "dog": {
+    "score": 71,
+    "fit": "좋음",
+    "reason": "골든리트리버 두 마리 견주의 정확한 진단 칭찬"
+   },
+   "cat": {
     "score": 61,
     "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 61,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJB0NPILejfDURlagNFwc8twI",
-   "name": "한남동물병원",
-   "address": "서울특별시 용산구 한남동",
-   "lat": 37.5323764,
-   "lng": 127.0052674,
-   "rating": 5,
-   "reviews": 6,
-   "phone": "02-793-9230",
-   "google": "https://maps.google.com/?cid=195691109963114645&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [
-    "월요일: 오전 11:00 ~ 오후 5:30",
-    "화요일: 오전 11:00 ~ 오후 5:30",
-    "수요일: 오전 11:00 ~ 오후 5:30",
-    "목요일: 오전 11:00 ~ 오후 5:30",
-    "금요일: 오전 11:00 ~ 오후 5:30",
-    "토요일: 오전 11:00 ~ 오후 5:30",
-    "일요일: 휴무일"
-   ],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 60,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 60,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJWyQpiQ6ifDURVbN88jp7qIU",
-   "name": "효창동물병원",
-   "address": "서울특별시 용산구 효창동 70-11",
-   "lat": 37.5392601,
-   "lng": 126.9618608,
-   "rating": 4.7,
-   "reviews": 18,
-   "phone": "02-711-4527",
-   "google": "https://maps.google.com/?cid=9631083296238383957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 59,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 59,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJq6qqqnmifDURXq3s6yvUNRs",
-   "name": "마음을나누는동물병원",
-   "address": "서울특별시 서대문구 신촌로35길 10",
-   "lat": 37.557797799999996,
-   "lng": 126.9554328,
-   "rating": 4.6,
-   "reviews": 31,
-   "phone": "02-365-7582",
-   "google": "https://maps.google.com/?cid=1960706497896557918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "https://m.cafe.naver.com/ca-fe/manadong",
-   "hours": [
-    "월요일: 오전 10:00 ~ 오후 6:00",
-    "화요일: 오전 10:00 ~ 오후 6:00",
-    "수요일: 오전 10:00 ~ 오후 6:00",
-    "목요일: 휴무일",
-    "금요일: 오전 10:00 ~ 오후 6:00",
-    "토요일: 오전 10:00 ~ 오후 5:00",
-    "일요일: 휴무일"
-   ],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 58,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 58,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 고양이 언급 없음"
    }
   },
   {
@@ -344,52 +274,83 @@
     "토요일: 오전 10:00 ~ 오후 8:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "설명 꼼꼼",
+    "미용 호평",
+    "조용함"
+   ],
+   "summary": "원장의 상세한 설명과 미용 실력이 칭찬받는 동네 병원이다.",
    "dog": {
-    "score": 58,
-    "fit": "보통",
-    "reason": ""
+    "score": 68,
+    "fit": "좋음",
+    "reason": "미용과 상세 설명을 칭찬한 강아지 후기 있음"
    },
    "cat": {
-    "score": 58,
-    "fit": "보통",
-    "reason": ""
+    "score": 68,
+    "fit": "좋음",
+    "reason": "고양이 중성화 후기가 친절하고 편하다고 평가"
    }
   },
   {
-   "id": "ChIJ3aOaLwOjfDURP0mFsLzJObU",
-   "name": "한남심장내과동물병원(Hannam Cardiology & Internal Medicine Animal Hospital)",
-   "address": "서울특별시 용산구 독서당로 46 111,112호",
-   "lat": 37.5321777,
-   "lng": 127.00727449999998,
-   "rating": 5,
-   "reviews": 4,
-   "phone": "02-6085-4777",
-   "google": "https://maps.google.com/?cid=13058690406790023487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "http://hannamheart.com/",
+   "id": "ChIJtzrMMqGjfDURn5NULO0-BoA",
+   "name": "에스동물병원",
+   "address": "서울특별시 용산구 서빙고로 17 용산센트럴파크 몰 1층 146호",
+   "lat": 37.5250773,
+   "lng": 126.967788,
+   "rating": 4.3,
+   "reviews": 11,
+   "phone": "02-797-7975",
+   "google": "https://maps.google.com/?cid=9225130075086951327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "https://blog.naver.com/sanimalclinic",
    "hours": [
-    "월요일: 오전 9:30 ~ 오후 7:00",
-    "화요일: 오전 9:30 ~ 오후 7:00",
-    "수요일: 오전 9:30 ~ 오후 7:00",
-    "목요일: 오전 9:30 ~ 오후 7:00",
-    "금요일: 오전 9:30 ~ 오후 7:00",
-    "토요일: 오전 9:30 ~ 오후 7:00",
-    "일요일: 오전 9:30 ~ 오후 7:00"
+    "월요일: 오전 10:00 ~ 오후 8:00",
+    "화요일: 오전 10:00 ~ 오후 8:00",
+    "수요일: 오전 10:00 ~ 오후 8:00",
+    "목요일: 오전 10:00 ~ 오후 8:00",
+    "금요일: 오전 10:00 ~ 오후 8:00",
+    "토요일: 오전 10:00 ~ 오후 3:00",
+    "일요일: 휴무일"
    ],
    "tags": [
-    "일요일 진료"
+    "친절",
+    "과잉진료 없음",
+    "설명 솔직"
    ],
-   "summary": "",
+   "summary": "강아지 질환 치료와 수술에 대한 호평이 많은 용산 동물병원",
    "dog": {
-    "score": 57,
-    "fit": "보통",
-    "reason": ""
+    "score": 67,
+    "fit": "전문",
+    "reason": "허리디스크·슬개골 등 강아지 치료 여러 건 호평"
    },
    "cat": {
-    "score": 57,
+    "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJafUsJbCjfDURIIyvmmYToCw",
+   "name": "(주)쿨캣츠클럽",
+   "address": "서울특별시 용산구 한남동 713-2번지 1층",
+   "lat": 37.5372352,
+   "lng": 127.0059508,
+   "rating": null,
+   "reviews": 0,
+   "phone": "",
+   "google": "https://maps.google.com/?cid=3215591465345322016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "후기 없음",
+   "dog": {
+    "score": 37,
+    "fit": "주의",
+    "reason": "고양이 전문으로 보여 강아지 진료 근거 없음"
+   },
+   "cat": {
+    "score": 67,
+    "fit": "전문",
+    "reason": "이름상 고양이 전문 병원으로 보임"
    }
   },
   {
@@ -412,42 +373,21 @@
     "토요일: 오전 10:00 ~ 오후 5:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "노령견 검진 프로그램",
+    "원장 친절",
+    "채광 좋음"
+   ],
+   "summary": "잠원역 근처 새로 문을 연 병원으로, 깔끔하고 검진 상담이 체계적이라는 후기가 많다.",
    "dog": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
+    "score": 65,
+    "fit": "좋음",
+    "reason": "노령견 검진 상담 만족, 후기 대체로 좋음"
    },
    "cat": {
     "score": 55,
     "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJe2q_b8GjfDURkXmnDP5Ekag",
-   "name": "리즈동물병원",
-   "address": "서울특별시 서초구 잠원동 49-8",
-   "lat": 37.521223,
-   "lng": 127.0151286,
-   "rating": 4.8,
-   "reviews": 5,
-   "phone": "02-535-7579",
-   "google": "https://maps.google.com/?cid=12146565527919622545&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -471,18 +411,21 @@
     "일요일: 오전 9:00 ~ 오후 6:00"
    ],
    "tags": [
+    "일요일 진료",
+    "친절",
+    "과잉진료 없음",
     "일요일 진료"
    ],
-   "summary": "",
+   "summary": "이태원 일대 유명한 동네 병원으로 친절하다는 호평이 많은 곳",
    "dog": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
+    "score": 65,
+    "fit": "좋음",
+    "reason": "강아지 보호자 후기 대체로 좋음, 미용 상처 불만 1건"
    },
    "cat": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
+    "score": 65,
+    "fit": "좋음",
+    "reason": "고양이 보호자 후기 다수, 친절하고 과잉진료 없다는 평"
    }
   },
   {
@@ -506,51 +449,21 @@
     "일요일: 오전 9:30 ~ 오후 10:00"
    ],
    "tags": [
-    "일요일 진료"
+    "일요일 진료",
+    "365일 운영",
+    "CT 등 장비",
+    "친절"
    ],
-   "summary": "",
+   "summary": "새로 문을 연 깔끔한 병원으로 장비와 응급 대응을 갖추고 친절하다는 평이다.",
    "dog": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
+    "score": 65,
+    "fit": "좋음",
+    "reason": "댕댕이 건강검진 후기, 겁 많은 아이 편안히 진료"
    },
    "cat": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJazmpiqSYfDURqWwOdg4bxSI",
-   "name": "굿모닝동물병원#반려동물내과,외과#변려동물안과#마포구동물병원",
-   "address": "서울특별시 마포구 독막로 295 삼부골든타워",
-   "lat": 37.5445091,
-   "lng": 126.94594550000001,
-   "rating": 4.8,
-   "reviews": 5,
-   "phone": "02-711-3375",
-   "google": "https://maps.google.com/?cid=2505438516625697961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [
-    "월요일: 오전 10:00 ~ 오후 8:00",
-    "화요일: 오전 10:00 ~ 오후 8:00",
-    "수요일: 오전 10:00 ~ 오후 8:00",
-    "목요일: 오전 10:00 ~ 오후 8:00",
-    "금요일: 오전 10:00 ~ 오후 8:00",
-    "토요일: 오전 10:00 ~ 오후 4:00",
-    "일요일: 휴무일"
-   ],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
+    "score": 65,
+    "fit": "좋음",
+    "reason": "예민한 고양이 대기 공간 마련을 칭찬한 후기"
    }
   },
   {
@@ -573,50 +486,21 @@
     "토요일: 오전 10:00 ~ 오후 5:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJpfnhZAqjfDURdKmh2B_EiVU",
-   "name": "오석헌동물병원",
-   "address": "서울특별시 성동구 독서당로 223 래미안옥수리버젠 상가동 1층",
-   "lat": 37.544233399999996,
-   "lng": 127.0153652,
-   "rating": 4.5,
-   "reviews": 42,
-   "phone": "02-6402-0301",
-   "google": "https://maps.google.com/?cid=6163673206090738036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [
-    "월요일: 오전 10:00 ~ 오후 8:00",
-    "화요일: 오전 10:00 ~ 오후 8:00",
-    "수요일: 오전 10:00 ~ 오후 8:00",
-    "목요일: 오전 10:00 ~ 오후 8:00",
-    "금요일: 오전 10:00 ~ 오후 8:00",
-    "토요일: 오전 10:00 ~ 오후 6:00",
-    "일요일: 휴무일"
+   "tags": [
+    "친절",
+    "설명 꼼꼼",
+    "원장 동물 사랑"
    ],
-   "tags": [],
-   "summary": "",
+   "summary": "원장이 동물을 아끼고 꼼꼼히 봐준다는 후기가 많은 병원이다.",
    "dog": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
+    "score": 65,
+    "fit": "좋음",
+    "reason": "강아지 보호자가 꾸준히 이용하며 칭찬함"
    },
    "cat": {
     "score": 55,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -639,100 +523,87 @@
     "토요일: 오전 9:00 ~ 오후 7:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 55,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJ25PXytyjfDURGYtx3VS_eRE",
-   "name": "이상록동물병원",
-   "address": "서울특별시 서초구 잠원동 50-5",
-   "lat": 37.516081,
-   "lng": 127.0145084,
-   "rating": 5,
-   "reviews": 2,
-   "phone": "02-533-5505",
-   "google": "https://maps.google.com/?cid=1259247942040128281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJT836uw-ifDURtoOixwGjv1E",
-   "name": "원효종합동물병원",
-   "address": "서울특별시 용산구 원효로2가 30-4",
-   "lat": 37.5364057,
-   "lng": 126.96314029999998,
-   "rating": 5,
-   "reviews": 2,
-   "phone": "02-719-7070",
-   "google": "https://maps.google.com/?cid=5890606065663509430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJFfqvZUqjKaARYre_U0_TcQo",
-   "name": "아떼꼬떼 동물병원",
-   "address": "서울특별시 마포구 대흥로 183 제상가 2동 제201호, 202호",
-   "lat": 37.5551075,
-   "lng": 126.94552850000001,
-   "rating": 5,
-   "reviews": 2,
-   "phone": "02-2088-5055",
-   "google": "https://maps.google.com/?cid=752614950408533858&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "https://atescotes.co.kr/",
-   "hours": [
-    "월요일: 오후 2:00~5:00, 오후 6:00~9:00",
-    "화요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~7:00",
-    "수요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~7:00",
-    "목요일: 휴무일",
-    "금요일: 오전 10:00 ~ 오후 1:00, 오후 2:00~7:00",
-    "토요일: 오전 9:00 ~ 오후 4:00",
-    "일요일: 휴무일"
+   "tags": [
+    "줄기세포 전문",
+    "깔끔함",
+    "미용 병행 냄새"
    ],
-   "tags": [],
-   "summary": "",
+   "summary": "줄기세포 치료 전문 병원으로 강아지 후기는 좋지만 고양이 불만 후기가 있음",
    "dog": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
+    "score": 65,
+    "fit": "좋음",
+    "reason": "강아지 줄기세포 치료 후기가 긍정적임"
    },
    "cat": {
-    "score": 53,
+    "score": 45,
+    "fit": "주의",
+    "reason": "고양이 강압적 처치로 스트레스 받았다는 불만 후기 있음"
+   }
+  },
+  {
+   "id": "ChIJo72n2BGjfDURjZpZAT1SSGc",
+   "name": "웰펫동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.5542127,
+   "lng": 127.01143729999998,
+   "rating": 4.2,
+   "reviews": 9,
+   "phone": "02-2256-7582",
+   "google": "https://maps.google.com/?cid=7442288806198876813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [
+    "친절",
+    "과잉진료 없음"
+   ],
+   "summary": "고양이 진료 칭찬과 과잉진찰 없음 평가가 많은 병원",
+   "dog": {
+    "score": 45,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
+   },
+   "cat": {
+    "score": 65,
+    "fit": "전문",
+    "reason": "고양이 진료를 여러 후기에서 잘 봐준다고 칭찬함"
+   }
+  },
+  {
+   "id": "ChIJ-RmZ8LWZfDURBDHd2Hhngvc",
+   "name": "링크동물의료센터",
+   "address": "서울특별시 서대문구 신촌로 209 링크동물의료센터",
+   "lat": 37.5571583,
+   "lng": 126.9492609,
+   "rating": 4.9,
+   "reviews": 14,
+   "phone": "02-393-7577",
+   "google": "https://maps.google.com/?cid=17834931243072696580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://linkamc.kr/",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 9:00",
+    "화요일: 오전 9:00 ~ 오후 9:00",
+    "수요일: 오전 9:00 ~ 오후 9:00",
+    "목요일: 오전 9:00 ~ 오후 9:00",
+    "금요일: 오전 9:00 ~ 오후 9:00",
+    "토요일: 오전 9:00 ~ 오후 9:00",
+    "일요일: 오전 9:00 ~ 오후 6:00"
+   ],
+   "tags": [
+    "일요일 진료",
+    "친절",
+    "설명 꼼꼼",
+    "과잉진료 없음"
+   ],
+   "summary": "친절하고 진료 설명을 잘해준다는 후기가 많고 과잉진료가 적다는 평이 있음.",
+   "dog": {
+    "score": 64,
+    "fit": "보통",
+    "reason": "후기에 종 언급 없음"
+   },
+   "cat": {
+    "score": 64,
+    "fit": "보통",
+    "reason": "후기에 종 언급 없음"
    }
   },
   {
@@ -755,17 +626,21 @@
     "토요일: 오전 10:00 ~ 오후 4:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "토끼 진료",
+    "오래 다니는 단골",
+    "혼내는 편"
+   ],
+   "summary": "토끼 진료로 알려진 병원이며 고양이도 정성껏 진료한다는 후기가 있음.",
    "dog": {
     "score": 53,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
+    "score": 63,
+    "fit": "좋음",
+    "reason": "고양이 진료 후기 여러 개, 정성껏 진료한다는 평"
    }
   },
   {
@@ -780,78 +655,23 @@
    "google": "https://maps.google.com/?cid=16950368604919057633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "",
    "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJRTiQyXSifDUR4P2IzwFyU5E",
-   "name": "CT종합동물병원",
-   "address": "대한민국 서울특별시",
-   "lat": 37.546614999999996,
-   "lng": 126.95747250000001,
-   "rating": 5,
-   "reviews": 2,
-   "phone": "02-6375-0075",
-   "google": "https://maps.google.com/?cid=10471838910668930528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJwy0ZzQ-jfDURpIY17TTJgfM",
-   "name": "미래지동물의료센터",
-   "address": "서울특별시 중구 신당2동 다산로 107",
-   "lat": 37.5536414,
-   "lng": 127.0096041,
-   "rating": 4.5,
-   "reviews": 13,
-   "phone": "02-2233-7574",
-   "google": "https://maps.google.com/?cid=17546526852367353508&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [
-    "월요일: 24시간 영업",
-    "화요일: 24시간 영업",
-    "수요일: 24시간 영업",
-    "목요일: 24시간 영업",
-    "금요일: 24시간 영업",
-    "토요일: 24시간 영업",
-    "일요일: 24시간 영업"
-   ],
    "tags": [
-    "24시",
-    "일요일 진료"
+    "친절",
+    "설명 꼼꼼",
+    "과잉진료 없음",
+    "주차 편리",
+    "대기 김"
    ],
-   "summary": "",
+   "summary": "친절하고 설명이 자세하며 과잉진료가 없다는 평이 많으나 최근 부정 후기도 있는 병원.",
    "dog": {
     "score": 53,
     "fit": "보통",
-    "reason": ""
+    "reason": "강아지 진료에 대한 구체적 언급 없음"
    },
    "cat": {
-    "score": 53,
-    "fit": "보통",
-    "reason": ""
+    "score": 63,
+    "fit": "좋음",
+    "reason": "고양이 진료실이 따로 있고 설명이 자세하다는 후기"
    }
   },
   {
@@ -874,17 +694,21 @@
     "토요일: 오전 9:00 ~ 오후 7:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "친절",
+    "꼼꼼한 진료",
+    "주차장 없음"
+   ],
+   "summary": "오래된 병원으로 친절하고 꼼꼼한 진료와 미용 호평이 있음",
    "dog": {
-    "score": 51,
-    "fit": "보통",
-    "reason": ""
+    "score": 61,
+    "fit": "좋음",
+    "reason": "강아지 심장병으로 다닌다는 만족 후기 있음"
    },
    "cat": {
-    "score": 51,
-    "fit": "보통",
-    "reason": ""
+    "score": 61,
+    "fit": "좋음",
+    "reason": "고양이 보호자 3년 방문, 친절하다는 후기"
    }
   },
   {
@@ -909,18 +733,677 @@
    ],
    "tags": [
     "24시",
-    "일요일 진료"
+    "일요일 진료",
+    "친절",
+    "설명 꼼꼼",
+    "가격 부담"
    ],
-   "summary": "",
+   "summary": "친절하고 세심한 설명으로 신뢰를 얻는 분과별 진료 병원이며 비용은 다소 높은 편이다.",
    "dog": {
-    "score": 51,
-    "fit": "보통",
-    "reason": ""
+    "score": 61,
+    "fit": "좋음",
+    "reason": "강아지 구강종양 수술 후기, 설명과 친절 칭찬"
    },
    "cat": {
+    "score": 61,
+    "fit": "좋음",
+    "reason": "고양이 4마리 단골 후기, 친절과 꼼꼼함 칭찬"
+   }
+  },
+  {
+   "id": "ChIJmf4ghLCjfDURrAtAuRuc_zs",
+   "name": "달래동물의료센터",
+   "address": "서울특별시 용산구 한남동 프라자 76 2층 달래동물의료센터",
+   "lat": 37.5355035,
+   "lng": 127.00653909999998,
+   "rating": 4.7,
+   "reviews": 29,
+   "phone": "02-794-1255",
+   "google": "https://maps.google.com/?cid=4323345810184997804&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 9:00",
+    "화요일: 오전 10:00 ~ 오후 9:00",
+    "수요일: 오전 10:00 ~ 오후 9:00",
+    "목요일: 오전 10:00 ~ 오후 9:00",
+    "금요일: 오전 10:00 ~ 오후 9:00",
+    "토요일: 오전 10:00 ~ 오후 9:00",
+    "일요일: 오후 1:00~6:00"
+   ],
+   "tags": [
+    "일요일 진료",
+    "친절",
+    "깨끗한 시설",
+    "호텔 가능"
+   ],
+   "summary": "친절하고 깨끗하다는 평이 많지만 과잉진료 불만 후기도 있는 병원이다.",
+   "dog": {
     "score": 51,
+    "fit": "주의",
+    "reason": "강아지 과잉처방으로 트라우마를 받았다는 후기"
+   },
+   "cat": {
+    "score": 61,
     "fit": "보통",
-    "reason": ""
+    "reason": "고양이 종 구분 없는 유선종양 수술 후기"
+   }
+  },
+  {
+   "id": "ChIJG3P-UOGjfDUR6RiF3NeLPz8",
+   "name": "더베이스 동물피부과병원",
+   "address": "서울특별시 용산구 한강대로 95 래미안용산 더 센트럴 B동 지하 2층 263호",
+   "lat": 37.5296477,
+   "lng": 126.9672785,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-6954-0175",
+   "google": "https://maps.google.com/?cid=4557515107156170985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://thebasevd.co.kr/",
+   "hours": [
+    "월요일: 오전 2:30 ~ 오후 6:30",
+    "화요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
+    "수요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
+    "목요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
+    "금요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
+    "토요일: 오전 9:30 ~ 오후 2:30",
+    "일요일: 휴무일"
+   ],
+   "tags": [
+    "설명 꼼꼼",
+    "과잉진료 없음",
+    "피부 전문"
+   ],
+   "summary": "피부 전문 동물병원으로 검사 결과를 사진과 함께 자세히 설명해줌",
+   "dog": {
+    "score": 60,
+    "fit": "좋음",
+    "reason": "반려견 피부 질환 원정 후 만족, 설명 꼼꼼하다는 후기"
+   },
+   "cat": {
+    "score": 50,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJB0NPILejfDURlagNFwc8twI",
+   "name": "한남동물병원",
+   "address": "서울특별시 용산구 한남동",
+   "lat": 37.5323764,
+   "lng": 127.0052674,
+   "rating": 5,
+   "reviews": 6,
+   "phone": "02-793-9230",
+   "google": "https://maps.google.com/?cid=195691109963114645&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 11:00 ~ 오후 5:30",
+    "화요일: 오전 11:00 ~ 오후 5:30",
+    "수요일: 오전 11:00 ~ 오후 5:30",
+    "목요일: 오전 11:00 ~ 오후 5:30",
+    "금요일: 오전 11:00 ~ 오후 5:30",
+    "토요일: 오전 11:00 ~ 오후 5:30",
+    "일요일: 휴무일"
+   ],
+   "tags": [
+    "친절",
+    "경험 많음"
+   ],
+   "summary": "오래 병원을 운영한 원장님이 친절하다는 후기가 많은 동네 병원",
+   "dog": {
+    "score": 60,
+    "fit": "보통",
+    "reason": "동물 종 명시 없는 호평, 근거 부족"
+   },
+   "cat": {
+    "score": 60,
+    "fit": "보통",
+    "reason": "동물 종 명시 없는 호평, 근거 부족"
+   }
+  },
+  {
+   "id": "ChIJQ-3Yqj-ZfDUR2muhFw_qkAc",
+   "name": "힐링동물병원 & 건강검진센터",
+   "address": "서울특별시 마포구 백범로31길 7 101동 104호",
+   "lat": 37.545170899999995,
+   "lng": 126.9487968,
+   "rating": 5,
+   "reviews": 1,
+   "phone": "02-713-8275",
+   "google": "https://maps.google.com/?cid=545192905453693914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://healingah.com/",
+   "hours": [
+    "월요일: 오전 9:30 ~ 오후 8:00",
+    "화요일: 오전 9:30 ~ 오후 8:00",
+    "수요일: 오전 9:30 ~ 오후 8:00",
+    "목요일: 오전 9:30 ~ 오후 8:00",
+    "금요일: 오전 9:30 ~ 오후 8:00",
+    "토요일: 오전 9:30 ~ 오후 6:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [
+    "설명 꼼꼼",
+    "수술 후 사진 공유",
+    "투약 보조"
+   ],
+   "summary": "고양이 유선종양 수술을 꼼꼼히 처치하고 회복 과정을 상세히 챙긴 병원이다.",
+   "dog": {
+    "score": 50,
+    "fit": "보통",
+    "reason": "후기에 강아지 언급 없음"
+   },
+   "cat": {
+    "score": 60,
+    "fit": "좋음",
+    "reason": "고양이 유선종양 수술과 상세한 설명 칭찬"
+   }
+  },
+  {
+   "id": "ChIJWyQpiQ6ifDURVbN88jp7qIU",
+   "name": "효창동물병원",
+   "address": "서울특별시 용산구 효창동 70-11",
+   "lat": 37.5392601,
+   "lng": 126.9618608,
+   "rating": 4.7,
+   "reviews": 18,
+   "phone": "02-711-4527",
+   "google": "https://maps.google.com/?cid=9631083296238383957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [
+    "수술 판단 빠름",
+    "수술비 저렴",
+    "대기 김"
+   ],
+   "summary": "강아지 종양 수술 칭찬과 거친 보정 불만이 엇갈리는 병원.",
+   "dog": {
+    "score": 49,
+    "fit": "주의",
+    "reason": "거친 보정과 태도 불만 후기 있음"
+   },
+   "cat": {
+    "score": 59,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJ3aOaLwOjfDURP0mFsLzJObU",
+   "name": "한남심장내과동물병원(Hannam Cardiology & Internal Medicine Animal Hospital)",
+   "address": "서울특별시 용산구 독서당로 46 111,112호",
+   "lat": 37.5321777,
+   "lng": 127.00727449999998,
+   "rating": 5,
+   "reviews": 4,
+   "phone": "02-6085-4777",
+   "google": "https://maps.google.com/?cid=13058690406790023487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://hannamheart.com/",
+   "hours": [
+    "월요일: 오전 9:30 ~ 오후 7:00",
+    "화요일: 오전 9:30 ~ 오후 7:00",
+    "수요일: 오전 9:30 ~ 오후 7:00",
+    "목요일: 오전 9:30 ~ 오후 7:00",
+    "금요일: 오전 9:30 ~ 오후 7:00",
+    "토요일: 오전 9:30 ~ 오후 7:00",
+    "일요일: 오전 9:30 ~ 오후 7:00"
+   ],
+   "tags": [
+    "일요일 진료",
+    "설명 꼼꼼",
+    "최신 장비",
+    "깨끗한 대기실"
+   ],
+   "summary": "심장내과 전문의가 자세히 설명하며 최신 장비를 갖춘 새로 생긴 병원이다.",
+   "dog": {
+    "score": 57,
+    "fit": "보통",
+    "reason": "반려동물 종 구분 없이 심장내과 전문성 언급"
+   },
+   "cat": {
+    "score": 57,
+    "fit": "보통",
+    "reason": "고양이 종 구분 없이 진료 설명 칭찬"
+   }
+  },
+  {
+   "id": "ChIJnVuRkJ-YfDUR5HTs1oD_pik",
+   "name": "FLYING PET",
+   "address": "Mapodaero11-gil, 35, Mapo-gu, 서울특별시",
+   "lat": 37.548915,
+   "lng": 126.95215300000001,
+   "rating": 4.3,
+   "reviews": 53,
+   "phone": "02-2135-2225",
+   "google": "https://maps.google.com/?cid=3001367130515731684&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://blog.naver.com/flyingpet82",
+   "hours": [
+    "월요일: 오전 9:30 ~ 오후 7:30",
+    "화요일: 오전 9:30 ~ 오후 7:30",
+    "수요일: 오전 9:30 ~ 오후 7:30",
+    "목요일: 오전 9:30 ~ 오후 7:30",
+    "금요일: 오전 9:30 ~ 오후 7:30",
+    "토요일: 오전 9:30 ~ 오후 7:30",
+    "일요일: 오전 10:30 ~ 오후 5:30"
+   ],
+   "tags": [
+    "일요일 진료",
+    "과잉진료 없음",
+    "친절",
+    "오진 불만"
+   ],
+   "summary": "강아지 진료에 과잉진료 없다는 후기가 있으나 고양이 치아 오진 불만도 있음.",
+   "dog": {
+    "score": 57,
+    "fit": "좋음",
+    "reason": "강아지 전문성과 과잉진료 없음 호평 후기"
+   },
+   "cat": {
+    "score": 37,
+    "fit": "주의",
+    "reason": "고양이 치아 오진과 전발치 불만 후기 있음"
+   }
+  },
+  {
+   "id": "ChIJe2q_b8GjfDURkXmnDP5Ekag",
+   "name": "리즈동물병원",
+   "address": "서울특별시 서초구 잠원동 49-8",
+   "lat": 37.521223,
+   "lng": 127.0151286,
+   "rating": 4.8,
+   "reviews": 5,
+   "phone": "02-535-7579",
+   "google": "https://maps.google.com/?cid=12146565527919622545&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [
+    "친절",
+    "가격 부담",
+    "야간 진료 없음"
+   ],
+   "summary": "원장이 친절하나 비용은 다소 높고 야간 진료는 하지 않는다는 후기가 있다.",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": "동물 종류 언급 없음"
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": "동물 종류 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJazmpiqSYfDURqWwOdg4bxSI",
+   "name": "굿모닝동물병원#반려동물내과,외과#변려동물안과#마포구동물병원",
+   "address": "서울특별시 마포구 독막로 295 삼부골든타워",
+   "lat": 37.5445091,
+   "lng": 126.94594550000001,
+   "rating": 4.8,
+   "reviews": 5,
+   "phone": "02-711-3375",
+   "google": "https://maps.google.com/?cid=2505438516625697961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 8:00",
+    "화요일: 오전 10:00 ~ 오후 8:00",
+    "수요일: 오전 10:00 ~ 오후 8:00",
+    "목요일: 오전 10:00 ~ 오후 8:00",
+    "금요일: 오전 10:00 ~ 오후 8:00",
+    "토요일: 오전 10:00 ~ 오후 4:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [
+    "친절",
+    "가격 부담"
+   ],
+   "summary": "동물을 사랑하고 친절한 선생님이 있으나 진료비가 비싸다는 후기가 있다.",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": "반려동물 종 구분 없이 친절하다는 평"
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": "후기에 고양이 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJpfnhZAqjfDURdKmh2B_EiVU",
+   "name": "오석헌동물병원",
+   "address": "서울특별시 성동구 독서당로 223 래미안옥수리버젠 상가동 1층",
+   "lat": 37.544233399999996,
+   "lng": 127.0153652,
+   "rating": 4.5,
+   "reviews": 42,
+   "phone": "02-6402-0301",
+   "google": "https://maps.google.com/?cid=6163673206090738036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 8:00",
+    "화요일: 오전 10:00 ~ 오후 8:00",
+    "수요일: 오전 10:00 ~ 오후 8:00",
+    "목요일: 오전 10:00 ~ 오후 8:00",
+    "금요일: 오전 10:00 ~ 오후 8:00",
+    "토요일: 오전 10:00 ~ 오후 6:00",
+    "일요일: 휴무일"
+   ],
+   "tags": [
+    "친절",
+    "과잉진료 없음",
+    "예약제"
+   ],
+   "summary": "앵무새와 햄스터 등 특수동물 진료 후기가 좋은 병원",
+   "dog": {
+    "score": 55,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   },
+   "cat": {
+    "score": 55,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJz_jbJV2ifDURK1l9ORAH79Q",
+   "name": "아프리카동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.548667099999996,
+   "lng": 126.9779279,
+   "rating": 4.2,
+   "reviews": 20,
+   "phone": "02-773-1119",
+   "google": "https://maps.google.com/?cid=15343490221739956523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 8:00",
+    "화요일: 오전 9:00 ~ 오후 8:00",
+    "수요일: 오전 9:00 ~ 오후 8:00",
+    "목요일: 오전 9:00 ~ 오후 8:00",
+    "금요일: 오전 9:00 ~ 오후 8:00",
+    "토요일: 오전 9:00 ~ 오후 6:30",
+    "일요일: 휴무일"
+   ],
+   "tags": [
+    "친절",
+    "진료비 합리적",
+    "고양이 치료 불만"
+   ],
+   "summary": "친절하고 진료비가 합리적이라는 평이 있으나 고양이 치료 불만 후기도 있다.",
+   "dog": {
+    "score": 54,
+    "fit": "좋음",
+    "reason": "푸들 보호자가 믿고 맡긴다고 칭찬함"
+   },
+   "cat": {
+    "score": 34,
+    "fit": "주의",
+    "reason": "치료 후 상태 악화·설명 부족 불만 후기 있음"
+   }
+  },
+  {
+   "id": "ChIJB4baHvWhfDURVQC-CcEyT1c",
+   "name": "이상윤동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.5194202,
+   "lng": 126.97482730000002,
+   "rating": 4,
+   "reviews": 4,
+   "phone": "02-792-5455",
+   "google": "https://maps.google.com/?cid=6291303009133396053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 7:00",
+    "화요일: 오전 10:00 ~ 오후 7:00",
+    "수요일: 오전 10:00 ~ 오후 7:00",
+    "목요일: 오전 10:00 ~ 오후 7:00",
+    "금요일: 오전 10:00 ~ 오후 7:00",
+    "토요일: 오전 10:00 ~ 오후 7:00",
+    "일요일: 오전 10:00 ~ 오후 7:00"
+   ],
+   "tags": [
+    "일요일 진료",
+    "친절",
+    "설명 꼼꼼"
+   ],
+   "summary": "원장이 친절하고 상세히 설명한다는 후기가 있는 병원.",
+   "dog": {
+    "score": 53,
+    "fit": "좋음",
+    "reason": "강아지 상담에 친절하고 상세한 설명 후기"
+   },
+   "cat": {
+    "score": 43,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJ25PXytyjfDURGYtx3VS_eRE",
+   "name": "이상록동물병원",
+   "address": "서울특별시 서초구 잠원동 50-5",
+   "lat": 37.516081,
+   "lng": 127.0145084,
+   "rating": 5,
+   "reviews": 2,
+   "phone": "02-533-5505",
+   "google": "https://maps.google.com/?cid=1259247942040128281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [
+    "친절"
+   ],
+   "summary": "원장과 스태프가 친절하다는 후기가 있으나 진료 특징은 확인되지 않는다.",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJT836uw-ifDURtoOixwGjv1E",
+   "name": "원효종합동물병원",
+   "address": "서울특별시 용산구 원효로2가 30-4",
+   "lat": 37.5364057,
+   "lng": 126.96314029999998,
+   "rating": 5,
+   "reviews": 2,
+   "phone": "02-719-7070",
+   "google": "https://maps.google.com/?cid=5890606065663509430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [
+    "친절",
+    "위생적"
+   ],
+   "summary": "원장님이 친절하고 위생적이라는 후기가 있는 동물병원.",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJwxwc1HWifDURNMi7F0o5Cro",
+   "name": "24시 산들산들 동물병원",
+   "address": "서울특별시 마포구 공덕동 마포대로16길 7",
+   "lat": 37.550953,
+   "lng": 126.956476,
+   "rating": 4.2,
+   "reviews": 81,
+   "phone": "02-393-3588",
+   "google": "https://maps.google.com/?cid=13405590231210248244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://24sdsdah.modoo.at/",
+   "hours": [
+    "월요일: 오전 10:00 ~ 오후 11:30",
+    "화요일: 오전 10:00 ~ 오후 11:30",
+    "수요일: 오전 10:00 ~ 오후 11:30",
+    "목요일: 오전 10:00 ~ 오후 11:30",
+    "금요일: 오전 10:00 ~ 오후 11:30",
+    "토요일: 오전 10:00 ~ 오후 11:30",
+    "일요일: 오전 10:00 ~ 오후 11:30"
+   ],
+   "tags": [
+    "일요일 진료",
+    "야간 진료",
+    "설명 꼼꼼",
+    "대기 김"
+   ],
+   "summary": "야간과 공휴일에도 진료하는 24시 병원으로, 설명이 자세하고 친절하다는 후기가 많음.",
+   "dog": {
+    "score": 53,
+    "fit": "좋음",
+    "reason": "강아지 이물질 제거 후기, 친절하고 꼼꼼함"
+   },
+   "cat": {
+    "score": 53,
+    "fit": "좋음",
+    "reason": "고양이 수술과 입원 치료 후기 모두 호평"
+   }
+  },
+  {
+   "id": "ChIJRTiQyXSifDUR4P2IzwFyU5E",
+   "name": "CT종합동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.546614999999996,
+   "lng": 126.95747250000001,
+   "rating": 5,
+   "reviews": 2,
+   "phone": "02-6375-0075",
+   "google": "https://maps.google.com/?cid=10471838910668930528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [
+    "친절",
+    "가까움"
+   ],
+   "summary": "가깝고 친절하다는 후기가 있는 종합동물병원이다.",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJwy0ZzQ-jfDURpIY17TTJgfM",
+   "name": "미래지동물의료센터",
+   "address": "서울특별시 중구 신당2동 다산로 107",
+   "lat": 37.5536414,
+   "lng": 127.0096041,
+   "rating": 4.5,
+   "reviews": 13,
+   "phone": "02-2233-7574",
+   "google": "https://maps.google.com/?cid=17546526852367353508&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [
+    "월요일: 24시간 영업",
+    "화요일: 24시간 영업",
+    "수요일: 24시간 영업",
+    "목요일: 24시간 영업",
+    "금요일: 24시간 영업",
+    "토요일: 24시간 영업",
+    "일요일: 24시간 영업"
+   ],
+   "tags": [
+    "24시",
+    "일요일 진료",
+    "친절",
+    "진료·수술 호평",
+    "진료비 합리적"
+   ],
+   "summary": "진료와 수술을 잘하고 친절하다는 평이 많은 병원이다.",
+   "dog": {
+    "score": 53,
+    "fit": "보통",
+    "reason": "진료 칭찬은 있으나 동물 종 언급 없음"
+   },
+   "cat": {
+    "score": 53,
+    "fit": "보통",
+    "reason": "진료 칭찬은 있으나 동물 종 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJcbF76K6YfDURLeWesApzxY0",
+   "name": "도화동물병원",
+   "address": "대한민국 서울특별시",
+   "lat": 37.5377692,
+   "lng": 126.94731990000001,
+   "rating": 4,
+   "reviews": 7,
+   "phone": "02-712-8875",
+   "google": "https://maps.google.com/?cid=10215697819509908781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [
+    "친절",
+    "냥이 진료 깔끔",
+    "영어 가능"
+   ],
+   "summary": "고양이 진료와 원장 친절도 칭찬이 많고 영어 소통도 되는 병원.",
+   "dog": {
+    "score": 32,
+    "fit": "주의",
+    "reason": "항문낭 처치 때 귀찮아한다는 불만 있음"
+   },
+   "cat": {
+    "score": 52,
+    "fit": "좋음",
+    "reason": "냥이 진료가 깔끔하고 친절하다는 후기"
+   }
+  },
+  {
+   "id": "ChIJCUpBfeWjfDURA6w5xCYbpJI",
+   "name": "힐스타운동물병원",
+   "address": "서울특별시 중구 다산로 32 남산타운아파트 스포츠상가 106-2호",
+   "lat": 37.5478672,
+   "lng": 127.00845170000001,
+   "rating": 3.7,
+   "reviews": 3,
+   "phone": "02-2237-7582",
+   "google": "https://maps.google.com/?cid=10566600479032847363&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "http://blog.naver.com/hillstown7582",
+   "hours": [
+    "월요일: 오전 9:00 ~ 오후 8:00",
+    "화요일: 오전 9:00 ~ 오후 8:00",
+    "수요일: 오전 9:00 ~ 오후 8:00",
+    "목요일: 오전 9:00 ~ 오후 8:00",
+    "금요일: 오전 9:00 ~ 오후 8:00",
+    "토요일: 오전 9:00 ~ 오후 8:00",
+    "일요일: 오전 9:00 ~ 오후 6:00"
+   ],
+   "tags": [
+    "일요일 진료",
+    "노견 마취 신중",
+    "무리하지 않음",
+    "결과 만족"
+   ],
+   "summary": "노견 스케일링과 발치를 안전하게 진행해 칭찬받은 병원",
+   "dog": {
+    "score": 51,
+    "fit": "좋음",
+    "reason": "노견 스케일링과 발치를 안전하게 잘 처치함"
+   },
+   "cat": {
+    "score": 41,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -945,18 +1428,21 @@
    ],
    "tags": [
     "24시",
-    "일요일 진료"
+    "일요일 진료",
+    "친절",
+    "야간 진료",
+    "주차 불편"
    ],
-   "summary": "",
+   "summary": "친절하다는 후기가 많은 24시 동물병원, 주차는 멀리 해야 함.",
    "dog": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -982,16 +1468,16 @@
    "tags": [
     "일요일 진료"
    ],
-   "summary": "",
+   "summary": "후기 한 건(최고에요)만 있어 판단 근거가 부족함.",
    "dog": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1007,16 +1493,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "8년 전 '좋은 병원'이라는 짧은 후기 한 건만 있다.",
    "dog": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1032,49 +1518,44 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
-   "id": "ChIJG3P-UOGjfDUR6RiF3NeLPz8",
-   "name": "더베이스 동물피부과병원",
-   "address": "서울특별시 용산구 한강대로 95 래미안용산 더 센트럴 B동 지하 2층 263호",
-   "lat": 37.5296477,
-   "lng": 126.9672785,
+   "id": "ChIJg4TtwnGjfDUReX-7ouOK9bk",
+   "name": "워너비동물병원 용산점",
+   "address": "서울특별시 용산구 서빙고로 67",
+   "lat": 37.5246855,
+   "lng": 126.96854619999999,
    "rating": 5,
    "reviews": 1,
-   "phone": "02-6954-0175",
-   "google": "https://maps.google.com/?cid=4557515107156170985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "http://thebasevd.co.kr/",
-   "hours": [
-    "월요일: 오전 2:30 ~ 오후 6:30",
-    "화요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
-    "수요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
-    "목요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
-    "금요일: 오전 9:30 ~ 오후 1:30, 오후 2:30~6:30",
-    "토요일: 오전 9:30 ~ 오후 2:30",
-    "일요일: 휴무일"
+   "phone": "",
+   "google": "https://maps.google.com/?cid=13399768976603185017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [
+    "친절",
+    "섬세한 진료"
    ],
-   "tags": [],
-   "summary": "",
+   "summary": "귓병·피부병을 오래 치료한 보호자의 호평이 있는 병원",
    "dog": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "동물 종 언급 없는 호평 1건, 근거 부족"
    },
    "cat": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "동물 종 언급 없는 호평 1건, 근거 부족"
    }
   },
   {
@@ -1098,41 +1579,16 @@
     "일요일: 휴무일"
    ],
    "tags": [],
-   "summary": "",
+   "summary": "후기는 있으나 진료와 무관한 내용만 있음",
    "dog": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJg4TtwnGjfDUReX-7ouOK9bk",
-   "name": "워너비동물병원 용산점",
-   "address": "서울특별시 용산구 서빙고로 67",
-   "lat": 37.5246855,
-   "lng": 126.96854619999999,
-   "rating": 5,
-   "reviews": 1,
-   "phone": "",
-   "google": "https://maps.google.com/?cid=13399768976603185017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 50,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 50,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1157,51 +1613,21 @@
    ],
    "tags": [
     "24시",
-    "일요일 진료"
+    "일요일 진료",
+    "설명 꼼꼼",
+    "깨끗한 시설",
+    "발렛 주차"
    ],
-   "summary": "",
+   "summary": "검사 설명이 세세하고 시설이 좋다는 후기가 있는 병원이다.",
    "dog": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "반려동물 종 언급 없이 시설과 설명 칭찬"
    },
    "cat": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJQ-3Yqj-ZfDUR2muhFw_qkAc",
-   "name": "힐링동물병원 & 건강검진센터",
-   "address": "서울특별시 마포구 백범로31길 7 101동 104호",
-   "lat": 37.545170899999995,
-   "lng": 126.9487968,
-   "rating": 5,
-   "reviews": 1,
-   "phone": "02-713-8275",
-   "google": "https://maps.google.com/?cid=545192905453693914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "http://healingah.com/",
-   "hours": [
-    "월요일: 오전 9:30 ~ 오후 8:00",
-    "화요일: 오전 9:30 ~ 오후 8:00",
-    "수요일: 오전 9:30 ~ 오후 8:00",
-    "목요일: 오전 9:30 ~ 오후 8:00",
-    "금요일: 오전 9:30 ~ 오후 8:00",
-    "토요일: 오전 9:30 ~ 오후 6:00",
-    "일요일: 휴무일"
-   ],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 50,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 50,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 고양이 언급 없음"
    }
   },
   {
@@ -1225,18 +1651,20 @@
     "일요일: 오전 10:00 ~ 오후 9:00"
    ],
    "tags": [
-    "일요일 진료"
+    "일요일 진료",
+    "친절",
+    "설명 꼼꼼"
    ],
-   "summary": "",
+   "summary": "친절하게 진료와 설명을 해준다는 후기 한 건이 있음.",
    "dog": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 종 언급 없음"
    },
    "cat": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 종 언급 없음"
    }
   },
   {
@@ -1259,17 +1687,20 @@
     "토요일: 오전 10:00 ~ 오후 5:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "친절",
+    "수술 잘함"
+   ],
+   "summary": "원장님의 수술 실력과 친절함이 언급된 병원",
    "dog": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 50,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1310,16 +1741,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1335,41 +1766,44 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
-   "id": "ChIJK1aIF_WhfDURs1oHxJtLqEg",
-   "name": "구림동물병원",
-   "address": "서울특별시 용산구 이촌동 301-151",
-   "lat": 37.5199571,
-   "lng": 126.97413789999999,
-   "rating": null,
-   "reviews": 0,
-   "phone": "02-795-8608",
-   "google": "https://maps.google.com/?cid=5235517699199031987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "id": "ChIJ9bK78fShfDURjRoD29FPhwc",
+   "name": "이촌종합동물병원",
+   "address": "서울특별시 용산구 이촌동 300-83",
+   "lat": 37.5188461,
+   "lng": 126.9734713,
+   "rating": 3,
+   "reviews": 2,
+   "phone": "02-797-1231",
+   "google": "https://maps.google.com/?cid=542490042862606989&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "",
    "hours": [],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "과잉진료 없음",
+    "차분한 진료"
+   ],
+   "summary": "과잉진료 없이 차분히 진료한다는 후기, 미용 관련 불만도 있음.",
    "dog": {
     "score": 47,
-    "fit": "보통",
-    "reason": ""
+    "fit": "좋음",
+    "reason": "과잉진료 없이 정확한 진단이라는 후기"
    },
    "cat": {
-    "score": 47,
+    "score": 37,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1385,16 +1819,41 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJK1aIF_WhfDURs1oHxJtLqEg",
+   "name": "구림동물병원",
+   "address": "서울특별시 용산구 이촌동 301-151",
+   "lat": 37.5199571,
+   "lng": 126.97413789999999,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-795-8608",
+   "google": "https://maps.google.com/?cid=5235517699199031987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "후기 없음",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1418,41 +1877,16 @@
     "일요일: 휴무일"
    ],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJpx_h1OmjfDUR6ALwZgZ3eKg",
-   "name": "유림종합동물병원",
-   "address": "서울특별시 서초구 잠원동 12-25",
-   "lat": 37.5170694,
-   "lng": 127.0187447,
-   "rating": null,
-   "reviews": 0,
-   "phone": "02-514-0040",
-   "google": "https://maps.google.com/?cid=12139583664957686504&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1468,16 +1902,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1493,16 +1927,41 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJpx_h1OmjfDUR6ALwZgZ3eKg",
+   "name": "유림종합동물병원",
+   "address": "서울특별시 서초구 잠원동 12-25",
+   "lat": 37.5170694,
+   "lng": 127.0187447,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-514-0040",
+   "google": "https://maps.google.com/?cid=12139583664957686504&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "후기 없음",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1518,16 +1977,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1543,16 +2002,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1568,16 +2027,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1593,16 +2052,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1618,16 +2077,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1643,109 +2102,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJtzrMMqGjfDURn5NULO0-BoA",
-   "name": "에스동물병원",
-   "address": "서울특별시 용산구 서빙고로 17 용산센트럴파크 몰 1층 146호",
-   "lat": 37.5250773,
-   "lng": 126.967788,
-   "rating": 4.3,
-   "reviews": 11,
-   "phone": "02-797-7975",
-   "google": "https://maps.google.com/?cid=9225130075086951327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "https://blog.naver.com/sanimalclinic",
-   "hours": [
-    "월요일: 오전 10:00 ~ 오후 8:00",
-    "화요일: 오전 10:00 ~ 오후 8:00",
-    "수요일: 오전 10:00 ~ 오후 8:00",
-    "목요일: 오전 10:00 ~ 오후 8:00",
-    "금요일: 오전 10:00 ~ 오후 8:00",
-    "토요일: 오전 10:00 ~ 오후 3:00",
-    "일요일: 휴무일"
-   ],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJafUsJbCjfDURIIyvmmYToCw",
-   "name": "(주)쿨캣츠클럽",
-   "address": "서울특별시 용산구 한남동 713-2번지 1층",
-   "lat": 37.5372352,
-   "lng": 127.0059508,
-   "rating": null,
-   "reviews": 0,
-   "phone": "",
-   "google": "https://maps.google.com/?cid=3215591465345322016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJnVuRkJ-YfDUR5HTs1oD_pik",
-   "name": "FLYING PET",
-   "address": "Mapodaero11-gil, 35, Mapo-gu, 서울특별시",
-   "lat": 37.548915,
-   "lng": 126.95215300000001,
-   "rating": 4.3,
-   "reviews": 53,
-   "phone": "02-2135-2225",
-   "google": "https://maps.google.com/?cid=3001367130515731684&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "http://blog.naver.com/flyingpet82",
-   "hours": [
-    "월요일: 오전 9:30 ~ 오후 7:30",
-    "화요일: 오전 9:30 ~ 오후 7:30",
-    "수요일: 오전 9:30 ~ 오후 7:30",
-    "목요일: 오전 9:30 ~ 오후 7:30",
-    "금요일: 오전 9:30 ~ 오후 7:30",
-    "토요일: 오전 9:30 ~ 오후 7:30",
-    "일요일: 오전 10:30 ~ 오후 5:30"
-   ],
-   "tags": [
-    "일요일 진료"
-   ],
-   "summary": "",
-   "dog": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1769,16 +2135,16 @@
     "일요일: 휴무일"
    ],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1794,16 +2160,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1819,41 +2185,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJc7v0YqOYfDURxTkFAa5tGDY",
-   "name": "공덕종합동물병원",
-   "address": "서울특별시 마포구 염리동",
-   "lat": 37.546118799999995,
-   "lng": 126.9452243,
-   "rating": null,
-   "reviews": 0,
-   "phone": "02-717-3333",
-   "google": "https://maps.google.com/?cid=3897986071598021061&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 47,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1869,16 +2210,41 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
+   }
+  },
+  {
+   "id": "ChIJc7v0YqOYfDURxTkFAa5tGDY",
+   "name": "공덕종합동물병원",
+   "address": "서울특별시 마포구 염리동",
+   "lat": 37.546118799999995,
+   "lng": 126.9452243,
+   "rating": null,
+   "reviews": 0,
+   "phone": "02-717-3333",
+   "google": "https://maps.google.com/?cid=3897986071598021061&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "website": "",
+   "hours": [],
+   "tags": [],
+   "summary": "후기 없음",
+   "dog": {
+    "score": 47,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
+   },
+   "cat": {
+    "score": 47,
+    "fit": "보통",
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1894,16 +2260,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1919,16 +2285,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1944,16 +2310,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1969,16 +2335,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 47,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -1993,17 +2359,21 @@
    "google": "https://maps.google.com/?cid=8389819195394388124&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "http://petplus0501.cafe24.com/index.php?mid=sub3_2&document_srl=8259",
    "hours": [],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "과잉진료 없음",
+    "설명 꼼꼼",
+    "오진 의심 불만"
+   ],
+   "summary": "과잉진료 없고 설명 꼼꼼하다는 후기 많지만 노견 오진 불만도 있음.",
    "dog": {
-    "score": 46,
-    "fit": "보통",
-    "reason": ""
+    "score": 36,
+    "fit": "주의",
+    "reason": "노견 오진 의심과 성의 없는 대응 불만"
    },
    "cat": {
     "score": 46,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2018,110 +2388,19 @@
    "google": "https://maps.google.com/?cid=363623071085722932&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "",
    "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 46,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 46,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJo72n2BGjfDURjZpZAT1SSGc",
-   "name": "웰펫동물병원",
-   "address": "대한민국 서울특별시",
-   "lat": 37.5542127,
-   "lng": 127.01143729999998,
-   "rating": 4.2,
-   "reviews": 9,
-   "phone": "02-2256-7582",
-   "google": "https://maps.google.com/?cid=7442288806198876813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 45,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 45,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJz_jbJV2ifDURK1l9ORAH79Q",
-   "name": "아프리카동물병원",
-   "address": "대한민국 서울특별시",
-   "lat": 37.548667099999996,
-   "lng": 126.9779279,
-   "rating": 4.2,
-   "reviews": 20,
-   "phone": "02-773-1119",
-   "google": "https://maps.google.com/?cid=15343490221739956523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [
-    "월요일: 오전 9:00 ~ 오후 8:00",
-    "화요일: 오전 9:00 ~ 오후 8:00",
-    "수요일: 오전 9:00 ~ 오후 8:00",
-    "목요일: 오전 9:00 ~ 오후 8:00",
-    "금요일: 오전 9:00 ~ 오후 8:00",
-    "토요일: 오전 9:00 ~ 오후 6:30",
-    "일요일: 휴무일"
-   ],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 44,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 44,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJB4baHvWhfDURVQC-CcEyT1c",
-   "name": "이상윤동물병원",
-   "address": "대한민국 서울특별시",
-   "lat": 37.5194202,
-   "lng": 126.97482730000002,
-   "rating": 4,
-   "reviews": 4,
-   "phone": "02-792-5455",
-   "google": "https://maps.google.com/?cid=6291303009133396053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [
-    "월요일: 오전 10:00 ~ 오후 7:00",
-    "화요일: 오전 10:00 ~ 오후 7:00",
-    "수요일: 오전 10:00 ~ 오후 7:00",
-    "목요일: 오전 10:00 ~ 오후 7:00",
-    "금요일: 오전 10:00 ~ 오후 7:00",
-    "토요일: 오전 10:00 ~ 오후 7:00",
-    "일요일: 오전 10:00 ~ 오후 7:00"
-   ],
    "tags": [
-    "일요일 진료"
+    "반려용품 판매"
    ],
-   "summary": "",
+   "summary": "무난하다는 평가가 있고 반려용품도 함께 판매하는 병원",
    "dog": {
-    "score": 43,
+    "score": 46,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
-    "score": 43,
+    "score": 46,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2136,52 +2415,21 @@
    "google": "https://maps.google.com/?cid=18145622856574671169&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "",
    "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 43,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 43,
-    "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJwxwc1HWifDURNMi7F0o5Cro",
-   "name": "24시 산들산들 동물병원",
-   "address": "서울특별시 마포구 공덕동 마포대로16길 7",
-   "lat": 37.550953,
-   "lng": 126.956476,
-   "rating": 4.2,
-   "reviews": 81,
-   "phone": "02-393-3588",
-   "google": "https://maps.google.com/?cid=13405590231210248244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "http://24sdsdah.modoo.at/",
-   "hours": [
-    "월요일: 오전 10:00 ~ 오후 11:30",
-    "화요일: 오전 10:00 ~ 오후 11:30",
-    "수요일: 오전 10:00 ~ 오후 11:30",
-    "목요일: 오전 10:00 ~ 오후 11:30",
-    "금요일: 오전 10:00 ~ 오후 11:30",
-    "토요일: 오전 10:00 ~ 오후 11:30",
-    "일요일: 오전 10:00 ~ 오후 11:30"
-   ],
    "tags": [
-    "일요일 진료"
+    "친절",
+    "자세한 안내",
+    "산만한 분위기"
    ],
-   "summary": "",
+   "summary": "원장님이 친절하고 정직하다는 장기 단골 후기가 많은 병원.",
    "dog": {
     "score": 43,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 동물 종류 언급 없음"
    },
    "cat": {
     "score": 43,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 동물 종류 언급 없음"
    }
   },
   {
@@ -2196,17 +2444,19 @@
    "google": "https://maps.google.com/?cid=7552745723399683614&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "",
    "hours": [],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "친절"
+   ],
+   "summary": "선생님이 친절하다는 짧은 후기가 있는 병원이다.",
    "dog": {
     "score": 43,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 43,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2222,16 +2472,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 42,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 42,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2247,41 +2497,16 @@
    "website": "",
    "hours": [],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 42,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 42,
     "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJcbF76K6YfDURLeWesApzxY0",
-   "name": "도화동물병원",
-   "address": "대한민국 서울특별시",
-   "lat": 37.5377692,
-   "lng": 126.94731990000001,
-   "rating": 4,
-   "reviews": 7,
-   "phone": "02-712-8875",
-   "google": "https://maps.google.com/?cid=10215697819509908781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 42,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 42,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2305,18 +2530,21 @@
     "일요일: 오전 10:00 ~ 오후 6:00"
    ],
    "tags": [
-    "일요일 진료"
+    "일요일 진료",
+    "수술 부작용 불만",
+    "친절",
+    "처방 거절 불만"
    ],
-   "summary": "",
+   "summary": "친절하다는 후기도 있으나 중성화 수술 후 사망 사고와 처방 대응 불만 후기가 있음.",
    "dog": {
-    "score": 41,
-    "fit": "보통",
-    "reason": ""
+    "score": 31,
+    "fit": "주의",
+    "reason": "중성화 수술 후 마취 부작용 사망 불만 후기"
    },
    "cat": {
     "score": 41,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2340,53 +2568,20 @@
     "일요일: 오전 10:00 ~ 오후 7:00"
    ],
    "tags": [
-    "일요일 진료"
+    "일요일 진료",
+    "수술 권유 많음",
+    "친절"
    ],
-   "summary": "",
+   "summary": "의사와 간호사가 친절하다는 평이 있으나 수술 권유에 대한 불만 후기가 있는 동물병원.",
    "dog": {
-    "score": 41,
-    "fit": "보통",
-    "reason": ""
+    "score": 31,
+    "fit": "주의",
+    "reason": "수술 후 상태 악화 불만, 불필요한 수술 우려"
    },
    "cat": {
     "score": 41,
     "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJCUpBfeWjfDURA6w5xCYbpJI",
-   "name": "힐스타운동물병원",
-   "address": "서울특별시 중구 다산로 32 남산타운아파트 스포츠상가 106-2호",
-   "lat": 37.5478672,
-   "lng": 127.00845170000001,
-   "rating": 3.7,
-   "reviews": 3,
-   "phone": "02-2237-7582",
-   "google": "https://maps.google.com/?cid=10566600479032847363&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "http://blog.naver.com/hillstown7582",
-   "hours": [
-    "월요일: 오전 9:00 ~ 오후 8:00",
-    "화요일: 오전 9:00 ~ 오후 8:00",
-    "수요일: 오전 9:00 ~ 오후 8:00",
-    "목요일: 오전 9:00 ~ 오후 8:00",
-    "금요일: 오전 9:00 ~ 오후 8:00",
-    "토요일: 오전 9:00 ~ 오후 8:00",
-    "일요일: 오전 9:00 ~ 오후 6:00"
-   ],
-   "tags": [
-    "일요일 진료"
-   ],
-   "summary": "",
-   "dog": {
-    "score": 41,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 41,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2411,43 +2606,21 @@
    ],
    "tags": [
     "24시",
-    "일요일 진료"
+    "일요일 진료",
+    "24시 진료",
+    "과잉진료 불만",
+    "직원 친절"
    ],
-   "summary": "",
+   "summary": "24시 영업과 친절 후기가 있으나 과잉진료·오진 불만도 많음.",
    "dog": {
-    "score": 40,
-    "fit": "보통",
-    "reason": ""
+    "score": 30,
+    "fit": "주의",
+    "reason": "과잉진료와 오진 의심 불만이 눈에 띔"
    },
    "cat": {
     "score": 40,
     "fit": "보통",
-    "reason": ""
-   }
-  },
-  {
-   "id": "ChIJ9bK78fShfDURjRoD29FPhwc",
-   "name": "이촌종합동물병원",
-   "address": "서울특별시 용산구 이촌동 300-83",
-   "lat": 37.5188461,
-   "lng": 126.9734713,
-   "rating": 3,
-   "reviews": 2,
-   "phone": "02-797-1231",
-   "google": "https://maps.google.com/?cid=542490042862606989&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "website": "",
-   "hours": [],
-   "tags": [],
-   "summary": "",
-   "dog": {
-    "score": 37,
-    "fit": "보통",
-    "reason": ""
-   },
-   "cat": {
-    "score": 37,
-    "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2471,16 +2644,16 @@
     "일요일: 휴무일"
    ],
    "tags": [],
-   "summary": "",
+   "summary": "후기 없음",
    "dog": {
     "score": 37,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기 없음"
    },
    "cat": {
     "score": 37,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기 없음"
    }
   },
   {
@@ -2503,17 +2676,20 @@
     "토요일: 오전 10:00 ~ 오후 7:30",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "꼼꼼함",
+    "맞춤 처방"
+   ],
+   "summary": "원장이 꼼꼼하고 맞춤 처방을 해준다는 후기가 있으나 종 언급은 적음.",
    "dog": {
     "score": 37,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 37,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 진료 언급 없음"
    }
   },
   {
@@ -2528,17 +2704,19 @@
    "google": "https://maps.google.com/?cid=3867341767955200519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "https://www.kaap.or.kr/bbs/view.php?id=free&page=68&sn1=&divpage=1&sn=off&ss=on&sc=on&select_arrange=hit&desc=asc&no=721&PHPSESSID=1250df1384f9d06009ad4dfca1994bf0",
    "hours": [],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "친절"
+   ],
+   "summary": "원장님이 친절하고 진료를 잘 봐준다는 후기가 있는 동물병원.",
    "dog": {
     "score": 37,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
     "score": 37,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2561,17 +2739,21 @@
     "토요일: 오전 10:30 ~ 오후 6:00",
     "일요일: 휴무일"
    ],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "멸균 관리",
+    "가격 부담",
+    "불친절 후기"
+   ],
+   "summary": "멸균 관리는 칭찬받지만 오진과 높은 비용 불만이 있는 병원.",
    "dog": {
-    "score": 33,
-    "fit": "보통",
-    "reason": ""
+    "score": 23,
+    "fit": "주의",
+    "reason": "종양 오진 불만과 불친절 후기 있음"
    },
    "cat": {
     "score": 33,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    }
   },
   {
@@ -2586,17 +2768,20 @@
    "google": "https://maps.google.com/?cid=16410223938908774757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "website": "",
    "hours": [],
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "친절",
+    "주차 가능"
+   ],
+   "summary": "친절하고 주차가 편하지만 고양이 수술 처치에 대한 불만 후기가 있는 동네 동물병원.",
    "dog": {
     "score": 25,
     "fit": "보통",
-    "reason": ""
+    "reason": "후기에 언급 없음"
    },
    "cat": {
-    "score": 25,
-    "fit": "보통",
-    "reason": ""
+    "score": 15,
+    "fit": "주의",
+    "reason": "TNR 수술 시 귀를 과하게 절제했다는 불만"
    }
   }
  ]
