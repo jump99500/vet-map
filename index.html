@@ -107,8 +107,8 @@ footer{color:var(--muted);font-size:12px;line-height:1.6;margin-top:16px}
       <button data-a="cat">🐱 고양이</button><button data-a="dog">🐶 강아지</button>
     </div>
     <select id="sort" aria-label="정렬" class="check-only">
+      <option value="dist" selected>가까운순</option>
       <option value="rec">추천순</option>
-      <option value="dist">가까운순</option>
       <option value="score">점수순</option>
     </select>
   </div>
@@ -336,10 +336,12 @@ function select(id, fromMap){
   if (fromMap) $("c-" + id)?.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
-// 내 위치와 추천 상위 5곳이 한 화면에 들어오게
+// 내 위치와 목록 맨 위 5곳이 한 화면에 들어오게 (기본은 가까운순)
 function fitTop(){
-  const near = data.filter(h => h.dist != null && h.dist <= 3);
-  const top = (near.length >= 3 ? near : data).sort((a,b) => rec(b) - rec(a)).slice(0, 5).map(h => [h.lat, h.lng]);
+  const sort = $("sort").value;
+  const near = data.filter(h => h.dist != null && h.dist <= 3 && keep(h));
+  const pool = near.length >= 3 ? near : data.filter(keep);
+  const top = [...pool].sort(sort === "dist" ? (a,b) => a.dist - b.dist : (a,b) => rec(b) - rec(a)).slice(0, 5).map(h => [h.lat, h.lng]);
   fit([me, ...top]);
 }
 
